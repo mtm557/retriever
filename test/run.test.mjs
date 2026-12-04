@@ -8,7 +8,7 @@ import { run } from '../scripts/fetch-jobs.mjs';
 import {
   classifyField, greenhouseIsRemote, leverIsRemote, ashbyIsRemote,
   normalizeLever, normalizeAshby, greenhouseSalary, decidePostedAt, isTooOld,
-  remoteLabel, ashbyLocation, normalizeGreenhouse
+  remoteLabel, ashbyLocation, normalizeGreenhouse, buildFeed
 } from '../scripts/lib.mjs';
 
 // ---------- Recorded-shape fixtures (field names match each API's docs) ----------
@@ -139,6 +139,22 @@ test('Greenhouse: date comes from the list; cached department and pay survive la
   assert.equal(fromCache.salary.period, 'hour');
 });
 
+test('digest feed: past week only, newest first, escaped', () => {
+  const now = '2026-12-04T00:00:00.000Z';
+  const jobs = [
+    { id: 'a', title: 'R&D <Lead>', company: 'Acme', url: 'https://x/a?b=1&c=2', postedAt: '2026-12-03T00:00:00.000Z', field: 'Software', salary: { min: 100000, max: 120000, currency: 'USD', period: 'year' } },
+    { id: 'b', title: 'Nurse', company: 'Care', url: 'https://x/b', postedAt: '2026-12-01T00:00:00.000Z' },
+    { id: 'c', title: 'Old', company: 'Care', url: 'https://x/c', postedAt: '2026-11-20T00:00:00.000Z' },
+    { id: 'd', title: 'Undated', company: 'Care', url: 'https://x/d', postedAt: null }
+  ];
+  const feed = buildFeed(jobs, { siteUrl: 'https://me.github.io/retriever/', nowIso: now });
+  assert.match(feed, /<title>R&amp;D &lt;Lead&gt; at Acme<\/title>/);
+  assert.match(feed, /<link>https:\/\/x\/a\?b=1&amp;c=2<\/link>/);
+  assert.match(feed, /USD 100,000–120,000 per year/);
+  assert.ok(feed.indexOf('<guid isPermaLink="false">a<') < feed.indexOf('<guid isPermaLink="false">b<'));
+  assert.ok(!feed.includes('>c<') && !feed.includes('Undated'));
+});
+
 // ---------- End-to-end runs with a fake network ----------
 test('first run: keeps only remote, listed, under-30-day jobs with correct dates', async () => {
   const root = await tempRoot();
@@ -165,6 +181,8 @@ test('first run: keeps only remote, listed, under-30-day jobs with correct dates
   assert.equal(out.jobs[out.jobs.length - 1].id, 'lever:acme:lv-3');
   assert.equal(out.jobs[0].id, 'ashby:acme:ab-1');
   assert.equal(out.sample, false);
+  const feed = await readFile(path.join(root, 'public', 'feed.xml'), 'utf8');
+  assert.match(feed, /<guid isPermaLink="false">ashby:acme:ab-1<\/guid>/);
 });
 
 test('second run: a brand-new job at a known company is dated by when we first saw it', async () => {

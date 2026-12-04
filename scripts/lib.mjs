@@ -197,3 +197,56 @@ export function sortJobs(jobs) {
     return (b.firstSeen || '').localeCompare(a.firstSeen || '');
   });
 }
+
+// ---------- Digest feed ----------
+// An RSS feed of the jobs posted in the past week, newest first. Newsletter services that send
+// "RSS to email" campaigns (daily or weekly) only send the items that are new since their last send.
+export const FEED_DAYS = 7;
+
+function xml(s) {
+  return String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[c]))
+    // characters XML 1.0 does not allow
+    .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '');
+}
+
+function feedSalary(s) {
+  if (!s) return '';
+  const fmt = (n) => Number(n).toLocaleString('en-US', { maximumFractionDigits: s.period === 'hour' ? 2 : 0 });
+  const range = s.min === s.max ? fmt(s.min) : `${fmt(s.min)}–${fmt(s.max)}`;
+  return `${s.currency} ${range}${s.period === 'hour' ? ' per hour' : s.period === 'month' ? ' per month' : ' per year'}`;
+}
+
+export function buildFeed(jobs, { siteUrl, nowIso }) {
+  const nowMs = new Date(nowIso).getTime();
+  const recent = jobs
+    .filter((j) => j.postedAt && nowMs - new Date(j.postedAt).getTime() <= FEED_DAYS * 86400000)
+    .sort((a, b) => b.postedAt.localeCompare(a.postedAt));
+  const items = recent.map((j) => {
+    const details = [j.company, j.location, feedSalary(j.salary), j.field].filter(Boolean).join(' · ');
+    return [
+      '    <item>',
+      `      <title>${xml(`${j.title} at ${j.company}`)}</title>`,
+      `      <link>${xml(j.url)}</link>`,
+      `      <guid isPermaLink="false">${xml(j.id)}</guid>`,
+      `      <pubDate>${new Date(j.postedAt).toUTCString()}</pubDate>`,
+      j.field ? `      <category>${xml(j.field)}</category>` : null,
+      `      <description>${xml(details)}</description>`,
+      '    </item>'
+    ].filter(Boolean).join('\n');
+  });
+  return [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
+    '  <channel>',
+    '    <title>Retriever: remote jobs from the past week</title>',
+    `    <link>${xml(siteUrl)}</link>`,
+    `    <atom:link href="${xml(siteUrl + 'feed.xml')}" rel="self" type="application/rss+xml"/>`,
+    '    <description>Fresh remote jobs, straight from company career pages. Each job links to the company\'s own application.</description>',
+    '    <language>en</language>',
+    `    <lastBuildDate>${new Date(nowIso).toUTCString()}</lastBuildDate>`,
+    ...items,
+    '  </channel>',
+    '</rss>',
+    ''
+  ].join('\n');
+}

@@ -3,7 +3,7 @@
 Fresh remote jobs, fetched every hour straight from companies' own career pages.
 
 - **The site** is one page: `public/index.html`. It reads `public/jobs.json`.
-- **The fetcher** (`scripts/fetch-jobs.mjs`) reads the public job feeds of the companies in `companies.json`, keeps only fully remote jobs, dates each one, drops anything older than 30 days, and rewrites `public/jobs.json`.
+- **The fetcher** (`scripts/fetch-jobs.mjs`) reads the public job feeds of the companies in `companies.json`, keeps only fully remote jobs, dates each one, drops anything older than 30 days, and rewrites `public/jobs.json` and the digest feed `public/feed.xml`.
 - **GitHub Actions** runs the fetcher every hour and publishes the site on GitHub Pages. Hosting is free for a public repository, with no server to look after.
 
 The `public/jobs.json` in this folder is **sample data** (the site shows a "Preview data" banner). The first fetch replaces it with real jobs.
@@ -65,13 +65,25 @@ A job is dated, most trustworthy first, by:
 2. otherwise, the hour Retriever first saw it, but only for companies Retriever was already watching. When you add a new company, its existing backlog is never shown as "Just dropped";
 3. otherwise the date is unknown: the job appears under **All** as "Older listing" but never in the fresh views.
 
-Jobs more than 30 days old are removed.
+## What visitors see
+
+- **The board shows the past 7 days** by default, newest first, with quicker views for the last 6 hours, 24 hours and 3 days.
+- **"Include jobs older than a week"** shows everything still listed: jobs up to 30 days old, plus "Older listing" jobs whose date isn't known.
+- **At 30 days the fetcher removes a job** from `jobs.json`.
+- **Saved and Applied.** Each job has *Save* and *Mark applied* buttons. Those jobs appear under the **Saved** and **Applied** tabs, and stay there after the job leaves the board (marked "No longer on the board"), until the visitor removes them. They're kept in the visitor's own browser (local storage), so there's no account to make, but they don't follow the visitor to another device or browser, and clearing site data erases them.
+- **Dark mode** follows the visitor's system setting until they press the moon/sun button; their choice is remembered on that browser.
 
 ---
 
-## The Daily Fetch email
+## The Fetch: daily and weekly digests
 
 The signup box shows "Launching soon" until you connect a newsletter service. Make an account with any provider that gives you an HTML form address that accepts an `email` field (Buttondown, Mailchimp, ConvertKit and others do), then paste that address into `newsletterAction` near the top of `public/index.html`.
+
+The form also sends a `frequency` field, `daily` or `weekly`. Create a matching field, tag or group in your provider so you can split subscribers into the two lists.
+
+To fill the emails, use **`feed.xml`** (`https://YOUR-USERNAME.github.io/retriever/feed.xml`). It's an RSS feed of every job posted in the past 7 days, rewritten every hour. Many providers can send an "RSS to email" campaign automatically on a schedule, and include only the items that are new since the last send. Set one up daily for the daily list and one weekly for the weekly list.
+
+The feed's own address is worked out from the GitHub repository. If you add your own domain, set a `SITE_URL` variable (for example `https://jobs.example.com/`) in *Settings › Secrets and variables › Actions › Variables*. The workflow passes it to the fetcher (already wired up as `SITE_URL: ${{ vars.SITE_URL }}`; empty means the GitHub address).
 
 ---
 

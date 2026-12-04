@@ -8,13 +8,26 @@ import {
   greenhouseIsRemote, normalizeGreenhouse,
   leverIsRemote, normalizeLever,
   ashbyIsRemote, normalizeAshby,
-  decidePostedAt, isTooOld, sortJobs
+  decidePostedAt, isTooOld, sortJobs, buildFeed
 } from './lib.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const USER_AGENT = 'RetrieverJobsBot/1.0 (remote job board; reads public job-board APIs only)';
 const MAX_DETAIL_CALLS_PER_RUN = 300; // Greenhouse needs one extra call per job for its publish date and pay
 const STATE_KEEP_DAYS = 45;
+
+// The site's public address, for the digest feed. Set SITE_URL if you use your own domain;
+// on GitHub Actions it defaults to https://OWNER.github.io/REPO/.
+function siteUrl() {
+  const set = String(process.env.SITE_URL || '').trim();
+  if (set) return set.endsWith('/') ? set : set + '/';
+  const repo = String(process.env.GITHUB_REPOSITORY || '');
+  if (repo.includes('/')) {
+    const [owner, name] = repo.split('/');
+    return name.toLowerCase() === `${owner.toLowerCase()}.github.io` ? `https://${name}/` : `https://${owner}.github.io/${name}/`;
+  }
+  return 'http://localhost:8000/';
+}
 
 async function readJson(file, fallback) {
   try { return JSON.parse(await readFile(file, 'utf8')); } catch { return fallback; }
@@ -169,6 +182,7 @@ export async function run({ fetchImpl = globalThis.fetch, now = new Date(), root
     failedCompanies: failures,
     jobs: jobsOut
   });
+  await writeFile(path.join(root, 'public', 'feed.xml'), buildFeed(jobsOut, { siteUrl: siteUrl(), nowIso }));
   await writeJson(statePath, state);
   log(`Wrote ${jobsOut.length} jobs from ${companies.length - failures.length}/${companies.length} companies.`);
   return { jobs: jobsOut.length, failures };
