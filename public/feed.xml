@@ -6,7 +6,111 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 08:14:46 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:06:17 GMT</lastBuildDate>
+    <item>
+      <title>Associate People Business Partner at Two Chairs</title>
+      <link>https://www.twochairs.com/jobs?gh_jid=8970993002</link>
+      <guid isPermaLink="false">greenhouse:twochairs:8970993002</guid>
+      <pubDate>Fri, 04 Dec 2026 17:00:42 GMT</pubDate>
+      <category>Operations</category>
+      <description>Two Chairs · Remote, United States · Operations</description>
+    </item>
+    <item>
+      <title>AI Policy Manager at Mozilla</title>
+      <link>https://job-boards.greenhouse.io/mozilla/jobs/8356685</link>
+      <guid isPermaLink="false">greenhouse:mozilla:8356685</guid>
+      <pubDate>Fri, 04 Dec 2026 16:43:04 GMT</pubDate>
+      <category>Software</category>
+      <description>Mozilla · Remote US · USD 137,000–183,000 per year · Software</description>
+    </item>
+    <item>
+      <title>People Technology Analyst | United Kingdom | Remote at Grafana Labs</title>
+      <link>https://job-boards.greenhouse.io/grafanalabs/jobs/6280752004</link>
+      <guid isPermaLink="false">greenhouse:grafanalabs:6280752004</guid>
+      <pubDate>Fri, 04 Dec 2026 16:19:14 GMT</pubDate>
+      <category>Operations</category>
+      <description>Grafana Labs · United Kingdom (Remote) · Operations</description>
+    </item>
+    <item>
+      <title>Director of Product Management, Agentic Identity at 1Password</title>
+      <link>https://jobs.ashbyhq.com/1password/a3078b9e-113f-4067-959b-abaf4dc0363e</link>
+      <guid isPermaLink="false">ashby:1password:a3078b9e-113f-4067-959b-abaf4dc0363e</guid>
+      <pubDate>Fri, 04 Dec 2026 15:22:10 GMT</pubDate>
+      <category>Software</category>
+      <description>1Password · Remote (United States) · Software</description>
+    </item>
+    <item>
+      <title>Consultant Engagement Manager at Talkspace</title>
+      <link>https://www.talkspace.com/careers/job?gh_jid=6280710004</link>
+      <guid isPermaLink="false">greenhouse:talkspace:6280710004</guid>
+      <pubDate>Fri, 04 Dec 2026 15:02:16 GMT</pubDate>
+      <category>Healthcare</category>
+      <description>Talkspace · Remote · Healthcare</description>
+    </item>
+    <item>
+      <title>West/East BDR at Talkspace</title>
+      <link>https://www.talkspace.com/careers/job?gh_jid=6280708004</link>
+      <guid isPermaLink="false">greenhouse:talkspace:6280708004</guid>
+      <pubDate>Fri, 04 Dec 2026 15:01:30 GMT</pubDate>
+      <category>Sales</category>
+      <description>Talkspace · Remote · Sales</description>
+    </item>
+    <item>
+      <title>Consultant AE at Talkspace</title>
+      <link>https://www.talkspace.com/careers/job?gh_jid=6280706004</link>
+      <guid isPermaLink="false">greenhouse:talkspace:6280706004</guid>
+      <pubDate>Fri, 04 Dec 2026 15:00:45 GMT</pubDate>
+      <category>Healthcare</category>
+      <description>Talkspace · Remote · Healthcare</description>
+    </item>
+    <item>
+      <title>Software Engineer, Observability - Logging (Japan, Singapore) at Supabase</title>
+      <link>https://jobs.ashbyhq.com/supabase/58bdebab-b544-41df-8c25-de6c7ba60723</link>
+      <guid isPermaLink="false">ashby:supabase:58bdebab-b544-41df-8c25-de6c7ba60723</guid>
+      <pubDate>Fri, 04 Dec 2026 14:52:04 GMT</pubDate>
+      <category>Software</category>
+      <description>Supabase · Remote, APAC · Software</description>
+    </item>
+    <item>
+      <title>Strategic Account Executive, Financial Services - US West at GitLab</title>
+      <link>https://job-boards.greenhouse.io/gitlab/jobs/8965167002</link>
+      <guid isPermaLink="false">greenhouse:gitlab:8965167002</guid>
+      <pubDate>Fri, 04 Dec 2026 14:14:29 GMT</pubDate>
+      <category>Sales</category>
+      <description>GitLab · Remote, United States · USD 114,800–186,600 per year · Sales</description>
+    </item>
+    <item>
+      <title>Regional Sales Director, Growth (Germany) at Grafana Labs</title>
+      <link>https://job-boards.greenhouse.io/grafanalabs/jobs/6267105004</link>
+      <guid isPermaLink="false">greenhouse:grafanalabs:6267105004</guid>
+      <pubDate>Fri, 04 Dec 2026 13:54:23 GMT</pubDate>
+      <category>Sales</category>
+      <description>Grafana Labs · Germany (Remote) · Sales</description>
+    </item>
+    <item>
+      <title>Senior Solutions Architect at GitLab</title>
+      <link>https://job-boards.greenhouse.io/gitlab/jobs/8968272002</link>
+      <guid isPermaLink="false">greenhouse:gitlab:8968272002</guid>
+      <pubDate>Fri, 04 Dec 2026 11:48:06 GMT</pubDate>
+      <category>Software</category>
+      <description>GitLab · Remote, Germany · Software</description>
+    </item>
+    <item>
+      <title>Talent Partner at PostHog</title>
+      <link>https://jobs.ashbyhq.com/PostHog/a1639467-d34d-4817-835a-b4b5be320129</link>
+      <guid isPermaLink="false">ashby:posthog:a1639467-d34d-4817-835a-b4b5be320129</guid>
+      <pubDate>Fri, 04 Dec 2026 10:32:40 GMT</pubDate>
+      <category>Operations</category>
+      <description>PostHog · Remote · Operations</description>
+    </item>
+    <item>
+      <title>Senior HR Business Partner at Lyra Health</title>
+      <link>https://jobs.lever.co/lyrahealth/31acd1ce-02b0-413b-9070-f53e330078e0</link>
+      <guid isPermaLink="false">lever:lyrahealth:31acd1ce-02b0-413b-9070-f53e330078e0</guid>
+      <pubDate>Fri, 04 Dec 2026 09:58:45 GMT</pubDate>
+      <category>Operations</category>
+      <description>Lyra Health · Remote (London) · Operations</description>
+    </item>
     <item>
       <title>Supply Chain Program Management, Program Manager II at Omada Health</title>
       <link>https://job-boards.greenhouse.io/omadahealth/jobs/8439482</link>
@@ -608,6 +712,14 @@
       <description>Khan Academy · San Mateo, CA / Remote (Continental US + Hawaii + Canada Only) · Education</description>
     </item>
     <item>
+      <title>Care Manager, Remote in Maryland at Aledade</title>
+      <link>https://jobs.lever.co/aledade/89f54de8-c80a-412e-b37d-123ab7b372d1</link>
+      <guid isPermaLink="false">lever:aledade:89f54de8-c80a-412e-b37d-123ab7b372d1</guid>
+      <pubDate>Wed, 02 Dec 2026 18:01:57 GMT</pubDate>
+      <category>Healthcare</category>
+      <description>Aledade · Remote (Bethesda, MD) · USD 70,000–85,000 per year · Healthcare</description>
+    </item>
+    <item>
       <title>Senior Software Engineer (Security) at Wikimedia Foundation</title>
       <link>https://job-boards.greenhouse.io/wikimedia/jobs/8432041</link>
       <guid isPermaLink="false">greenhouse:wikimedia:8432041</guid>
@@ -1013,7 +1125,7 @@
       <guid isPermaLink="false">greenhouse:gitlab:8962940002</guid>
       <pubDate>Tue, 01 Dec 2026 16:35:37 GMT</pubDate>
       <category>Sales</category>
-      <description>GitLab · Remote, Canada; Remote, United Kingdom · USD 61,920–66,000 per year · Sales</description>
+      <description>GitLab · Remote, Canada; Remote, United States · USD 61,920–66,000 per year · Sales</description>
     </item>
     <item>
       <title>Patient Success Advocate - 4 Day Schedule at Cadence</title>
@@ -1126,14 +1238,6 @@
       <pubDate>Mon, 30 Nov 2026 18:39:51 GMT</pubDate>
       <category>Healthcare</category>
       <description>Allara Health · Remote (Philippines) · Healthcare</description>
-    </item>
-    <item>
-      <title>Manager, SMB Regional Sales at GitLab</title>
-      <link>https://job-boards.greenhouse.io/gitlab/jobs/8963537002</link>
-      <guid isPermaLink="false">greenhouse:gitlab:8963537002</guid>
-      <pubDate>Mon, 30 Nov 2026 18:38:09 GMT</pubDate>
-      <category>Sales</category>
-      <description>GitLab · Remote Ireland; Remote, France; Remote, Germany; Remote, Spain; Remote, United Kingdom · Sales</description>
     </item>
     <item>
       <title>Senior Developer, Enterprise Tenants and Policies at 1Password</title>

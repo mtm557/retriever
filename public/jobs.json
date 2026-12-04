@@ -1,9 +1,201 @@
 {
-  "generatedAt": "2026-12-04T08:14:46.895Z",
+  "generatedAt": "2026-12-04T17:06:17.583Z",
   "sample": false,
   "companyCount": 50,
   "failedCompanies": [],
   "jobs": [
+    {
+      "id": "greenhouse:twochairs:8970993002",
+      "title": "Associate People Business Partner",
+      "company": "Two Chairs",
+      "companyKey": "greenhouse:twochairs",
+      "location": "Remote, United States",
+      "url": "https://www.twochairs.com/jobs?gh_jid=8970993002",
+      "department": "People",
+      "type": "",
+      "field": "Operations",
+      "salary": null,
+      "postedAt": "2026-12-04T17:00:42.000Z",
+      "firstSeen": "2026-12-04T17:06:17.583Z"
+    },
+    {
+      "id": "greenhouse:mozilla:8356685",
+      "title": "AI Policy Manager",
+      "company": "Mozilla",
+      "companyKey": "greenhouse:mozilla",
+      "location": "Remote US",
+      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8356685",
+      "department": "Marketing",
+      "type": "",
+      "field": "Software",
+      "salary": {
+        "min": 137000,
+        "max": 183000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-04T16:43:04.000Z",
+      "firstSeen": "2026-12-04T17:06:17.583Z"
+    },
+    {
+      "id": "greenhouse:grafanalabs:6280752004",
+      "title": "People Technology Analyst | United Kingdom | Remote",
+      "company": "Grafana Labs",
+      "companyKey": "greenhouse:grafanalabs",
+      "location": "United Kingdom (Remote)",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6280752004",
+      "department": "People",
+      "type": "",
+      "field": "Operations",
+      "salary": null,
+      "postedAt": "2026-12-04T16:19:14.000Z",
+      "firstSeen": "2026-12-04T17:06:17.583Z"
+    },
+    {
+      "id": "ashby:1password:a3078b9e-113f-4067-959b-abaf4dc0363e",
+      "title": "Director of Product Management, Agentic Identity",
+      "company": "1Password",
+      "companyKey": "ashby:1password",
+      "location": "Remote (United States)",
+      "url": "https://jobs.ashbyhq.com/1password/a3078b9e-113f-4067-959b-abaf4dc0363e",
+      "department": "Apono",
+      "type": "Full-time",
+      "field": "Software",
+      "salary": null,
+      "postedAt": "2026-12-04T15:22:10.390Z",
+      "firstSeen": "2026-12-04T17:06:17.583Z"
+    },
+    {
+      "id": "greenhouse:talkspace:6280710004",
+      "title": "Consultant Engagement Manager",
+      "company": "Talkspace",
+      "companyKey": "greenhouse:talkspace",
+      "location": "Remote",
+      "url": "https://www.talkspace.com/careers/job?gh_jid=6280710004",
+      "department": "G&A",
+      "type": "",
+      "field": "Healthcare",
+      "salary": null,
+      "postedAt": "2026-12-04T15:02:16.000Z",
+      "firstSeen": "2026-12-04T17:06:17.583Z"
+    },
+    {
+      "id": "greenhouse:talkspace:6280708004",
+      "title": "West/East BDR",
+      "company": "Talkspace",
+      "companyKey": "greenhouse:talkspace",
+      "location": "Remote",
+      "url": "https://www.talkspace.com/careers/job?gh_jid=6280708004",
+      "department": "G&A",
+      "type": "",
+      "field": "Sales",
+      "salary": null,
+      "postedAt": "2026-12-04T15:01:30.000Z",
+      "firstSeen": "2026-12-04T17:06:17.583Z"
+    },
+    {
+      "id": "greenhouse:talkspace:6280706004",
+      "title": "Consultant AE",
+      "company": "Talkspace",
+      "companyKey": "greenhouse:talkspace",
+      "location": "Remote",
+      "url": "https://www.talkspace.com/careers/job?gh_jid=6280706004",
+      "department": "G&A",
+      "type": "",
+      "field": "Healthcare",
+      "salary": null,
+      "postedAt": "2026-12-04T15:00:45.000Z",
+      "firstSeen": "2026-12-04T17:06:17.583Z"
+    },
+    {
+      "id": "ashby:supabase:58bdebab-b544-41df-8c25-de6c7ba60723",
+      "title": "Software Engineer, Observability - Logging (Japan, Singapore)",
+      "company": "Supabase",
+      "companyKey": "ashby:supabase",
+      "location": "Remote, APAC",
+      "url": "https://jobs.ashbyhq.com/supabase/58bdebab-b544-41df-8c25-de6c7ba60723",
+      "department": "Engineering",
+      "type": "Full-time",
+      "field": "Software",
+      "salary": null,
+      "postedAt": "2026-12-04T14:52:04.353Z",
+      "firstSeen": "2026-12-04T17:06:17.583Z"
+    },
+    {
+      "id": "greenhouse:gitlab:8965167002",
+      "title": "Strategic Account Executive, Financial Services - US West",
+      "company": "GitLab",
+      "companyKey": "greenhouse:gitlab",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8965167002",
+      "department": "AMER - Enterprise",
+      "type": "",
+      "field": "Sales",
+      "salary": {
+        "min": 114800,
+        "max": 186600,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-04T14:14:29.000Z",
+      "firstSeen": "2026-12-04T17:06:17.583Z"
+    },
+    {
+      "id": "greenhouse:grafanalabs:6267105004",
+      "title": "Regional Sales Director, Growth (Germany)",
+      "company": "Grafana Labs",
+      "companyKey": "greenhouse:grafanalabs",
+      "location": "Germany (Remote)",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6267105004",
+      "department": "Sales (EMEA)",
+      "type": "",
+      "field": "Sales",
+      "salary": null,
+      "postedAt": "2026-12-04T13:54:23.000Z",
+      "firstSeen": "2026-12-04T17:06:17.583Z"
+    },
+    {
+      "id": "greenhouse:gitlab:8968272002",
+      "title": "Senior Solutions Architect",
+      "company": "GitLab",
+      "companyKey": "greenhouse:gitlab",
+      "location": "Remote, Germany",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8968272002",
+      "department": "SA",
+      "type": "",
+      "field": "Software",
+      "salary": null,
+      "postedAt": "2026-12-04T11:48:06.000Z",
+      "firstSeen": "2026-12-04T17:06:17.583Z"
+    },
+    {
+      "id": "ashby:posthog:a1639467-d34d-4817-835a-b4b5be320129",
+      "title": "Talent Partner",
+      "company": "PostHog",
+      "companyKey": "ashby:posthog",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/PostHog/a1639467-d34d-4817-835a-b4b5be320129",
+      "department": "People & Ops",
+      "type": "Full-time",
+      "field": "Operations",
+      "salary": null,
+      "postedAt": "2026-12-04T10:32:40.100Z",
+      "firstSeen": "2026-12-04T17:06:17.583Z"
+    },
+    {
+      "id": "lever:lyrahealth:31acd1ce-02b0-413b-9070-f53e330078e0",
+      "title": "Senior HR Business Partner",
+      "company": "Lyra Health",
+      "companyKey": "lever:lyrahealth",
+      "location": "Remote (London)",
+      "url": "https://jobs.lever.co/lyrahealth/31acd1ce-02b0-413b-9070-f53e330078e0",
+      "department": "People",
+      "type": "Full-time",
+      "field": "Operations",
+      "salary": null,
+      "postedAt": "2026-12-04T09:58:45.190Z",
+      "firstSeen": "2026-12-04T17:06:17.583Z"
+    },
     {
       "id": "greenhouse:omadahealth:8439482",
       "title": "Supply Chain Program Management, Program Manager II",
@@ -1180,6 +1372,25 @@
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
+      "id": "lever:aledade:89f54de8-c80a-412e-b37d-123ab7b372d1",
+      "title": "Care Manager, Remote in Maryland",
+      "company": "Aledade",
+      "companyKey": "lever:aledade",
+      "location": "Remote (Bethesda, MD)",
+      "url": "https://jobs.lever.co/aledade/89f54de8-c80a-412e-b37d-123ab7b372d1",
+      "department": "Provider Networks",
+      "type": "Full Time",
+      "field": "Healthcare",
+      "salary": {
+        "min": 70000,
+        "max": 85000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-02T18:01:57.859Z",
+      "firstSeen": "2026-12-04T17:06:17.583Z"
+    },
+    {
       "id": "greenhouse:wikimedia:8432041",
       "title": "Senior Software Engineer (Security)",
       "company": "Wikimedia Foundation",
@@ -2044,7 +2255,7 @@
       "title": "SMB Account Executive, Growth",
       "company": "GitLab",
       "companyKey": "greenhouse:gitlab",
-      "location": "Remote, Canada; Remote, United Kingdom",
+      "location": "Remote, Canada; Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8962940002",
       "department": "Global Digital - AMER",
       "type": "",
@@ -2267,20 +2478,6 @@
       "field": "Healthcare",
       "salary": null,
       "postedAt": "2026-11-30T18:39:51.495Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:gitlab:8963537002",
-      "title": "Manager, SMB Regional Sales",
-      "company": "GitLab",
-      "companyKey": "greenhouse:gitlab",
-      "location": "Remote Ireland; Remote, France; Remote, Germany; Remote, Spain; Remote, United Kingdom",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8963537002",
-      "department": "Global Digital - EMEA",
-      "type": "",
-      "field": "Sales",
-      "salary": null,
-      "postedAt": "2026-11-30T18:38:09.000Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
@@ -3027,20 +3224,6 @@
       "field": "Customer success",
       "salary": null,
       "postedAt": "2026-11-25T12:32:17.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:oyster:6aac1272-c8a4-49d2-b390-b31e5e6985b2",
-      "title": "Payroll Specialist (France)",
-      "company": "Oyster",
-      "companyKey": "ashby:oyster",
-      "location": "Remote (EMEA)",
-      "url": "https://jobs.ashbyhq.com/oyster/6aac1272-c8a4-49d2-b390-b31e5e6985b2",
-      "department": "Operations",
-      "type": "Contract",
-      "field": "Operations",
-      "salary": null,
-      "postedAt": "2026-11-25T10:30:13.389Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
@@ -5357,25 +5540,6 @@
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
-      "id": "lever:aledade:4b59dfc7-b956-480d-9144-b777fced0055",
-      "title": "Program Coordinator, CACP (Remote)",
-      "company": "Aledade",
-      "companyKey": "lever:aledade",
-      "location": "Remote, United States",
-      "url": "https://jobs.lever.co/aledade/4b59dfc7-b956-480d-9144-b777fced0055",
-      "department": "Aledade Plus",
-      "type": "Full Time",
-      "field": "Operations",
-      "salary": {
-        "min": 24.52,
-        "max": 34,
-        "currency": "USD",
-        "period": "hour"
-      },
-      "postedAt": "2026-11-20T18:40:38.449Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
       "id": "ashby:equip:9e377861-90ce-4ba0-bfc4-da3320761a0c",
       "title": "Fully Licensed Therapist- Remote (Illinois)",
       "company": "Equip Health",
@@ -7139,20 +7303,6 @@
         "period": "year"
       },
       "postedAt": "2026-11-18T17:05:37.773Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "lever:lyrahealth:c8f3e365-f1c4-4ba7-9e2e-c90653afb60a",
-      "title": "Psychiatrist - Child & Adolescent - 1099 Contractor (Virtual) - West Virginia",
-      "company": "Lyra Health",
-      "companyKey": "lever:lyrahealth",
-      "location": "Remote (West Virginia)",
-      "url": "https://jobs.lever.co/lyrahealth/c8f3e365-f1c4-4ba7-9e2e-c90653afb60a",
-      "department": "Provider Network Development",
-      "type": "Contract",
-      "field": "Healthcare",
-      "salary": null,
-      "postedAt": "2026-11-18T16:20:40.666Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
@@ -8975,20 +9125,6 @@
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
-      "id": "greenhouse:grafanalabs:6261013004",
-      "title": "Senior Full Stack Engineer | Experimentation - Product Analytics | NASA | Remote",
-      "company": "Grafana Labs",
-      "companyKey": "greenhouse:grafanalabs",
-      "location": "United States (Remote)",
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6261013004",
-      "department": "R&D: Observability ",
-      "type": "",
-      "field": "Software",
-      "salary": null,
-      "postedAt": "2026-11-13T11:38:25.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
       "id": "greenhouse:grafanalabs:6230719004",
       "title": "Major Account Executive | Remote | Sweden",
       "company": "Grafana Labs",
@@ -9452,76 +9588,6 @@
         "period": "hour"
       },
       "postedAt": "2026-11-12T16:29:47.958Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:grafanalabs:6256187004",
-      "title": "Senior Full Stack Engineer | Experimentation - Product Analytics | Sweden | Remote",
-      "company": "Grafana Labs",
-      "companyKey": "greenhouse:grafanalabs",
-      "location": "Sweden (Remote)",
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6256187004",
-      "department": "R&D: Observability ",
-      "type": "",
-      "field": "Software",
-      "salary": null,
-      "postedAt": "2026-11-12T15:47:11.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:grafanalabs:6256075004",
-      "title": "Senior Full Stack Engineer | Experimentation - Product Analytics | Germany | Remote",
-      "company": "Grafana Labs",
-      "companyKey": "greenhouse:grafanalabs",
-      "location": "Germany (Remote)",
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6256075004",
-      "department": "R&D: Observability ",
-      "type": "",
-      "field": "Software",
-      "salary": null,
-      "postedAt": "2026-11-12T15:44:03.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:grafanalabs:6256077004",
-      "title": "Senior Full Stack Engineer | Experimentation - Product Analytics | Spain | Remote",
-      "company": "Grafana Labs",
-      "companyKey": "greenhouse:grafanalabs",
-      "location": "Spain (Remote)",
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6256077004",
-      "department": "R&D: Observability ",
-      "type": "",
-      "field": "Software",
-      "salary": null,
-      "postedAt": "2026-11-12T15:43:26.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:grafanalabs:6256078004",
-      "title": "Senior Full Stack Engineer | Experimentation - Product Analytics | Ireland | Remote",
-      "company": "Grafana Labs",
-      "companyKey": "greenhouse:grafanalabs",
-      "location": "Republic of Ireland (Remote)",
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6256078004",
-      "department": "R&D: Observability ",
-      "type": "",
-      "field": "Software",
-      "salary": null,
-      "postedAt": "2026-11-12T15:42:55.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:grafanalabs:6256074004",
-      "title": "Senior Full Stack Engineer | Experimentation - Product Analytics | UK | Remote",
-      "company": "Grafana Labs",
-      "companyKey": "greenhouse:grafanalabs",
-      "location": "United Kingdom (Remote)",
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6256074004",
-      "department": "R&D: Observability ",
-      "type": "",
-      "field": "Software",
-      "salary": null,
-      "postedAt": "2026-11-12T15:42:10.000Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
@@ -14212,20 +14278,6 @@
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
-      "id": "ashby:1password:df976191-4e03-46df-ba5d-59ef6777d8e8",
-      "title": "Senior Implementation Consultant (French)",
-      "company": "1Password",
-      "companyKey": "ashby:1password",
-      "location": "Remote (United Kingdom)",
-      "url": "https://jobs.ashbyhq.com/1password/df976191-4e03-46df-ba5d-59ef6777d8e8",
-      "department": "GTM",
-      "type": "Full-time",
-      "field": "Customer success",
-      "salary": null,
-      "postedAt": "2026-11-05T14:53:05.265Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
       "id": "greenhouse:gitlab:8921443002",
       "title": "Commercial Account Executive, Belux",
       "company": "GitLab",
@@ -14256,20 +14308,6 @@
         "period": "year"
       },
       "postedAt": "2026-11-05T14:35:04.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:grafanalabs:6250365004",
-      "title": "Senior Solutions Engineer | Switzerland | Remote",
-      "company": "Grafana Labs",
-      "companyKey": "greenhouse:grafanalabs",
-      "location": "Switzerland (Remote)",
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6250365004",
-      "department": "Solutions Engineering (EMEA)",
-      "type": "",
-      "field": "Software",
-      "salary": null,
-      "postedAt": "2026-11-05T14:04:23.000Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
@@ -14487,213 +14525,6 @@
         "period": "year"
       },
       "postedAt": "2026-11-04T17:07:23.631Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "lever:aledade:9a85220b-96f1-431a-bb89-ab8c38ce5fef",
-      "title": "Account Manager Enterprise Partnerships, Greater Philadelphia Area",
-      "company": "Aledade",
-      "companyKey": "lever:aledade",
-      "location": "Remote (Philadelphia, PA)",
-      "url": "https://jobs.lever.co/aledade/9a85220b-96f1-431a-bb89-ab8c38ce5fef",
-      "department": "Provider Networks",
-      "type": "Full Time",
-      "field": "Customer success",
-      "salary": {
-        "min": 85000,
-        "max": 115000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-04T16:47:24.178Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:cadencehealth:4727133006",
-      "title": "Licensed Practical Nurse – NY license required",
-      "company": "Cadence",
-      "companyKey": "greenhouse:cadencehealth",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/cadencehealth/jobs/4727133006",
-      "department": "Clinical Navigators",
-      "type": "",
-      "field": "Healthcare",
-      "salary": null,
-      "postedAt": "2026-11-04T16:47:11.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mercury:6248646004",
-      "title": "Staff Data Scientist - Credit and Lending ML",
-      "company": "Mercury",
-      "companyKey": "greenhouse:mercury",
-      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
-      "url": "https://job-boards.greenhouse.io/mercury/jobs/6248646004",
-      "department": "Data",
-      "type": "",
-      "field": "Software",
-      "salary": {
-        "min": 239000,
-        "max": 298800,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-04T16:44:21.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:rula:e8199b05-339f-4924-b545-56c6ce2d650c",
-      "title": "Head of Provider Growth Strategy & Operations",
-      "company": "Rula Health",
-      "companyKey": "ashby:rula",
-      "location": "Remote - United States",
-      "url": "https://jobs.ashbyhq.com/rula/e8199b05-339f-4924-b545-56c6ce2d650c",
-      "department": "Operations",
-      "type": "Full-time",
-      "field": "Sales",
-      "salary": {
-        "min": 247500,
-        "max": 293645,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-04T16:39:20.283Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mercury:6248613004",
-      "title": "Senior Data Scientist - Credit and Lending ML",
-      "company": "Mercury",
-      "companyKey": "greenhouse:mercury",
-      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
-      "url": "https://job-boards.greenhouse.io/mercury/jobs/6248613004",
-      "department": "Data",
-      "type": "",
-      "field": "Software",
-      "salary": {
-        "min": 166600,
-        "max": 250900,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-04T16:33:11.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:gitlab:8927560002",
-      "title": "Senior Journey Architect",
-      "company": "GitLab",
-      "companyKey": "greenhouse:gitlab",
-      "location": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8927560002",
-      "department": "Customer Success",
-      "type": "",
-      "field": "Software",
-      "salary": null,
-      "postedAt": "2026-11-04T16:27:04.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "lever:includedhealth:59e48dd5-b7c4-4e5c-9afa-45ba6a7fe324",
-      "title": "Associate Medical Director, Behavioral Health",
-      "company": "Included Health",
-      "companyKey": "lever:includedhealth",
-      "location": "Remote",
-      "url": "https://jobs.lever.co/includedhealth/59e48dd5-b7c4-4e5c-9afa-45ba6a7fe324",
-      "department": "Clinical Strategy and Services",
-      "type": "Full-Time",
-      "field": "Healthcare",
-      "salary": null,
-      "postedAt": "2026-11-04T16:26:07.490Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:grafanalabs:6226999004",
-      "title": "Senior FullStack Engineer - Grafana Catalog | US | Remote",
-      "company": "Grafana Labs",
-      "companyKey": "greenhouse:grafanalabs",
-      "location": "United States (Remote)",
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6226999004",
-      "department": "R&D: Grafana",
-      "type": "",
-      "field": "Software",
-      "salary": null,
-      "postedAt": "2026-11-04T16:25:34.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:grafanalabs:6226998004",
-      "title": "Senior FullStack Engineer - Grafana Catalog | Canada| Remote",
-      "company": "Grafana Labs",
-      "companyKey": "greenhouse:grafanalabs",
-      "location": "Canada (Remote)",
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6226998004",
-      "department": "R&D: Grafana",
-      "type": "",
-      "field": "Software",
-      "salary": null,
-      "postedAt": "2026-11-04T16:25:20.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:gitlab:8929514002",
-      "title": "Renewals Manager, Public Sector",
-      "company": "GitLab",
-      "companyKey": "greenhouse:gitlab",
-      "location": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8929514002",
-      "department": "Renewals - PubSec",
-      "type": "",
-      "field": "Software",
-      "salary": {
-        "min": 65520,
-        "max": 110880,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-04T16:24:53.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:gitlab:8929477002",
-      "title": "Manager, Customer Success Manager (PubSec)",
-      "company": "GitLab",
-      "companyKey": "greenhouse:gitlab",
-      "location": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8929477002",
-      "department": "Customer Success - PubSec",
-      "type": "",
-      "field": "Customer success",
-      "salary": null,
-      "postedAt": "2026-11-04T16:24:30.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:supabase:985abb8d-cb2b-4f32-97d7-497e9f89e3ce",
-      "title": "Senior Developer Relations, Twitter Brand Rep",
-      "company": "Supabase",
-      "companyKey": "ashby:supabase",
-      "location": "Remote, Global",
-      "url": "https://jobs.ashbyhq.com/supabase/985abb8d-cb2b-4f32-97d7-497e9f89e3ce",
-      "department": "Marketing",
-      "type": "Full-time",
-      "field": "Software",
-      "salary": null,
-      "postedAt": "2026-11-04T14:33:58.224Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mavenclinic:8929932002",
-      "title": "Senior Associate, Client Success",
-      "company": "Maven Clinic",
-      "companyKey": "greenhouse:mavenclinic",
-      "location": "New York, NY; Remote, US (Hub cities)",
-      "url": "https://job-boards.greenhouse.io/mavenclinic/jobs/8929932002",
-      "department": "Client Success",
-      "type": "",
-      "field": "Customer success",
-      "salary": null,
-      "postedAt": "2026-11-04T14:29:46.000Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
     }
   ]
