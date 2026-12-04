@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -37,18 +37,7 @@ jobs:
         env:
           SITE_URL: ${{ vars.SITE_URL }}
 
-      - name: Save job data
-        run: |
-          git config user.name "retriever-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/jobs.json public/feed.xml data/state.json
-          if git diff --cached --quiet; then
-            echo "No changes to save"
-          else
-            git commit -m "Update jobs [skip ci]"
-            git push
-          fi
-
+      # Publish first, so a problem saving the data never holds back the site.
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
@@ -57,3 +46,31 @@ jobs:
 
       - id: deploy
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      # GitHub sometimes can't find the just-uploaded site for a few seconds. Try once more.
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+
+      - id: deploy_retry
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+
+      - name: Save job data
+        run: |
+          git config user.name "retriever-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Commit only the data files, on top of the newest main (another run or a push may have moved it).
+          mkdir -p "$RUNNER_TEMP/data"
+          cp public/jobs.json public/feed.xml data/state.json "$RUNNER_TEMP/data/"
+          git fetch --quiet origin main
+          git checkout --quiet --force -B main origin/main
+          cp "$RUNNER_TEMP/data/jobs.json" "$RUNNER_TEMP/data/feed.xml" public/
+          cp "$RUNNER_TEMP/data/state.json" data/
+          git add public/jobs.json public/feed.xml data/state.json
+          if git diff --cached --quiet; then
+            echo "No changes to save"
+          else
+            git commit -m "Update jobs [skip ci]"
+            git push origin main
+          fi
