@@ -1,0 +1,12 @@
+{
+  "name": "retriever",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Retriever: fresh remote jobs, fetched straight from company career pages.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "fetch": "node scripts/fetch-jobs.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}

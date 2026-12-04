@@ -1,0 +1,179 @@
+// Fetches remote jobs from every company in companies.json and writes public/jobs.json.
+// Run it with:  node scripts/fetch-jobs.mjs
+// GitHub Actions runs it every hour (see .github/workflows/update-jobs.yml).
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import {
+  greenhouseIsRemote, normalizeGreenhouse,
+  leverIsRemote, normalizeLever,
+  ashbyIsRemote, normalizeAshby,
+  decidePostedAt, isTooOld, sortJobs
+} from './lib.mjs';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const USER_AGENT = 'RetrieverJobsBot/1.0 (remote job board; reads public job-board APIs only)';
+const MAX_DETAIL_CALLS_PER_RUN = 300; // Greenhouse needs one extra call per job for its publish date and pay
+const STATE_KEEP_DAYS = 45;
+
+async function readJson(file, fallback) {
+  try { return JSON.parse(await readFile(file, 'utf8')); } catch { return fallback; }
+}
+
+async function writeJson(file, data) {
+  await mkdir(path.dirname(file), { recursive: true });
+  await writeFile(file, JSON.stringify(data, null, 2) + '\n');
+}
+
+async function getJson(fetchImpl, url) {
+  const res = await fetchImpl(url, {
+    headers: { 'user-agent': USER_AGENT, accept: 'application/json' },
+    signal: AbortSignal.timeout(30000)
+  });
+  if (!res.ok) throw new Error(`HTTP ${res.status} from ${url}`);
+  return res.json();
+}
+
+async function mapLimit(items, limit, fn) {
+  const results = new Array(items.length);
+  let next = 0;
+  async function worker() {
+    while (next < items.length) {
+      const i = next++;
+      results[i] = await fn(items[i], i);
+    }
+  }
+  await Promise.all(Array.from({ length: Math.min(limit, items.length) }, worker));
+  return results;
+}
+
+export async function fetchCompany(company, { fetchImpl, state, budget }) {
+  const slug = encodeURIComponent(company.slug);
+
+  if (company.ats === 'greenhouse') {
+    const base = `https://boards-api.greenhouse.io/v1/boards/${slug}/jobs`;
+    const data = await getJson(fetchImpl, base);
+    if (!data || !Array.isArray(data.jobs)) throw new Error(`Unexpected Greenhouse response for ${company.slug}`);
+    const remote = data.jobs.filter((j) => greenhouseIsRemote(j, company));
+    return mapLimit(remote, 4, async (job) => {
+      const id = `greenhouse:${company.slug}:${job.id}`;
+      const cached = state.jobs[id];
+      if (cached && cached.detailFetched) return normalizeGreenhouse(job, company, null, cached);
+      if (budget.left <= 0) return normalizeGreenhouse(job, company, null, null);
+      budget.left -= 1;
+      let detail = null;
+      try { detail = await getJson(fetchImpl, `${base}/${job.id}?pay_transparency=true`); } catch { detail = null; }
+      const n = normalizeGreenhouse(job, company, detail, null);
+      return detail ? { ...n, _detailFetched: true } : n;
+    });
+  }
+
+  if (company.ats === 'lever') {
+    const data = await getJson(fetchImpl, `https://api.lever.co/v0/postings/${slug}?mode=json`);
+    if (!Array.isArray(data)) throw new Error(`Unexpected Lever response for ${company.slug}`);
+    return data.filter(leverIsRemote).map((p) => normalizeLever(p, company));
+  }
+
+  if (company.ats === 'ashby') {
+    const data = await getJson(fetchImpl, `https://api.ashbyhq.com/posting-api/job-board/${slug}?includeCompensation=true`);
+    if (!data || !Array.isArray(data.jobs)) throw new Error(`Unexpected Ashby response for ${company.slug}`);
+    return data.jobs.filter(ashbyIsRemote).map((j) => normalizeAshby(j, company));
+  }
+
+  throw new Error(`Unknown ats "${company.ats}" for ${company.name}`);
+}
+
+export async function run({ fetchImpl = globalThis.fetch, now = new Date(), root = ROOT, log = console.log } = {}) {
+  const companies = await readJson(path.join(root, 'companies.json'), null);
+  if (!Array.isArray(companies) || companies.length === 0) throw new Error('companies.json is missing or empty');
+
+  const statePath = path.join(root, 'data', 'state.json');
+  const outPath = path.join(root, 'public', 'jobs.json');
+  const state = await readJson(statePath, { companies: {}, jobs: {} });
+  state.companies ||= {};
+  state.jobs ||= {};
+  const previous = await readJson(outPath, { jobs: [] });
+
+  const nowIso = now.toISOString();
+  const nowMs = now.getTime();
+  const budget = { left: MAX_DETAIL_CALLS_PER_RUN };
+  const out = [];
+  const failures = [];
+
+  for (const company of companies) {
+    const key = `${company.ats}:${company.slug}`;
+    let jobs;
+    try {
+      jobs = await fetchCompany(company, { fetchImpl, state, budget });
+    } catch (err) {
+      failures.push(company.name);
+      log(`! ${company.name}: ${err.message} (keeping its last known jobs)`);
+      out.push(...(previous.jobs || []).filter((j) => j.companyKey === key && !isTooOld(j, nowMs)));
+      continue;
+    }
+
+    const companyKnownBefore = Boolean(state.companies[key]);
+    if (!companyKnownBefore) state.companies[key] = nowIso;
+
+    for (const job of jobs) {
+      if (!job.title || !job.url) continue;
+      let s = state.jobs[job.id];
+      if (!s) s = state.jobs[job.id] = { firstSeen: nowIso, baseline: !companyKnownBefore };
+      s.lastSeen = nowIso;
+      if (job._detailFetched) {
+        s.detailFetched = true;
+        s.salary = job.salary || null;
+        s.atsPostedAt = job.atsPostedAt || null;
+        s.department = job.department || '';
+      }
+      const postedAt = decidePostedAt({
+        atsPostedAt: job.atsPostedAt || s.atsPostedAt || null,
+        firstSeen: s.firstSeen,
+        companyKnownBefore: !s.baseline,
+        nowIso
+      });
+      const record = {
+        id: job.id,
+        title: job.title,
+        company: job.company,
+        companyKey: key,
+        location: job.location,
+        url: job.url,
+        department: job.department,
+        type: job.type,
+        field: job.field,
+        salary: job.salary || s.salary || null,
+        postedAt,
+        firstSeen: s.firstSeen
+      };
+      if (!isTooOld(record, nowMs)) out.push(record);
+    }
+    log(`✓ ${company.name}: ${jobs.length} remote jobs`);
+  }
+
+  if (failures.length === companies.length) {
+    throw new Error('Every company failed to load, so jobs.json was left unchanged');
+  }
+
+  const cutoff = nowMs - STATE_KEEP_DAYS * 86400000;
+  for (const [id, s] of Object.entries(state.jobs)) {
+    if (!s.lastSeen || new Date(s.lastSeen).getTime() < cutoff) delete state.jobs[id];
+  }
+
+  const seen = new Set();
+  const jobsOut = sortJobs(out).filter((j) => (seen.has(j.id) ? false : seen.add(j.id)));
+  await writeJson(outPath, {
+    generatedAt: nowIso,
+    sample: false,
+    companyCount: companies.length,
+    failedCompanies: failures,
+    jobs: jobsOut
+  });
+  await writeJson(statePath, state);
+  log(`Wrote ${jobsOut.length} jobs from ${companies.length - failures.length}/${companies.length} companies.`);
+  return { jobs: jobsOut.length, failures };
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  run().catch((err) => { console.error(err.message); process.exit(1); });
+}
