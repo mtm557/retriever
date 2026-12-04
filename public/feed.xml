@@ -6,7 +6,111 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 17:06:17 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:57:26 GMT</lastBuildDate>
+    <item>
+      <title>Senior Recruiter, Revenue &amp; Growth at Included Health</title>
+      <link>https://jobs.lever.co/includedhealth/f19450cf-6a33-4129-862e-7c3382bb78c6</link>
+      <guid isPermaLink="false">lever:includedhealth:f19450cf-6a33-4129-862e-7c3382bb78c6</guid>
+      <pubDate>Fri, 04 Dec 2026 23:38:59 GMT</pubDate>
+      <category>Sales</category>
+      <description>Included Health · Remote · Sales</description>
+    </item>
+    <item>
+      <title>Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff) at GitLab</title>
+      <link>https://job-boards.greenhouse.io/gitlab/jobs/8973337002</link>
+      <guid isPermaLink="false">greenhouse:gitlab:8973337002</guid>
+      <pubDate>Fri, 04 Dec 2026 22:23:46 GMT</pubDate>
+      <category>Software</category>
+      <description>GitLab · Remote, Canada · Software</description>
+    </item>
+    <item>
+      <title>Senior Engineering Manager, Infrastructure at Maven Clinic</title>
+      <link>https://job-boards.greenhouse.io/mavenclinic/jobs/8973329002</link>
+      <guid isPermaLink="false">greenhouse:mavenclinic:8973329002</guid>
+      <pubDate>Fri, 04 Dec 2026 22:20:01 GMT</pubDate>
+      <category>Software</category>
+      <description>Maven Clinic · New York, NY; Remote, US (Hub cities) · Software</description>
+    </item>
+    <item>
+      <title>Clinical Partnerships Representative (California, Central Coast) at Equip Health</title>
+      <link>https://jobs.ashbyhq.com/equip/3bda1c32-b0a7-4a83-bbea-8c718e062170</link>
+      <guid isPermaLink="false">ashby:equip:3bda1c32-b0a7-4a83-bbea-8c718e062170</guid>
+      <pubDate>Fri, 04 Dec 2026 22:16:04 GMT</pubDate>
+      <category>Sales</category>
+      <description>Equip Health · Remote - USA · USD 105,000 per year · Sales</description>
+    </item>
+    <item>
+      <title>Senior Staff SRE, Architecture Engineering: Hosted Runners at GitLab</title>
+      <link>https://job-boards.greenhouse.io/gitlab/jobs/8973240002</link>
+      <guid isPermaLink="false">greenhouse:gitlab:8973240002</guid>
+      <pubDate>Fri, 04 Dec 2026 21:52:30 GMT</pubDate>
+      <category>Software</category>
+      <description>GitLab · Remote, Canada · Software</description>
+    </item>
+    <item>
+      <title>Senior Staff SRE, Architecture Engineering: Hosted Runners at GitLab</title>
+      <link>https://job-boards.greenhouse.io/gitlab/jobs/8973239002</link>
+      <guid isPermaLink="false">greenhouse:gitlab:8973239002</guid>
+      <pubDate>Fri, 04 Dec 2026 21:51:42 GMT</pubDate>
+      <category>Software</category>
+      <description>GitLab · Remote, United Kingdom · Software</description>
+    </item>
+    <item>
+      <title>Senior Self-Serve Campaigns Manager at 1Password</title>
+      <link>https://jobs.ashbyhq.com/1password/e9ad0adf-1b16-444c-9b32-e00dfa2c46dd</link>
+      <guid isPermaLink="false">ashby:1password:e9ad0adf-1b16-444c-9b32-e00dfa2c46dd</guid>
+      <pubDate>Fri, 04 Dec 2026 20:42:25 GMT</pubDate>
+      <category>Software</category>
+      <description>1Password · Remote (United States | Canada) · Software</description>
+    </item>
+    <item>
+      <title>Compliance Lead at Headway</title>
+      <link>https://jobs.ashbyhq.com/headway/8b6c7f66-f58e-4e5b-946f-bcbef48090e4</link>
+      <guid isPermaLink="false">ashby:headway:8b6c7f66-f58e-4e5b-946f-bcbef48090e4</guid>
+      <pubDate>Fri, 04 Dec 2026 20:13:52 GMT</pubDate>
+      <category>Healthcare</category>
+      <description>Headway · Remote · USD 95,200–140,000 per year · Healthcare</description>
+    </item>
+    <item>
+      <title>Staff Technical Program Manager (Remote) at Rula Health</title>
+      <link>https://jobs.ashbyhq.com/rula/6be20050-555c-465e-8c97-2e328bcf4e75</link>
+      <guid isPermaLink="false">ashby:rula:6be20050-555c-465e-8c97-2e328bcf4e75</guid>
+      <pubDate>Fri, 04 Dec 2026 20:11:35 GMT</pubDate>
+      <category>Operations</category>
+      <description>Rula Health · Remote - United States · USD 180,000–221,000 per year · Operations</description>
+    </item>
+    <item>
+      <title>Fully Licensed Therapist- Remote (Pennsylvania) at Equip Health</title>
+      <link>https://jobs.ashbyhq.com/equip/e0c6657c-ea61-4909-b6c5-9728db985d53</link>
+      <guid isPermaLink="false">ashby:equip:e0c6657c-ea61-4909-b6c5-9728db985d53</guid>
+      <pubDate>Fri, 04 Dec 2026 18:03:19 GMT</pubDate>
+      <category>Healthcare</category>
+      <description>Equip Health · Remote (Pennsylvania) · USD 71,000–92,000 per year · Healthcare</description>
+    </item>
+    <item>
+      <title>People Technology Analyst | Spain | Remote at Grafana Labs</title>
+      <link>https://job-boards.greenhouse.io/grafanalabs/jobs/6280757004</link>
+      <guid isPermaLink="false">greenhouse:grafanalabs:6280757004</guid>
+      <pubDate>Fri, 04 Dec 2026 17:42:01 GMT</pubDate>
+      <category>Operations</category>
+      <description>Grafana Labs · Spain (Remote) · Operations</description>
+    </item>
+    <item>
+      <title>People Technology Analyst | Germany | Remote at Grafana Labs</title>
+      <link>https://job-boards.greenhouse.io/grafanalabs/jobs/6280935004</link>
+      <guid isPermaLink="false">greenhouse:grafanalabs:6280935004</guid>
+      <pubDate>Fri, 04 Dec 2026 17:41:58 GMT</pubDate>
+      <category>Operations</category>
+      <description>Grafana Labs · Germany (Remote) · Operations</description>
+    </item>
+    <item>
+      <title>Patient Billing Support Specialist at Midi Health</title>
+      <link>https://job-boards.greenhouse.io/midihealth/jobs/4754329005</link>
+      <guid isPermaLink="false">greenhouse:midihealth:4754329005</guid>
+      <pubDate>Fri, 04 Dec 2026 17:19:48 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Midi Health · Remote · Customer success</description>
+    </item>
     <item>
       <title>Associate People Business Partner at Two Chairs</title>
       <link>https://www.twochairs.com/jobs?gh_jid=8970993002</link>
@@ -14,6 +118,14 @@
       <pubDate>Fri, 04 Dec 2026 17:00:42 GMT</pubDate>
       <category>Operations</category>
       <description>Two Chairs · Remote, United States · Operations</description>
+    </item>
+    <item>
+      <title>People Technology Analyst | Ireland| Remote at Grafana Labs</title>
+      <link>https://job-boards.greenhouse.io/grafanalabs/jobs/6280754004</link>
+      <guid isPermaLink="false">greenhouse:grafanalabs:6280754004</guid>
+      <pubDate>Fri, 04 Dec 2026 16:44:00 GMT</pubDate>
+      <category>Operations</category>
+      <description>Grafana Labs · Republic of Ireland (Remote) · Operations</description>
     </item>
     <item>
       <title>AI Policy Manager at Mozilla</title>
@@ -96,7 +208,7 @@
       <description>GitLab · Remote, Germany · Software</description>
     </item>
     <item>
-      <title>Talent Partner at PostHog</title>
+      <title>Talent Partner - U.S. at PostHog</title>
       <link>https://jobs.ashbyhq.com/PostHog/a1639467-d34d-4817-835a-b4b5be320129</link>
       <guid isPermaLink="false">ashby:posthog:a1639467-d34d-4817-835a-b4b5be320129</guid>
       <pubDate>Fri, 04 Dec 2026 10:32:40 GMT</pubDate>
@@ -406,46 +518,6 @@
       <pubDate>Wed, 02 Dec 2026 22:13:24 GMT</pubDate>
       <category>Operations</category>
       <description>Virta Health · Remote · USD 129,000–166,500 per year · Operations</description>
-    </item>
-    <item>
-      <title>Senior AI Engineer - Grafana AI/ML | Australia | Remote at Grafana Labs</title>
-      <link>https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004</link>
-      <guid isPermaLink="false">greenhouse:grafanalabs:6278574004</guid>
-      <pubDate>Wed, 02 Dec 2026 22:04:23 GMT</pubDate>
-      <category>Software</category>
-      <description>Grafana Labs · Australia (Remote) · Software</description>
-    </item>
-    <item>
-      <title>Senior AI Engineer - Grafana AI/ML | Ireland | Remote at Grafana Labs</title>
-      <link>https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004</link>
-      <guid isPermaLink="false">greenhouse:grafanalabs:6278569004</guid>
-      <pubDate>Wed, 02 Dec 2026 22:01:12 GMT</pubDate>
-      <category>Software</category>
-      <description>Grafana Labs · Republic of Ireland (Remote) · Software</description>
-    </item>
-    <item>
-      <title>Senior AI Engineer - Grafana AI/ML | Germany | Remote at Grafana Labs</title>
-      <link>https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004</link>
-      <guid isPermaLink="false">greenhouse:grafanalabs:6278568004</guid>
-      <pubDate>Wed, 02 Dec 2026 22:00:15 GMT</pubDate>
-      <category>Software</category>
-      <description>Grafana Labs · Germany (Remote) · Software</description>
-    </item>
-    <item>
-      <title>Senior AI Engineer - Grafana AI/ML | Spain | Remote at Grafana Labs</title>
-      <link>https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004</link>
-      <guid isPermaLink="false">greenhouse:grafanalabs:6278562004</guid>
-      <pubDate>Wed, 02 Dec 2026 21:59:07 GMT</pubDate>
-      <category>Software</category>
-      <description>Grafana Labs · Spain (Remote) · Software</description>
-    </item>
-    <item>
-      <title>Senior AI Engineer - Grafana AI/ML | United Kingdom | Remote at Grafana Labs</title>
-      <link>https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004</link>
-      <guid isPermaLink="false">greenhouse:grafanalabs:6278559004</guid>
-      <pubDate>Wed, 02 Dec 2026 21:57:35 GMT</pubDate>
-      <category>Software</category>
-      <description>Grafana Labs · United Kingdom (Remote) · Software</description>
     </item>
     <item>
       <title>Sr. Machine Learning Systems Engineer at AKASA</title>
@@ -1318,38 +1390,6 @@
       <pubDate>Mon, 30 Nov 2026 15:46:16 GMT</pubDate>
       <category>Healthcare</category>
       <description>Allara Health · Remote (Philippines) · Healthcare</description>
-    </item>
-    <item>
-      <title>Data Scientist, Enterprise Analytics at GitLab</title>
-      <link>https://job-boards.greenhouse.io/gitlab/jobs/8963786002</link>
-      <guid isPermaLink="false">greenhouse:gitlab:8963786002</guid>
-      <pubDate>Fri, 27 Nov 2026 23:05:12 GMT</pubDate>
-      <category>Software</category>
-      <description>GitLab · Remote, United Kingdom · Software</description>
-    </item>
-    <item>
-      <title>Per Diem Digital Clinician | MD/DO (TX License) at Galileo Health</title>
-      <link>https://job-boards.greenhouse.io/galileo/jobs/8964387002</link>
-      <guid isPermaLink="false">greenhouse:galileo:8964387002</guid>
-      <pubDate>Fri, 27 Nov 2026 20:24:35 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>Galileo Health · Remote, United States · Healthcare</description>
-    </item>
-    <item>
-      <title>Per Diem Digital Clinician | MD/DO (TN License) at Galileo Health</title>
-      <link>https://job-boards.greenhouse.io/galileo/jobs/8964386002</link>
-      <guid isPermaLink="false">greenhouse:galileo:8964386002</guid>
-      <pubDate>Fri, 27 Nov 2026 20:21:51 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>Galileo Health · Remote, United States · Healthcare</description>
-    </item>
-    <item>
-      <title>Per Diem Digital Clinician | MD/DO (GA License) at Galileo Health</title>
-      <link>https://job-boards.greenhouse.io/galileo/jobs/8964371002</link>
-      <guid isPermaLink="false">greenhouse:galileo:8964371002</guid>
-      <pubDate>Fri, 27 Nov 2026 19:47:23 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>Galileo Health · Remote, United States · Healthcare</description>
     </item>
   </channel>
 </rss>

@@ -1,9 +1,211 @@
 {
-  "generatedAt": "2026-12-04T17:06:17.583Z",
+  "generatedAt": "2026-12-04T23:57:26.690Z",
   "sample": false,
   "companyCount": 50,
   "failedCompanies": [],
   "jobs": [
+    {
+      "id": "lever:includedhealth:f19450cf-6a33-4129-862e-7c3382bb78c6",
+      "title": "Senior Recruiter, Revenue & Growth",
+      "company": "Included Health",
+      "companyKey": "lever:includedhealth",
+      "location": "Remote",
+      "url": "https://jobs.lever.co/includedhealth/f19450cf-6a33-4129-862e-7c3382bb78c6",
+      "department": "Talent & Organization",
+      "type": "Full-Time",
+      "field": "Sales",
+      "salary": null,
+      "postedAt": "2026-12-04T23:38:59.651Z",
+      "firstSeen": "2026-12-04T23:57:26.690Z"
+    },
+    {
+      "id": "greenhouse:gitlab:8973337002",
+      "title": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
+      "company": "GitLab",
+      "companyKey": "greenhouse:gitlab",
+      "location": "Remote, Canada",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973337002",
+      "department": "Platforms Engineering",
+      "type": "",
+      "field": "Software",
+      "salary": null,
+      "postedAt": "2026-12-04T22:23:46.000Z",
+      "firstSeen": "2026-12-04T23:57:26.690Z"
+    },
+    {
+      "id": "greenhouse:mavenclinic:8973329002",
+      "title": "Senior Engineering Manager, Infrastructure",
+      "company": "Maven Clinic",
+      "companyKey": "greenhouse:mavenclinic",
+      "location": "New York, NY; Remote, US (Hub cities)",
+      "url": "https://job-boards.greenhouse.io/mavenclinic/jobs/8973329002",
+      "department": "Core Engineering",
+      "type": "",
+      "field": "Software",
+      "salary": null,
+      "postedAt": "2026-12-04T22:20:01.000Z",
+      "firstSeen": "2026-12-04T23:57:26.690Z"
+    },
+    {
+      "id": "ashby:equip:3bda1c32-b0a7-4a83-bbea-8c718e062170",
+      "title": "Clinical Partnerships Representative (California, Central Coast)",
+      "company": "Equip Health",
+      "companyKey": "ashby:equip",
+      "location": "Remote - USA",
+      "url": "https://jobs.ashbyhq.com/equip/3bda1c32-b0a7-4a83-bbea-8c718e062170",
+      "department": "Commercial",
+      "type": "Full-time",
+      "field": "Sales",
+      "salary": {
+        "min": 105000,
+        "max": 105000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-04T22:16:04.146Z",
+      "firstSeen": "2026-12-04T23:57:26.690Z"
+    },
+    {
+      "id": "greenhouse:gitlab:8973240002",
+      "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
+      "company": "GitLab",
+      "companyKey": "greenhouse:gitlab",
+      "location": "Remote, Canada",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973240002",
+      "department": "Architecture Engineering",
+      "type": "",
+      "field": "Software",
+      "salary": null,
+      "postedAt": "2026-12-04T21:52:30.000Z",
+      "firstSeen": "2026-12-04T23:57:26.690Z"
+    },
+    {
+      "id": "greenhouse:gitlab:8973239002",
+      "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
+      "company": "GitLab",
+      "companyKey": "greenhouse:gitlab",
+      "location": "Remote, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973239002",
+      "department": "Architecture Engineering",
+      "type": "",
+      "field": "Software",
+      "salary": null,
+      "postedAt": "2026-12-04T21:51:42.000Z",
+      "firstSeen": "2026-12-04T23:57:26.690Z"
+    },
+    {
+      "id": "ashby:1password:e9ad0adf-1b16-444c-9b32-e00dfa2c46dd",
+      "title": "Senior Self-Serve Campaigns Manager",
+      "company": "1Password",
+      "companyKey": "ashby:1password",
+      "location": "Remote (United States | Canada)",
+      "url": "https://jobs.ashbyhq.com/1password/e9ad0adf-1b16-444c-9b32-e00dfa2c46dd",
+      "department": "Marketing",
+      "type": "Full-time",
+      "field": "Software",
+      "salary": null,
+      "postedAt": "2026-12-04T20:42:25.976Z",
+      "firstSeen": "2026-12-04T23:57:26.690Z"
+    },
+    {
+      "id": "ashby:headway:8b6c7f66-f58e-4e5b-946f-bcbef48090e4",
+      "title": "Compliance Lead",
+      "company": "Headway",
+      "companyKey": "ashby:headway",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/headway/8b6c7f66-f58e-4e5b-946f-bcbef48090e4",
+      "department": "All Cost Centers",
+      "type": "Full-time",
+      "field": "Healthcare",
+      "salary": {
+        "min": 95200,
+        "max": 140000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-04T20:13:52.152Z",
+      "firstSeen": "2026-12-04T23:57:26.690Z"
+    },
+    {
+      "id": "ashby:rula:6be20050-555c-465e-8c97-2e328bcf4e75",
+      "title": "Staff Technical Program Manager (Remote)",
+      "company": "Rula Health",
+      "companyKey": "ashby:rula",
+      "location": "Remote - United States",
+      "url": "https://jobs.ashbyhq.com/rula/6be20050-555c-465e-8c97-2e328bcf4e75",
+      "department": "Engineering",
+      "type": "Full-time",
+      "field": "Operations",
+      "salary": {
+        "min": 180000,
+        "max": 221000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-04T20:11:35.944Z",
+      "firstSeen": "2026-12-04T23:57:26.690Z"
+    },
+    {
+      "id": "ashby:equip:e0c6657c-ea61-4909-b6c5-9728db985d53",
+      "title": "Fully Licensed Therapist- Remote (Pennsylvania)",
+      "company": "Equip Health",
+      "companyKey": "ashby:equip",
+      "location": "Remote (Pennsylvania)",
+      "url": "https://jobs.ashbyhq.com/equip/e0c6657c-ea61-4909-b6c5-9728db985d53",
+      "department": "Care Operations",
+      "type": "Full-time",
+      "field": "Healthcare",
+      "salary": {
+        "min": 71000,
+        "max": 92000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-04T18:03:19.983Z",
+      "firstSeen": "2026-12-04T23:57:26.690Z"
+    },
+    {
+      "id": "greenhouse:grafanalabs:6280757004",
+      "title": "People Technology Analyst | Spain | Remote",
+      "company": "Grafana Labs",
+      "companyKey": "greenhouse:grafanalabs",
+      "location": "Spain (Remote)",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6280757004",
+      "department": "People",
+      "type": "",
+      "field": "Operations",
+      "salary": null,
+      "postedAt": "2026-12-04T17:42:01.000Z",
+      "firstSeen": "2026-12-04T23:57:26.690Z"
+    },
+    {
+      "id": "greenhouse:grafanalabs:6280935004",
+      "title": "People Technology Analyst | Germany | Remote",
+      "company": "Grafana Labs",
+      "companyKey": "greenhouse:grafanalabs",
+      "location": "Germany (Remote)",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6280935004",
+      "department": "People",
+      "type": "",
+      "field": "Operations",
+      "salary": null,
+      "postedAt": "2026-12-04T17:41:58.000Z",
+      "firstSeen": "2026-12-04T23:57:26.690Z"
+    },
+    {
+      "id": "greenhouse:midihealth:4754329005",
+      "title": "Patient Billing Support Specialist",
+      "company": "Midi Health",
+      "companyKey": "greenhouse:midihealth",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/midihealth/jobs/4754329005",
+      "department": "Customer Experience",
+      "type": "",
+      "field": "Customer success",
+      "salary": null,
+      "postedAt": "2026-12-04T17:19:48.000Z",
+      "firstSeen": "2026-12-04T23:57:26.690Z"
+    },
     {
       "id": "greenhouse:twochairs:8970993002",
       "title": "Associate People Business Partner",
@@ -17,6 +219,20 @@
       "salary": null,
       "postedAt": "2026-12-04T17:00:42.000Z",
       "firstSeen": "2026-12-04T17:06:17.583Z"
+    },
+    {
+      "id": "greenhouse:grafanalabs:6280754004",
+      "title": "People Technology Analyst | Ireland| Remote",
+      "company": "Grafana Labs",
+      "companyKey": "greenhouse:grafanalabs",
+      "location": "Republic of Ireland (Remote)",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6280754004",
+      "department": "People",
+      "type": "",
+      "field": "Operations",
+      "salary": null,
+      "postedAt": "2026-12-04T16:44:00.000Z",
+      "firstSeen": "2026-12-04T23:57:26.690Z"
     },
     {
       "id": "greenhouse:mozilla:8356685",
@@ -170,7 +386,7 @@
     },
     {
       "id": "ashby:posthog:a1639467-d34d-4817-835a-b4b5be320129",
-      "title": "Talent Partner",
+      "title": "Talent Partner - U.S.",
       "company": "PostHog",
       "companyKey": "ashby:posthog",
       "location": "Remote",
@@ -782,76 +998,6 @@
         "period": "year"
       },
       "postedAt": "2026-12-02T22:13:24.892Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:grafanalabs:6278574004",
-      "title": "Senior AI Engineer - Grafana AI/ML | Australia | Remote",
-      "company": "Grafana Labs",
-      "companyKey": "greenhouse:grafanalabs",
-      "location": "Australia (Remote)",
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004",
-      "department": "R&D: Artificial Intelligence (AI)",
-      "type": "",
-      "field": "Software",
-      "salary": null,
-      "postedAt": "2026-12-02T22:04:23.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:grafanalabs:6278569004",
-      "title": "Senior AI Engineer - Grafana AI/ML | Ireland | Remote",
-      "company": "Grafana Labs",
-      "companyKey": "greenhouse:grafanalabs",
-      "location": "Republic of Ireland (Remote)",
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004",
-      "department": "R&D: Artificial Intelligence (AI)",
-      "type": "",
-      "field": "Software",
-      "salary": null,
-      "postedAt": "2026-12-02T22:01:12.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:grafanalabs:6278568004",
-      "title": "Senior AI Engineer - Grafana AI/ML | Germany | Remote",
-      "company": "Grafana Labs",
-      "companyKey": "greenhouse:grafanalabs",
-      "location": "Germany (Remote)",
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004",
-      "department": "R&D: Artificial Intelligence (AI)",
-      "type": "",
-      "field": "Software",
-      "salary": null,
-      "postedAt": "2026-12-02T22:00:15.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:grafanalabs:6278562004",
-      "title": "Senior AI Engineer - Grafana AI/ML | Spain | Remote",
-      "company": "Grafana Labs",
-      "companyKey": "greenhouse:grafanalabs",
-      "location": "Spain (Remote)",
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004",
-      "department": "R&D: Artificial Intelligence (AI)",
-      "type": "",
-      "field": "Software",
-      "salary": null,
-      "postedAt": "2026-12-02T21:59:07.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:grafanalabs:6278559004",
-      "title": "Senior AI Engineer - Grafana AI/ML | United Kingdom | Remote",
-      "company": "Grafana Labs",
-      "companyKey": "greenhouse:grafanalabs",
-      "location": "United Kingdom (Remote)",
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004",
-      "department": "R&D: Artificial Intelligence (AI)",
-      "type": "",
-      "field": "Software",
-      "salary": null,
-      "postedAt": "2026-12-02T21:57:35.000Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
@@ -5479,20 +5625,6 @@
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
-      "id": "greenhouse:gitlab:8957097002",
-      "title": "Senior Solutions Architect Operations Manager",
-      "company": "GitLab",
-      "companyKey": "greenhouse:gitlab",
-      "location": "Remote, Canada",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8957097002",
-      "department": "Field Operations",
-      "type": "",
-      "field": "Software",
-      "salary": null,
-      "postedAt": "2026-11-20T19:07:49.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
       "id": "greenhouse:gitlab:8957093002",
       "title": "Professional Services, Program Manager",
       "company": "GitLab",
@@ -5556,20 +5688,6 @@
         "period": "year"
       },
       "postedAt": "2026-11-20T17:52:30.412Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:1password:a6f7a1ee-62c7-4d86-afe6-5a774ed22dbe",
-      "title": "Senior Director, Partner Success",
-      "company": "1Password",
-      "companyKey": "ashby:1password",
-      "location": "Remote (United States | Canada)",
-      "url": "https://jobs.ashbyhq.com/1password/a6f7a1ee-62c7-4d86-afe6-5a774ed22dbe",
-      "department": "G&A",
-      "type": "Full-time",
-      "field": "Software",
-      "salary": null,
-      "postedAt": "2026-11-20T17:16:17.894Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
@@ -5762,44 +5880,6 @@
         "period": "year"
       },
       "postedAt": "2026-11-20T00:19:06.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:equip:41848ffe-82fb-4c19-a9d5-442ef88646d4",
-      "title": "Field Sales Representative (Washington)",
-      "company": "Equip Health",
-      "companyKey": "ashby:equip",
-      "location": "Remote - USA",
-      "url": "https://jobs.ashbyhq.com/equip/41848ffe-82fb-4c19-a9d5-442ef88646d4",
-      "department": "Commercial",
-      "type": "Full-time",
-      "field": "Sales",
-      "salary": {
-        "min": 95000,
-        "max": 95000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-19T23:57:34.316Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:equip:08559f77-22f8-47f6-b829-7e992f2cec4b",
-      "title": "Field Sales Representative (South Jersey)",
-      "company": "Equip Health",
-      "companyKey": "ashby:equip",
-      "location": "Remote - USA",
-      "url": "https://jobs.ashbyhq.com/equip/08559f77-22f8-47f6-b829-7e992f2cec4b",
-      "department": "Commercial",
-      "type": "Full-time",
-      "field": "Sales",
-      "salary": {
-        "min": 95000,
-        "max": 105000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-19T23:53:57.315Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
@@ -7682,7 +7762,7 @@
       "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
       "company": "GitLab",
       "companyKey": "greenhouse:gitlab",
-      "location": "Remote, Canada; Remote, United Kingdom; Remote, United States",
+      "location": "Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8932489002",
       "department": "Architecture Engineering",
       "type": "",
@@ -7774,25 +7854,6 @@
       "field": "Sales",
       "salary": null,
       "postedAt": "2026-11-17T18:57:12.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:amplify:c139a6e5-03f5-4e1e-9367-345f7e9da05e",
-      "title": "Senior Staff Engineer, Design Systems",
-      "company": "Amplify",
-      "companyKey": "ashby:amplify",
-      "location": "Remote - United States",
-      "url": "https://jobs.ashbyhq.com/amplify/c139a6e5-03f5-4e1e-9367-345f7e9da05e",
-      "department": "Product",
-      "type": "Full-time",
-      "field": "Software",
-      "salary": {
-        "min": 170000,
-        "max": 190000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-17T17:20:50.768Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
@@ -10898,25 +10959,6 @@
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
-      "id": "ashby:equip:614fb102-785d-4e64-bfe4-1eeb2b19f0fe",
-      "title": "Field Sales Representative (Western Massachusetts)",
-      "company": "Equip Health",
-      "companyKey": "ashby:equip",
-      "location": "Remote - USA",
-      "url": "https://jobs.ashbyhq.com/equip/614fb102-785d-4e64-bfe4-1eeb2b19f0fe",
-      "department": "Commercial",
-      "type": "Full-time",
-      "field": "Sales",
-      "salary": {
-        "min": 95000,
-        "max": 95000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-10T22:56:01.272Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
       "id": "ashby:equip:328cbc0e-a8dd-4b9d-927c-13aa5f74eb67",
       "title": "Field Sales Representative (Portland)",
       "company": "Equip Health",
@@ -13737,25 +13779,6 @@
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
-      "id": "greenhouse:mercury:6251682004",
-      "title": "Senior Risk Investigator - Fraud Incident Management & Partner Response",
-      "company": "Mercury",
-      "companyKey": "greenhouse:mercury",
-      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within United States",
-      "url": "https://job-boards.greenhouse.io/mercury/jobs/6251682004",
-      "department": "Banking and Risk Operations",
-      "type": "",
-      "field": "Operations",
-      "salary": {
-        "min": 154200,
-        "max": 192800,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-06T18:31:27.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
       "id": "ashby:equip:02a73638-8156-498d-992a-5c70cc1fdca9",
       "title": "Senior Product Manager, Patient Engagement & AI",
       "company": "Equip Health",
@@ -14322,209 +14345,6 @@
       "field": "Healthcare",
       "salary": null,
       "postedAt": "2026-11-05T00:18:34.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:gitlab:8891730002",
-      "title": "Public Sector Account Executive, Canada - Local Governments",
-      "company": "GitLab",
-      "companyKey": "greenhouse:gitlab",
-      "location": "Remote, Canada",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8891730002",
-      "department": "AMER - Commercial",
-      "type": "",
-      "field": "Sales",
-      "salary": null,
-      "postedAt": "2026-11-04T22:26:36.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:1password:07c1e54b-43f8-4d1e-b083-1fe1b3e15a41",
-      "title": "Senior Director, Product Security",
-      "company": "1Password",
-      "companyKey": "ashby:1password",
-      "location": "Remote (United States | Canada)",
-      "url": "https://jobs.ashbyhq.com/1password/07c1e54b-43f8-4d1e-b083-1fe1b3e15a41",
-      "department": "Technology",
-      "type": "Full-time",
-      "field": "Software",
-      "salary": null,
-      "postedAt": "2026-11-04T21:39:55.220Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:fleetio:5285239007",
-      "title": "Associate Proposals Consultant",
-      "company": "Fleetio",
-      "companyKey": "greenhouse:fleetio",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/fleetio/jobs/5285239007",
-      "department": "Sales",
-      "type": "",
-      "field": "Sales",
-      "salary": null,
-      "postedAt": "2026-11-04T21:06:58.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mavenclinic:8930894002",
-      "title": "Strategic Finance Manager",
-      "company": "Maven Clinic",
-      "companyKey": "greenhouse:mavenclinic",
-      "location": "New York, NY; Remote, US (Hub cities)",
-      "url": "https://job-boards.greenhouse.io/mavenclinic/jobs/8930894002",
-      "department": "Finance",
-      "type": "",
-      "field": "Operations",
-      "salary": null,
-      "postedAt": "2026-11-04T19:06:43.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:equip:829ff280-4d61-4b23-a754-af75e1282203",
-      "title": "IT Operations Specialist",
-      "company": "Equip Health",
-      "companyKey": "ashby:equip",
-      "location": "Remote - USA",
-      "url": "https://jobs.ashbyhq.com/equip/829ff280-4d61-4b23-a754-af75e1282203",
-      "department": "Tech & Product",
-      "type": "Full-time",
-      "field": "Operations",
-      "salary": {
-        "min": 81000,
-        "max": 90000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-04T18:24:56.699Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8353272",
-      "title": "iOS Software Engineer",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote Germany",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8353272",
-      "department": "Firefox",
-      "type": "",
-      "field": "Software",
-      "salary": {
-        "min": 57000,
-        "max": 76000,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "postedAt": "2026-11-04T18:19:15.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8302305",
-      "title": "iOS Software Engineer",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote Canada",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8302305",
-      "department": "Firefox",
-      "type": "",
-      "field": "Software",
-      "salary": {
-        "min": 82000,
-        "max": 110000,
-        "currency": "CAD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-04T18:18:40.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:webflow:2a3ac375-e79a-478e-8af6-bfaf5003148d",
-      "title": "Senior Product Manager, Cloud Infrastructure",
-      "company": "Webflow",
-      "companyKey": "ashby:webflow",
-      "location": "Remote (Argentina)",
-      "url": "https://jobs.ashbyhq.com/webflow/2a3ac375-e79a-478e-8af6-bfaf5003148d",
-      "department": "Product",
-      "type": "Full-time",
-      "field": "Software",
-      "salary": null,
-      "postedAt": "2026-11-04T17:58:33.237Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "lever:aledade:674eaea9-09cc-4d20-8709-334b61f5d919",
-      "title": "Account Manager Enterprise Partnerships, Alabama & Mississippi Gulf Coast",
-      "company": "Aledade",
-      "companyKey": "lever:aledade",
-      "location": "Remote (Birmingham, AL)",
-      "url": "https://jobs.lever.co/aledade/674eaea9-09cc-4d20-8709-334b61f5d919",
-      "department": "Provider Networks",
-      "type": "Full Time",
-      "field": "Customer success",
-      "salary": {
-        "min": 85000,
-        "max": 115000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-04T17:29:54.431Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "lever:aledade:8ce30357-0d5f-4234-9e65-2e4b805fdb76",
-      "title": "Account Manager Enterprise Partnerships, NE & Central Pennsylvania",
-      "company": "Aledade",
-      "companyKey": "lever:aledade",
-      "location": "Remote (Wilkes-Barre, PA)",
-      "url": "https://jobs.lever.co/aledade/8ce30357-0d5f-4234-9e65-2e4b805fdb76",
-      "department": "Provider Networks",
-      "type": "Full Time",
-      "field": "Customer success",
-      "salary": {
-        "min": 85000,
-        "max": 115000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-04T17:20:06.582Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:gitlab:8928762002",
-      "title": "Senior Website Manager, about.gitlab.com",
-      "company": "GitLab",
-      "companyKey": "greenhouse:gitlab",
-      "location": "Remote, Canada; Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8928762002",
-      "department": "Digital Experience",
-      "type": "",
-      "field": "Software",
-      "salary": {
-        "min": 104800,
-        "max": 176400,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-04T17:16:13.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "lever:aledade:1c3814e7-f5f7-435e-9335-2c0ce0e6a0f9",
-      "title": "Account Manager Enterprise Partnerships, Utah/Montana",
-      "company": "Aledade",
-      "companyKey": "lever:aledade",
-      "location": "Remote (Salt Lake City, UT)",
-      "url": "https://jobs.lever.co/aledade/1c3814e7-f5f7-435e-9335-2c0ce0e6a0f9",
-      "department": "Provider Networks",
-      "type": "Full Time",
-      "field": "Customer success",
-      "salary": {
-        "min": 85000,
-        "max": 115000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-04T17:07:23.631Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
     }
   ]
