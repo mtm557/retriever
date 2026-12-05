@@ -6,7 +6,15 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:59:37 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 17:17:50 GMT</lastBuildDate>
+    <item>
+      <title>Outcome Executive at Gainsight</title>
+      <link>https://jobs.ashbyhq.com/gainsight/2b5e8768-cb7f-463d-ac44-73572d353008</link>
+      <guid isPermaLink="false">ashby:gainsight:2b5e8768-cb7f-463d-ac44-73572d353008</guid>
+      <pubDate>Sat, 05 Dec 2026 09:41:35 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Gainsight · MEX - Remote · Customer success</description>
+    </item>
     <item>
       <title>Senior Recruiter, Revenue &amp; Growth at Included Health</title>
       <link>https://jobs.lever.co/includedhealth/f19450cf-6a33-4129-862e-7c3382bb78c6</link>
@@ -208,7 +216,7 @@
       <description>GitLab · Remote, Germany · Software</description>
     </item>
     <item>
-      <title>Talent Partner - U.S. at PostHog</title>
+      <title>Talent Partner - North America at PostHog</title>
       <link>https://jobs.ashbyhq.com/PostHog/a1639467-d34d-4817-835a-b4b5be320129</link>
       <guid isPermaLink="false">ashby:posthog:a1639467-d34d-4817-835a-b4b5be320129</guid>
       <pubDate>Fri, 04 Dec 2026 10:32:40 GMT</pubDate>

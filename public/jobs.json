@@ -1,9 +1,23 @@
 {
-  "generatedAt": "2026-12-05T07:59:37.046Z",
+  "generatedAt": "2026-12-05T17:17:50.553Z",
   "sample": false,
   "companyCount": 50,
   "failedCompanies": [],
   "jobs": [
+    {
+      "id": "ashby:gainsight:2b5e8768-cb7f-463d-ac44-73572d353008",
+      "title": "Outcome Executive",
+      "company": "Gainsight",
+      "companyKey": "ashby:gainsight",
+      "location": "MEX - Remote",
+      "url": "https://jobs.ashbyhq.com/gainsight/2b5e8768-cb7f-463d-ac44-73572d353008",
+      "department": "Customer Success",
+      "type": "Full-time",
+      "field": "Customer success",
+      "salary": null,
+      "postedAt": "2026-12-05T09:41:35.414Z",
+      "firstSeen": "2026-12-05T17:17:50.553Z"
+    },
     {
       "id": "lever:includedhealth:f19450cf-6a33-4129-862e-7c3382bb78c6",
       "title": "Senior Recruiter, Revenue & Growth",
@@ -386,7 +400,7 @@
     },
     {
       "id": "ashby:posthog:a1639467-d34d-4817-835a-b4b5be320129",
-      "title": "Talent Partner - U.S.",
+      "title": "Talent Partner - North America",
       "company": "PostHog",
       "companyKey": "ashby:posthog",
       "location": "Remote",
@@ -14246,91 +14260,6 @@
         "period": "hour"
       },
       "postedAt": "2026-11-05T17:43:27.912Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:pairteam:8932178002",
-      "title": "Associate General Counsel",
-      "company": "Pair Team",
-      "companyKey": "greenhouse:pairteam",
-      "location": "Remote (United States)",
-      "url": "https://job-boards.greenhouse.io/pairteam/jobs/8932178002",
-      "department": "Legal",
-      "type": "",
-      "field": "Operations",
-      "salary": null,
-      "postedAt": "2026-11-05T16:50:00.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mercury:6250477004",
-      "title": "Corporate Development Lead",
-      "company": "Mercury",
-      "companyKey": "greenhouse:mercury",
-      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
-      "url": "https://job-boards.greenhouse.io/mercury/jobs/6250477004",
-      "department": "Finance",
-      "type": "",
-      "field": "Operations",
-      "salary": {
-        "min": 180200,
-        "max": 236450,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-05T16:46:53.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:talkiatry:0d630b5b-9df5-415e-a8e7-5ef25f6e1bd3",
-      "title": "Manager, Provider Partnerships - Cleveland, OH",
-      "company": "Talkiatry",
-      "companyKey": "ashby:talkiatry",
-      "location": "Remote (Cleveland, OH)",
-      "url": "https://jobs.ashbyhq.com/talkiatry/0d630b5b-9df5-415e-a8e7-5ef25f6e1bd3",
-      "department": "Corporate & Technology",
-      "type": "Full-time",
-      "field": "Sales",
-      "salary": {
-        "min": 80000,
-        "max": 95000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-05T16:23:38.139Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:gitlab:8921443002",
-      "title": "Commercial Account Executive, Belux",
-      "company": "GitLab",
-      "companyKey": "greenhouse:gitlab",
-      "location": "Remote, France; Remote, Netherlands",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8921443002",
-      "department": "EMEA - Commercial",
-      "type": "",
-      "field": "Sales",
-      "salary": null,
-      "postedAt": "2026-11-05T14:52:41.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:gitlab:8927630002",
-      "title": "Principal Security GRC Manager, Legal Assurance (USA)",
-      "company": "GitLab",
-      "companyKey": "greenhouse:gitlab",
-      "location": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8927630002",
-      "department": "Security Assurance",
-      "type": "",
-      "field": "Software",
-      "salary": {
-        "min": 203200,
-        "max": 285000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-05T14:35:04.000Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
     }
   ]
