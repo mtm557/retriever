@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T23:57:26.690Z",
+  "generatedAt": "2026-12-05T07:59:37.046Z",
   "sample": false,
   "companyCount": 50,
   "failedCompanies": [],
@@ -14331,20 +14331,6 @@
         "period": "year"
       },
       "postedAt": "2026-11-05T14:35:04.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:galileo:8922851002",
-      "title": "Digital Primary Care Physician (Pacific Time Zone, Evenings)",
-      "company": "Galileo Health",
-      "companyKey": "greenhouse:galileo",
-      "location": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/galileo/jobs/8922851002",
-      "department": "Clinical ",
-      "type": "",
-      "field": "Healthcare",
-      "salary": null,
-      "postedAt": "2026-11-05T00:18:34.000Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
     }
   ]
