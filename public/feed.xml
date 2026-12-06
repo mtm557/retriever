@@ -6,7 +6,15 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 17:17:50 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:14:20 GMT</lastBuildDate>
+    <item>
+      <title>Senior Product Manager at Maven Clinic</title>
+      <link>https://job-boards.greenhouse.io/mavenclinic/jobs/8973344002</link>
+      <guid isPermaLink="false">greenhouse:mavenclinic:8973344002</guid>
+      <pubDate>Sat, 05 Dec 2026 18:48:25 GMT</pubDate>
+      <category>Healthcare</category>
+      <description>Maven Clinic · San Francisco, CA; Remote, US · Healthcare</description>
+    </item>
     <item>
       <title>Outcome Executive at Gainsight</title>
       <link>https://jobs.ashbyhq.com/gainsight/2b5e8768-cb7f-463d-ac44-73572d353008</link>
