@@ -1,9 +1,23 @@
 {
-  "generatedAt": "2026-12-06T23:28:28.583Z",
+  "generatedAt": "2026-12-07T08:31:21.188Z",
   "sample": false,
   "companyCount": 50,
   "failedCompanies": [],
   "jobs": [
+    {
+      "id": "greenhouse:gitlab:8968064002",
+      "title": "Incident & Escalation Lead- Enterprise Customers",
+      "company": "GitLab",
+      "companyKey": "greenhouse:gitlab",
+      "location": "Remote, Australia",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8968064002",
+      "department": "ASE",
+      "type": "",
+      "field": "Software",
+      "salary": null,
+      "postedAt": "2026-12-07T04:15:15.000Z",
+      "firstSeen": "2026-12-07T08:31:21.188Z"
+    },
     {
       "id": "ashby:rula:f5fc1c0e-25d6-43bd-90ac-cfea88420138",
       "title": "Sr. Clinical Operations Manager",
@@ -8734,20 +8748,6 @@
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
-      "id": "greenhouse:gitlab:8926443002",
-      "title": "Customer Success Engineer, India",
-      "company": "GitLab",
-      "companyKey": "greenhouse:gitlab",
-      "location": "Remote, India",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8926443002",
-      "department": "Customer Success",
-      "type": "",
-      "field": "Customer success",
-      "salary": null,
-      "postedAt": "2026-11-16T05:59:50.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
       "id": "greenhouse:gitlab:8940804002",
       "title": "Strategic Enterprise Account Executive (Sydney or Melbourne)",
       "company": "GitLab",
@@ -13595,44 +13595,6 @@
       "field": "Sales",
       "salary": null,
       "postedAt": "2026-11-09T04:23:58.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:ramp:f9d015d7-d5cb-450b-9936-afd8d1c4f4cc",
-      "title": "Manager, Account Executive, Strategic",
-      "company": "Ramp",
-      "companyKey": "ashby:ramp",
-      "location": "Remote (US)",
-      "url": "https://jobs.ashbyhq.com/ramp/f9d015d7-d5cb-450b-9936-afd8d1c4f4cc",
-      "department": "Sales",
-      "type": "Full-time",
-      "field": "Sales",
-      "salary": {
-        "min": 520000,
-        "max": 620000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-07T02:57:03.574Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:gitlab:8928552002",
-      "title": "Executive Assistant, Office of the CFO",
-      "company": "GitLab",
-      "companyKey": "greenhouse:gitlab",
-      "location": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8928552002",
-      "department": "Office of CFO",
-      "type": "",
-      "field": "Operations",
-      "salary": {
-        "min": 78400,
-        "max": 133200,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-07T00:43:56.000Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
     }
   ]
