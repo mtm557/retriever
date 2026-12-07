@@ -1,20 +1,40 @@
 // Pure helpers for turning each hiring system's public feed into one job shape.
-// No network here, so everything in this file is covered by test/lib.test.mjs.
+// No network here, so everything in this file is covered by test/run.test.mjs.
 
-export const FIELDS = ['Healthcare', 'Software', 'Customer success', 'Operations', 'Sales', 'Education', 'Design'];
+export const FIELDS = [
+  'Healthcare', 'Environmental science', 'Data', 'Software', 'IT & security', 'Product', 'Design',
+  'Customer success', 'Sales', 'Marketing', 'Writing & content', 'Education', 'Finance',
+  'People & HR', 'Legal', 'Operations'
+];
 
 // Checked in order against the job title, then the department. First match wins.
-// Strong clinical words come before Software, broad health words come after it,
-// so "Behavioral Health Clinician" is Healthcare but "Frontend Engineer, Patient App" is Software.
+// Specific job words come first and broad topic words last, so
+// "Behavioral Health Clinician" is Healthcare but "Frontend Engineer, Patient App" is Software,
+// and "Environmental Engineer" is Environmental science but "Software Engineer, Climate" is Software.
 const RULES = [
-  ['Healthcare', /\b(nurse|rn|lpn|np|physician|doctor|clinician|therapist|psychologist|psychiatr\w*|counselor|pharmacist|dietitian|nutritionist|medical coder|phlebotom\w*|radiolog\w*|sonograph\w*|lab tech\w*|medical assistant|health coach)\b/i],
-  ['Customer success', /\b(customer success|customer support|customer experience|technical support|support engineer|support specialist|client success|account manager|implementation|onboarding specialist|technical account)\b/i],
-  ['Software', /\b(engineer\w*|developer|devops|sre|site reliability|software|front[- ]?end|back[- ]?end|full[- ]?stack|data scien\w*|machine learning|security|infrastructure|qa|sdet|architect|programmer|data engineer)\b/i],
-  ['Design', /\b(designer|design|ux|ui|user research\w*|illustrator|brand)\b/i],
-  ['Sales', /\b(sales|account executive|account development|sdr|bdr|business development|partnerships?|revenue|growth)\b/i],
-  ['Education', /\b(teacher|tutor|instructor|curriculum|education|learning|professor|coach)\b/i],
-  ['Healthcare', /\b(clinical|medical|health|healthcare|patient|care coordinat\w*|care navigat\w*|claims|prior auth\w*|pharmacy|therapy|behavioral|nursing)\b/i],
-  ['Operations', /\b(operations|ops|coordinator|project manager|program manager|recruit\w*|talent|people|hr|finance|financial|accountant|accounting|payroll|legal|counsel|admin\w*|assistant|logistics|analyst|chief of staff)\b/i]
+  ['People & HR', /\b(recruit\w*|talent acquisition|sourcer)\b/i],
+  ['Operations', /\b(executive assistant|chief of staff)\b/i],
+  ['Healthcare', /\b(nurse|nursing|rn|lpn|lvn|np|physician|doctor|clinician|therapist|psychologist|psychiatr\w*|counselor|pharmacist|pharmacy tech\w*|dietitian|nutritionist|medical (coder|coding|billing|assistant|scribe)|phlebotom\w*|radiolog\w*|sonograph\w*|lab tech\w*|health coach|revenue cycle|rcm|credentialing|claims|patient (support|care|access|services|advocate|billing|engagement)|care (coordinat\w*|navigat\w*|manag\w*))\b/i],
+  ['Environmental science', /\b(environmental|gis|geospatial|remote sensing|wetlands?|restoration|ehs|hse|industrial hygien\w*|ecolog\w*|hydrolog\w*|hydrogeolog\w*|geolog\w*|geoscien\w*|wildlife|forestry|forester|conservation|biodiversity|soil scien\w*|watershed|air quality|water quality|remediation|agronom\w*|naturalist|marine biolog\w*)\b/i],
+  ['Education', /\b(curriculum|instructional design\w*|teacher|tutor|instructor|professor|learning experience)\b/i],
+  ['IT & security', /\b(it (support|specialist|technician|analyst|administrator|manager|engineer|operations)|help ?desk|service desk|desktop support|system administrator|sysadmin|security|cybersecurity|soc analyst|network administrator|identity and access)\b/i],
+  ['Customer success', /\b(customer success|customer support|customer experience|customer service|technical support|support engineer|support specialist|support representative|client success|account manager|implementation|onboarding specialist|technical account)\b/i],
+  ['Sales', /\b(sales|account executive|account development|sdr|bdr|business development|solutions? engineer|solutions? architect|pre-?sales|partnerships?|major gifts|fundrais\w*)\b/i],
+  ['Other', /\b(electrical|mechanical|civil|chemical|structural|hardware|manufacturing) engineer\w*\b/i],
+  ['Software', /\b(software (engineer|developer|development)\w*|engineering manager|engineering director|director of engineering|vp,? engineering)\b/i],
+  ['Data', /\b(data|analytics|business intelligence|bi (analyst|developer|engineer)|statistic\w*|statistician|machine learning|ml|quantitative|insights analyst)\b/i],
+  ['Software', /\b(engineer\w*|developer|devops|sre|site reliability|software|front[- ]?end|back[- ]?end|full[- ]?stack|infrastructure|qa|sdet|architect|programmer|ai)\b/i],
+  ['Design', /\b(designer|design|ux|ui|user research\w*|illustrator)\b/i],
+  ['Product', /\b(product manager|product owner|product lead|head of product|product management|product operations|vp,? product)\b/i],
+  ['Finance', /\b(finance|financial|accountant|accounting|payroll|controller|tax|audit\w*|fp&a|treasury|bookkeep\w*|billing|accounts (payable|receivable)|actuar\w*|credit|underwrit\w*)\b/i],
+  ['Marketing', /\b(marketing|seo|brand|social media|communications|public relations|pr|demand gen\w*|growth|community manag\w*|events?)\b/i],
+  ['Writing & content', /\b(writer|writing|editor|editorial|copywrit\w*|content|journalis\w*|proofread\w*|documentation)\b/i],
+  ['Education', /\b(teacher|tutor|instructor|curriculum|education|learning|professor|coach|psychometric\w*|efficacy research)\b/i],
+  ['People & HR', /\b(recruit\w*|talent|people|hr|human resources|benefits|compensation)\b/i],
+  ['Legal', /\b(legal|counsel|attorney|lawyer|paralegal|compliance|privacy|contracts? (manager|specialist|administrator|counsel|attorney)|regulatory)\b/i],
+  ['Healthcare', /\b(clinical|medical|health|healthcare|patient|claims|prior auth\w*|pharmacy|therapy|behavioral)\b/i],
+  ['Environmental science', /\b(climate|sustainab\w*|carbon|emissions|esg|renewable|solar|clean energy|energy transition|nature|agricultur\w*|land use|earth observation)\b/i],
+  ['Operations', /\b(operations|ops|coordinator|project manager|program manager|admin\w*|assistant|logistics|analyst|chief of staff|procurement|supply chain|strategy|office manager|policy)\b/i]
 ];
 
 export function classifyField(title, department, companyField) {
@@ -23,6 +43,72 @@ export function classifyField(title, department, companyField) {
     for (const [field, re] of RULES) if (re.test(text)) return field;
   }
   return FIELDS.includes(companyField) ? companyField : 'Other';
+}
+
+// ---------- Environmental tab ----------
+// A job is "green" when the role itself is environmental, or when it's any role at an
+// environmental organization (companies.json field "Environmental science").
+export const ENV_TOPICS = [
+  'Environmental science & compliance', 'Climate & energy', 'Conservation & ecology', 'Water, soil & air', 'Sustainability & ESG',
+  'Environmental health & safety', 'Earth data & GIS', 'Policy & advocacy'
+];
+const ENV_TOPIC_RULES = [
+  ['Environmental science & compliance', /\b(environmental (scien\w*|specialist|analyst|data|consult\w*|compliance|planner|planning|permitting|assessment|monitoring|engineer\w*|technician|manager|coordinator)|permit\w*|nepa|impact assessment)\b/i],
+  ['Climate & energy', /\b(climate|carbon|decarboni\w*|emissions?|energy|solar|wind|renewable\w*|electrification|grid|net[- ]zero|ghg)\b/i],
+  ['Conservation & ecology', /\b(conservation|ecolog\w*|wildlife|forestry|forester|forests?|biodiversity|habitat|restoration|nature|land (trust|steward\w*|management)|marine|fisheries|naturalist|park)\b/i],
+  ['Water, soil & air', /\b(water|hydrolog\w*|hydrogeolog\w*|watershed|wetlands?|soil|air quality|remediation|geolog\w*|geoscien\w*|stormwater|wastewater|groundwater)\b/i],
+  ['Sustainability & ESG', /\b(sustainab\w*|esg|circular\w*|impact report\w*|csr|corporate responsibility)\b/i],
+  ['Environmental health & safety', /\b(ehs|hse|environmental health|health and safety|health & safety|industrial hygien\w*|safety (specialist|manager|officer|coordinator))\b/i],
+  ['Earth data & GIS', /\b(gis|geospatial|remote sensing|earth observation|satellite|imagery|mapping|cartograph\w*)\b/i],
+  ['Policy & advocacy', /\b(policy|policies|advocacy|advocate|legislative|organizer|organizing|public affairs|government relations)\b/i]
+];
+const GREEN_WORDS = /\b(environmental|climate|carbon|sustainab\w*|conservation|ecolog\w*|biodiversity|wildlife|renewable\w*|clean energy|decarboni\w*|emissions|esg|watershed|hydrolog\w*)\b/i;
+
+export function envInfo(title, department, field, companyField) {
+  const text = `${title || ''} | ${department || ''}`;
+  const green = field === 'Environmental science' || companyField === 'Environmental science' || GREEN_WORDS.test(text);
+  if (!green) return { green: false, envTopics: [] };
+  return { green: true, envTopics: ENV_TOPIC_RULES.filter(([, re]) => re.test(text)).map(([name]) => name) };
+}
+
+
+export const LEVELS = ['Entry level', 'Mid level', 'Senior & lead'];
+const SENIOR = /\b(senior|sr\.?|staff|principal|lead|head|director|vp|vice president|chief|distinguished|partner)\b/i;
+const SENIOR_NUM = /\s(III|IV|V|3|4|5)(?=\s*(?:$|[,(\-–|/]))/;
+const ENTRY = /\b(intern|internship|junior|jr\.?|entry[- ]level|new grad\w*|graduate|apprentice\w*|trainee|early career|level (i|1)|associate(?!\s+(director|vice|principal|general|partner|manager|counsel))|(?<!executive |physician )assistant(?!\s+(director|vice|professor|general|manager|controller|counsel)))\b/i;
+const ENTRY_NUM = /\s(I|1)(?=\s*(?:$|[,(\-–|/]))/;
+
+const MID_NUM = /\s(II|2)(?=\s*(?:$|[,(\-–|/]))/;
+
+export function classifyLevel(title) {
+  const t = String(title || '');
+  if (SENIOR.test(t) || SENIOR_NUM.test(t)) return 'Senior & lead';
+  if (MID_NUM.test(t)) return 'Mid level';
+  if (ENTRY.test(t) || ENTRY_NUM.test(t)) return 'Entry level';
+  return 'Mid level';
+}
+
+// ---------- Where the job can be done from ----------
+export const REGIONS = ['US', 'Canada', 'UK', 'Europe', 'Latin America', 'Asia-Pacific'];
+const US_STATES = /(?:,|\s-|\/)\s*(AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC)\b/;
+const REGION_RULES = [
+  ['US', /\b(united states|usa|u\.s\.?|us|amer|americas|north america|namer|nationwide|us-?based|alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|florida|georgia|hawaii|idaho|illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|mississippi|missouri|montana|nebraska|nevada|new hampshire|new jersey|new mexico|new york|north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island|south carolina|south dakota|tennessee|texas|utah|vermont|virginia|washington|west virginia|wisconsin|wyoming|puerto rico|district of columbia)\b/i],
+  ['Canada', /\b(canada|canadian|toronto|vancouver|montreal|ontario|british columbia|quebec|alberta|americas|north america|namer)\b/i],
+  ['UK', /\b(united kingdom|uk|london|england|scotland|wales|manchester|emea)\b/i],
+  ['Europe', /\b(europe|european|emea|eu|germany|netherlands|france|spain|portugal|ireland|italy|poland|sweden|denmark|norway|finland|austria|switzerland|belgium|czech\w*|romania|greece|berlin|amsterdam|paris|madrid|lisbon|dublin|united kingdom|uk|london)\b/i],
+  ['Latin America', /\b(latin america|latam|mexico|mex|brazil|argentina|colombia|chile|peru|costa rica|uruguay|americas)\b/i],
+  ['Asia-Pacific', /\b(apac|asia|australia|new zealand|india|japan|singapore|philippines|korea|bengaluru|bangalore|sydney|tokyo|melbourne)\b/i]
+];
+const WORLDWIDE = /\b(anywhere|worldwide|global|globally|international)\b/i;
+
+// Returns the regions a job mentions. An empty list means the posting doesn't say,
+// and the site then shows it under every region rather than hiding it.
+export function regionsFor(location, title) {
+  const text = `${location || ''} | ${title || ''}`;
+  if (WORLDWIDE.test(text)) return ['Worldwide'];
+  const out = REGION_RULES.filter(([, re]) => re.test(text)).map(([name]) => name);
+  if (!out.includes('US') && US_STATES.test(location || '')) out.unshift('US');
+  return out;
 }
 
 function toIso(value) {
@@ -64,11 +150,15 @@ const EMPLOYMENT = { FullTime: 'Full-time', PartTime: 'Part-time', Contract: 'Co
 // ---------- Greenhouse ----------
 // List: GET boards-api.greenhouse.io/v1/boards/{slug}/jobs  (location.name, first_published, no departments)
 // Detail: GET .../jobs/{id}?pay_transparency=true  (departments, pay_input_ranges)
+const REMOTE_WORDS = /remote|anywhere|distributed|home[- ]based|work from home|wfh/i;
+const NOT_REMOTE = /hybrid|on-?site|in[- ]office|office[- ]based/i;
+
 export function greenhouseIsRemote(job, company) {
   const loc = String(job?.location?.name || '');
-  if (/hybrid/i.test(loc)) return false;
-  if (/remote|anywhere|distributed/i.test(loc)) return true;
-  return Boolean(company.remoteFirst) && !/on-?site|in[- ]office/i.test(loc);
+  const title = String(job?.title || '');
+  if (NOT_REMOTE.test(loc) || NOT_REMOTE.test(title)) return false;
+  if (REMOTE_WORDS.test(loc) || REMOTE_WORDS.test(title)) return true;
+  return Boolean(company.remoteFirst);
 }
 
 export function greenhouseSalary(detail) {

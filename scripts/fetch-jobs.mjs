@@ -8,7 +8,8 @@ import {
   greenhouseIsRemote, normalizeGreenhouse,
   leverIsRemote, normalizeLever,
   ashbyIsRemote, normalizeAshby,
-  decidePostedAt, isTooOld, sortJobs, buildFeed
+  decidePostedAt, isTooOld, sortJobs, buildFeed,
+  classifyLevel, regionsFor, envInfo
 } from './lib.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -155,6 +156,9 @@ export async function run({ fetchImpl = globalThis.fetch, now = new Date(), root
         department: job.department,
         type: job.type,
         field: job.field,
+        level: classifyLevel(job.title),
+        regions: regionsFor(job.location, job.title),
+        ...envInfo(job.title, job.department, job.field, company.field),
         salary: job.salary || s.salary || null,
         postedAt,
         firstSeen: s.firstSeen

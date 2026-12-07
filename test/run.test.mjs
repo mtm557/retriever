@@ -8,7 +8,8 @@ import { run } from '../scripts/fetch-jobs.mjs';
 import {
   classifyField, greenhouseIsRemote, leverIsRemote, ashbyIsRemote,
   normalizeLever, normalizeAshby, greenhouseSalary, decidePostedAt, isTooOld,
-  remoteLabel, ashbyLocation, normalizeGreenhouse, buildFeed
+  remoteLabel, ashbyLocation, normalizeGreenhouse, buildFeed,
+  classifyLevel, regionsFor, envInfo
 } from '../scripts/lib.mjs';
 
 // ---------- Recorded-shape fixtures (field names match each API's docs) ----------
@@ -74,18 +75,111 @@ const quiet = () => {};
 
 // ---------- Unit tests ----------
 test('classifies fields from titles', () => {
-  assert.equal(classifyField('Registered Nurse, Telehealth Triage', '', 'Software'), 'Healthcare');
-  assert.equal(classifyField('Frontend Engineer, Patient App', '', 'Healthcare'), 'Software');
-  assert.equal(classifyField('Billing and Claims Support Representative', '', 'Software'), 'Healthcare');
-  assert.equal(classifyField('Technical Support Engineer', '', 'Software'), 'Customer success');
-  assert.equal(classifyField('Care Coordinator', '', 'Software'), 'Healthcare');
-  assert.equal(classifyField('Health Coach', '', 'Software'), 'Healthcare');
-  assert.equal(classifyField('Senior Accountant', '', 'Software'), 'Operations');
-  assert.equal(classifyField('Vice President Employer Sales', '', 'Healthcare'), 'Sales');
-  assert.equal(classifyField('Product Designer', '', 'Healthcare'), 'Design');
-  assert.equal(classifyField('Curriculum Writer', '', 'Software'), 'Education');
-  assert.equal(classifyField('Head of Ecosystem', '', 'Software'), 'Software');
-  assert.equal(classifyField('Head of Ecosystem', '', 'Unknown'), 'Other');
+  const cases = [
+    ['Registered Nurse, Telehealth Triage', 'Software', 'Healthcare'],
+    ['Frontend Engineer, Patient App', 'Healthcare', 'Software'],
+    ['Software Engineer, Climate Data', 'Software', 'Software'],
+    ['Environmental Engineer', 'Software', 'Environmental science'],
+    ['GIS Analyst, Wetland Restoration', 'Software', 'Environmental science'],
+    ['EHS Coordinator', 'Software', 'Environmental science'],
+    ['Sustainability Analyst', 'Software', 'Environmental science'],
+    ['Director of Agricultural Policy', 'Software', 'Environmental science'],
+    ['Data Analyst I', 'Software', 'Data'],
+    ['Machine Learning Engineer', 'Software', 'Data'],
+    ['IT Support Specialist', 'Software', 'IT & security'],
+    ['Senior Web Security Engineer', 'Software', 'IT & security'],
+    ['Technical Support Engineer', 'Software', 'Customer success'],
+    ['Billing and Claims Support Representative', 'Software', 'Healthcare'],
+    ['Sales Engineer, Enterprise', 'Data', 'Sales'],
+    ['Associate Product Manager', 'Software', 'Product'],
+    ['Product Designer', 'Healthcare', 'Design'],
+    ['Product Marketing Manager', 'Software', 'Marketing'],
+    ['Technical Writer', 'Software', 'Writing & content'],
+    ['Curriculum Developer', 'Software', 'Education'],
+    ['Finance Manager, Marketing', 'Software', 'Finance'],
+    ['Senior Accountant', 'Software', 'Finance'],
+    ['Recruiter', 'Software', 'People & HR'],
+    ['Paralegal', 'Software', 'Legal'],
+    ['Care Coordinator', 'Software', 'Healthcare'],
+    ['Health Coach', 'Software', 'Healthcare'],
+    ['Junior Revenue Cycle Management (RCM) Specialist - REMOTE', 'Healthcare', 'Healthcare'],
+    ['Electrical Engineer', 'Environmental science', 'Other'],
+    ['Executive Assistant to the CEO', 'Software', 'Operations'],
+    ['Head of Ecosystem', 'Software', 'Software'],
+    ['Head of Ecosystem', 'Unknown', 'Other'],
+    ['Provider Recruiter, Psychiatric Prescribers', 'Healthcare', 'People & HR'],
+    ['Staff Technical Recruiter, Design', 'Software', 'People & HR'],
+    ['Executive Assistant, Marketing', 'Software', 'Operations'],
+    ['Program Delivery Coordinator (Contract)', 'Software', 'Operations'],
+    ['Senior Contracts Manager', 'Software', 'Legal'],
+    ['RCM Lead, Reconciliation & Cash Posting', 'Software', 'Healthcare'],
+    ['Patient Billing Specialist (International)', 'Software', 'Healthcare'],
+    ['Manager, Licensing and Credentialing', 'Software', 'Healthcare'],
+    ['Senior Engineering Manager, Grafana Data Visualization', 'Software', 'Software'],
+    ['Senior Credit Analyst', 'Software', 'Finance']
+  ];
+  for (const [title, companyField, want] of cases) assert.equal(classifyField(title, '', companyField), want, title);
+});
+
+test('classifies experience level from titles', () => {
+  const cases = [
+    ['Software Engineering Intern', 'Entry level'],
+    ['Junior Data Analyst', 'Entry level'],
+    ['Data Analyst I', 'Entry level'],
+    ['Environmental Specialist 1', 'Entry level'],
+    ['Associate Product Manager', 'Entry level'],
+    ['Community Management Associate', 'Entry level'],
+    ['Medical Assistant (Remote, W2)', 'Entry level'],
+    ['New Grad Registered Nurse', 'Entry level'],
+    ['Executive Assistant to the CEO', 'Mid level'],
+    ['Associate Director, Clinical Operations', 'Senior & lead'],
+    ['Customer Success Manager', 'Mid level'],
+    ['Data Analyst II', 'Mid level'],
+    ['Data Analyst III', 'Senior & lead'],
+    ['Senior Associate', 'Senior & lead'],
+    ['Staff Software Engineer', 'Senior & lead'],
+    ['Head of Marketing', 'Senior & lead'],
+    ['Internal Communications Specialist', 'Mid level'],
+    ['International Sales Representative', 'Mid level'],
+    ['Telehealth Physician Assistant - Eating Disorders', 'Mid level'],
+    ['Nurse Practitioner / Physician Assistant - Illinois and Michigan', 'Mid level'],
+    ['Patient Engagement Associate II', 'Mid level'],
+    ['Summer 2027: Finance Intern', 'Entry level']
+  ];
+  for (const [title, want] of cases) assert.equal(classifyLevel(title), want, title);
+});
+
+test('marks environmental jobs and their topics', () => {
+  const t = (title, field, companyField, dept) => envInfo(title, dept || '', field, companyField);
+  assert.deepEqual(t('Hydrologist', 'Environmental science', 'Software'), { green: true, envTopics: ['Water, soil & air'] });
+  assert.deepEqual(t('Junior Environmental Data Analyst', 'Environmental science', 'Software'), { green: true, envTopics: ['Environmental science & compliance'] });
+  assert.deepEqual(t('Environmental Permitting Specialist', 'Environmental science', 'Software').envTopics, ['Environmental science & compliance']);
+  assert.deepEqual(t('Director of Agricultural Policy', 'Environmental science', 'Environmental science'), { green: true, envTopics: ['Policy & advocacy'] });
+  assert.deepEqual(t('Carbon Removal Analyst', 'Environmental science', 'Environmental science'), { green: true, envTopics: ['Climate & energy'] });
+  assert.deepEqual(t('Sustainability Program Manager', 'Environmental science', 'Finance'), { green: true, envTopics: ['Sustainability & ESG'] });
+  assert.deepEqual(t('GIS Analyst, Wetland Restoration', 'Data', 'Environmental science'), { green: true, envTopics: ['Conservation & ecology', 'Water, soil & air', 'Earth data & GIS'] });
+  assert.deepEqual(t('EHS Coordinator', 'Operations', 'Environmental science'), { green: true, envTopics: ['Environmental health & safety'] });
+  // Any role at an environmental organization counts, even without a topic.
+  assert.deepEqual(t('Senior Software Engineer', 'Software', 'Environmental science'), { green: true, envTopics: [] });
+  // Climate words in the title make a job green at any company.
+  assert.equal(t('Software Engineer, Climate Data', 'Software', 'Software').green, true);
+  // Ordinary jobs at other companies are not green, and "organization" is not "organizing".
+  assert.deepEqual(t('Senior Software Engineer', 'Software', 'Software'), { green: false, envTopics: [] });
+  assert.deepEqual(t('Organizational Development Lead', 'People & HR', 'Environmental science').envTopics, []);
+  assert.deepEqual(t('Windows Systems Administrator', 'IT & security', 'Environmental science').envTopics, []);
+});
+
+test('detects regions, and leaves unclear ones open', () => {
+  assert.deepEqual(regionsFor('Remote, California, United States, AMER'), ['US']);
+  assert.deepEqual(regionsFor('San Mateo, CA / Remote (Continental US + Hawaii + Canada Only)'), ['US', 'Canada']);
+  assert.deepEqual(regionsFor('Netherlands (Remote)', 'Account Executive | Remote | Netherlands'), ['Europe']);
+  assert.deepEqual(regionsFor('Home based - EMEA'), ['UK', 'Europe']);
+  assert.deepEqual(regionsFor('APAC, Remote'), ['Asia-Pacific']);
+  assert.deepEqual(regionsFor('Remote (Worldwide)'), ['Worldwide']);
+  assert.deepEqual(regionsFor('Remote'), []);
+  assert.deepEqual(regionsFor('Austin, TX'), ['US']);
+  assert.deepEqual(regionsFor('Pennsylvania'), ['US']);
+  assert.deepEqual(regionsFor('Remote', 'Remote Therapist - South Carolina'), ['US']);
 });
 
 test('remote detection excludes hybrid and on-site', () => {
@@ -93,6 +187,10 @@ test('remote detection excludes hybrid and on-site', () => {
   assert.equal(greenhouseIsRemote({ location: { name: 'Hybrid - Remote/NYC' } }, {}), false);
   assert.equal(greenhouseIsRemote({ location: { name: 'New York, NY' } }, {}), false);
   assert.equal(greenhouseIsRemote({ location: { name: 'United States' } }, { remoteFirst: true }), true);
+  assert.equal(greenhouseIsRemote({ title: 'Medical Assistant (Remote, W2)', location: { name: 'United States ' } }, {}), true);
+  assert.equal(greenhouseIsRemote({ title: 'Accountant', location: { name: 'Home based - EMEA' } }, {}), true);
+  assert.equal(greenhouseIsRemote({ title: 'Office Administrator', location: { name: 'Office Based - Beijing, China' } }, {}), false);
+  assert.equal(greenhouseIsRemote({ title: 'Analyst (Hybrid)', location: { name: 'Remote, USA' } }, {}), false);
   assert.equal(leverIsRemote({ workplaceType: 'remote' }), true);
   assert.equal(leverIsRemote({ workplaceType: 'hybrid', categories: { location: 'Remote' } }), false);
   assert.equal(leverIsRemote({ workplaceType: 'unspecified', categories: { location: 'Remote - US' } }), true);
@@ -173,7 +271,11 @@ test('first run: keeps only remote, listed, under-30-day jobs with correct dates
   assert.equal(byId['greenhouse:acmehealth:101'].postedAt, '2026-12-03T18:00:00.000Z');
   assert.equal(byId['greenhouse:acmehealth:101'].field, 'Healthcare');
   assert.equal(byId['lever:acme:lv-1'].field, 'Healthcare');
-  assert.equal(byId['ashby:acme:ab-1'].field, 'Operations');
+  assert.equal(byId['ashby:acme:ab-1'].field, 'Finance');
+  assert.equal(byId['ashby:acme:ab-1'].level, 'Mid level');
+  assert.equal(byId['ashby:acme:ab-1'].green, false);
+  assert.deepEqual(byId['ashby:acme:ab-1'].envTopics, []);
+  assert.ok(Array.isArray(byId['ashby:acme:ab-1'].regions));
   assert.equal(byId['ashby:acme:ab-1'].type, 'Full-time');
   // Lever job with no date from a company we just started watching: date unknown, not "fresh".
   assert.equal(byId['lever:acme:lv-3'].postedAt, null);

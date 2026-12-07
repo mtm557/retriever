@@ -47,13 +47,13 @@ To find `ats` and `slug`, open the company's careers page and click into any job
 
 Some companies embed these boards in their own site. If you don't see one of those addresses, click "Apply" on a job; it often opens on one of them.
 
-`field` is the company's main area (Healthcare, Software, Customer success, Operations, Sales, Education or Design). Each job is sorted into a field from its own title first, so a nurse job at a software company still lands under Healthcare; the company's field is only the fallback.
+`field` is the company's main area, one of: Healthcare, Environmental science, Data, Software, IT & security, Product, Design, Customer success, Sales, Marketing, Writing & content, Education, Finance, People & HR, Legal, Operations. Each job is sorted into a field from its own title first, so a nurse job at a software company still lands under Healthcare; the company's field is only the fallback.
 
 Optional: add `"remoteFirst": true` for a Greenhouse company whose job locations don't say "Remote" even though the whole company is remote. Only do this if you've checked.
 
 A company that stops working (renamed board, switched systems) doesn't break anything: its last known jobs stay up, the run log shows a `!` line for it, and `jobs.json` lists it under `failedCompanies`.
 
-All 50 companies in the list were checked and returned live remote jobs posted within the last 30 days on December 4, 2026. The more companies you add, the more fresh jobs show up each day. A few hundred is a good target.
+The first 50 companies were checked on December 4, 2026, and the 11 added on December 7 (including six environmental employers: Carbon Direct, Planet Labs, Spark Climate Solutions, Evergreen Action, Voltus and KoBold Metals) were checked between December 5 and 7. Environmental science needs the most growth: those employers are spread across many small organizations. Use `"field": "Environmental science"` for any environmental organization, so all its roles appear in the Environmental tab. The more companies you add, the more fresh jobs show up each day. A few hundred is a good target.
 
 ---
 
@@ -71,6 +71,10 @@ A job is dated, most trustworthy first, by:
 - **"Include jobs older than a week"** shows everything still listed: jobs up to 30 days old, plus "Older listing" jobs whose date isn't known.
 - **At 30 days the fetcher removes a job** from `jobs.json`.
 - **Saved and Applied.** Each job has *Save* and *Mark applied* buttons. Those jobs appear under the **Saved** and **Applied** tabs, and stay there after the job leaves the board (marked "No longer on the board"), until the visitor removes them. They're kept in the visitor's own browser (local storage), so there's no account to make, but they don't follow the visitor to another device or browser, and clearing site data erases them.
+- **Fields:** each job is sorted into one of 16 fields from its own title (the company's field is only the fallback).
+- **Experience:** Any, Entry level, Mid level, or Senior & lead, worked out from the title. Intern, junior, associate, assistant, graduate, apprentice or a "I" level means entry level; "II" is mid level; senior, staff, principal, lead, head, director, VP, chief or "III"+ means senior. Physician assistants are not treated as entry level. Entry-level jobs get a green badge.
+- **Where you can work:** US, Canada, UK, Europe, Latin America or Asia-Pacific, read from the job's location (US state names count as US). Jobs that say "anywhere," or only "Remote," show under every region so nothing is hidden by mistake.
+- **Environmental tab** (link it as `?tab=env`): its own headline, plus topic filters (Environmental science & compliance, Climate & energy, Conservation & ecology, Water, soil & air, Sustainability & ESG, Environmental health & safety, Earth data & GIS, Policy & advocacy, and Other roles at green orgs). It includes environmental roles at any company plus every role at organizations marked `Environmental science`. It starts with older jobs included because it's a smaller collection.
 - **Dark mode** follows the visitor's system setting until they press the moon/sun button; their choice is remembered on that browser.
 
 ---
