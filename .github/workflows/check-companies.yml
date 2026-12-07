@@ -1,0 +1,24 @@
+name: Check candidate companies
+
+# Run by hand from the Actions tab. Tests every company in data/candidates.json
+# on Greenhouse, Lever and Ashby, and shows which ones have recent remote jobs.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check candidates
+        run: node scripts/check-companies.mjs data/candidates.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: check-report
+          path: check-report.json
