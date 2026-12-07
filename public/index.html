@@ -98,6 +98,7 @@
   .topics .chip[aria-pressed="true"] .count { color: #CDEBD9; }
   .chip.zero { color: var(--muted); }
   .pick { width: 100%; min-height: 48px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; font-size: 15px; font-weight: 500; background: var(--surface); color: var(--ink); }
+  .via { font-size: 13px; font-weight: 600; color: var(--muted); }
   .level-tag { padding: 3px 9px; border-radius: 999px; background: var(--green-soft); color: var(--green-ink); font-size: 12px; font-weight: 600; white-space: nowrap; }
   .title-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
   .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; padding-bottom: 24px; }
@@ -310,7 +311,7 @@
 
 <footer class="foot">
   <div class="wrap foot-inner">
-    <span>© <span id="year">2026</span> Retriever. Every job links to the company's own career page.</span>
+    <span>© <span id="year">2026</span> Retriever. Every job links to the employer's own posting. Federal jobs come from USAJOBS public data; Retriever is not affiliated with or endorsed by OPM or any agency.</span>
     <span>Remote only · Listings older than 30 days are removed · Saved and applied jobs stay on this device</span>
   </div>
 </footer>
@@ -712,6 +713,7 @@
     if (href) { title.href = href; title.target = '_blank'; title.rel = 'noopener noreferrer'; }
     const meta = el('div', 'job-meta');
     meta.append(document.createTextNode([job.company, job.location].filter(Boolean).join(' · ')));
+    if (job.source === 'USAJOBS') { meta.append(document.createTextNode(' · ')); meta.append(el('span', 'via', 'via USAJOBS')); }
     const pay = salaryText(job.salary);
     if (pay) { meta.append(document.createTextNode(' · ')); meta.append(el('span', 'salary', pay)); }
     const seenTags = new Set();

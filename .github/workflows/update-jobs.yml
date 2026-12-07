@@ -36,6 +36,9 @@ jobs:
         run: npm run fetch
         env:
           SITE_URL: ${{ vars.SITE_URL }}
+          # Optional: federal jobs from USAJOBS. Add these two repository secrets to turn it on.
+          USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
+          USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
 
       # Publish first, so a problem saving the data never holds back the site.
       - uses: actions/configure-pages@v5

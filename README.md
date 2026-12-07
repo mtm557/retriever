@@ -57,6 +57,26 @@ The first 50 companies were checked on December 4, 2026, and the 11 added on Dec
 
 ---
 
+### Checking many companies at once
+
+Put candidates in `data/candidates.json` (name, `"ats": "any"`, slug, field), then go to *Actions* › **Check candidate companies** › **Run workflow**. In about a minute the run's summary shows every board it found, which hiring system it uses, and how many remote jobs it has, posted in the last 30 and 7 days. The log ends with ready-to-paste lines for `companies.json`.
+
+Before adding a company whose slug is a common word (like `found`, `relay` or `cube`), open its feed and check it's the company you meant. Several turned out to be different companies with the same name.
+
+---
+
+## Federal jobs from USAJOBS (optional, free)
+
+Retriever can also list remote federal jobs from USAJOBS, the government's official job site. Its API is free, and its public data may be republished without asking. These jobs are labeled "via USAJOBS" and link to the official announcement. They're strong in environmental science (EPA, USGS, NOAA, Forest Service, Fish & Wildlife) and healthcare (VA, IHS).
+
+1. Request a key at https://developer.usajobs.gov (*API Request*). It arrives by email.
+2. In the repository: *Settings › Secrets and variables › Actions › New repository secret*. Add **`USAJOBS_API_KEY`** (the key) and **`USAJOBS_EMAIL`** (the email you used to request it).
+3. *Actions* › **Update jobs and deploy** › **Run workflow**. The log should show `✓ USAJOBS: N remote jobs`.
+
+Until both secrets exist, USAJOBS is simply skipped.
+
+---
+
 ## How freshness works
 
 A job is dated, most trustworthy first, by:

@@ -9,7 +9,7 @@ import {
   classifyField, greenhouseIsRemote, leverIsRemote, ashbyIsRemote,
   normalizeLever, normalizeAshby, greenhouseSalary, decidePostedAt, isTooOld,
   remoteLabel, ashbyLocation, normalizeGreenhouse, buildFeed,
-  classifyLevel, regionsFor, envInfo
+  classifyLevel, regionsFor, envInfo, normalizeUsaJob
 } from '../scripts/lib.mjs';
 
 // ---------- Recorded-shape fixtures (field names match each API's docs) ----------
@@ -318,4 +318,59 @@ test('a failing company keeps its last known jobs; all failing changes nothing',
   const before = await readFile(path.join(root, 'public', 'jobs.json'), 'utf8');
   await assert.rejects(run({ fetchImpl: fakeFetch([]), now: new Date('2026-12-04T02:00:00Z'), root, log: quiet }));
   assert.equal(await readFile(path.join(root, 'public', 'jobs.json'), 'utf8'), before);
+});
+
+// ---------- USAJOBS ----------
+const USA_ITEM = (id, title, org, dept, cat, closes, extra = {}) => ({
+  MatchedObjectId: id,
+  MatchedObjectDescriptor: {
+    PositionID: 'ID-' + id, PositionTitle: title, PositionURI: 'https://www.usajobs.gov/job/' + id,
+    PositionLocationDisplay: 'Anywhere in the U.S. (remote job)', OrganizationName: org, DepartmentName: dept,
+    JobCategory: [{ Name: cat, Code: '0000' }], PositionSchedule: [{ Name: 'Full-time', Code: '1' }],
+    PositionRemuneration: [{ MinimumRange: '72553.0', MaximumRange: '94317.0', RateIntervalCode: 'PA', Description: 'Per Year' }],
+    PublicationStartDate: '2026-12-02T00:00:00.0000', ApplicationCloseDate: closes, ...extra
+  }
+});
+
+test('USAJOBS: federal postings are read, dated, tagged, and closed ones dropped', () => {
+  const now = '2026-12-04T00:00:00.000Z';
+  const j = normalizeUsaJob(USA_ITEM(1, 'Hydrologist', 'U.S. Geological Survey', 'Department of the Interior', 'Hydrology', '2026-12-20T23:59:59.9970'), now);
+  assert.equal(j.id, 'usajobs:ID-1');
+  assert.equal(j.company, 'U.S. Geological Survey');
+  assert.equal(j.url, 'https://www.usajobs.gov/job/1');
+  assert.equal(j.field, 'Environmental science');
+  assert.equal(j.companyField, 'Environmental science');
+  assert.equal(j.type, 'Full-time');
+  assert.equal(j.source, 'USAJOBS');
+  assert.deepEqual(j.salary, { min: 72553, max: 94317, currency: 'USD', period: 'year' });
+  assert.equal(j.atsPostedAt, '2026-12-02T00:00:00.000Z');
+  const nurse = normalizeUsaJob(USA_ITEM(2, 'Registered Nurse (Telehealth)', 'Veterans Health Administration', 'Department of Veterans Affairs', 'Nurse', '2026-12-30'), now);
+  assert.equal(nurse.field, 'Healthcare');
+  assert.equal(normalizeUsaJob(USA_ITEM(3, 'Program Analyst', 'Office of Personnel Management', 'OPM', 'Management', '2026-12-01'), now), null);
+});
+
+test('USAJOBS: only fetched when the key and email are set, with the right headers', async () => {
+  const root = await tempRoot();
+  const calls = [];
+  const usaFetch = async (url, opts) => {
+    calls.push({ url, headers: opts && opts.headers });
+    if (url.startsWith('https://data.usajobs.gov/')) {
+      return { ok: true, status: 200, json: async () => ({ SearchResult: { SearchResultCountAll: 1, SearchResultItems: [USA_ITEM(9, 'Physical Scientist', 'Environmental Protection Agency', 'EPA', 'Physical Science', '2026-12-31')] } }) };
+    }
+    return fakeFetch(ROUTES)(url);
+  };
+  await run({ fetchImpl: usaFetch, now: new Date('2026-12-04T00:00:00Z'), root, log: quiet, env: {} });
+  assert.equal(calls.some((c) => c.url.includes('usajobs')), false);
+  await run({ fetchImpl: usaFetch, now: new Date('2026-12-04T01:00:00Z'), root, log: quiet, env: { USAJOBS_API_KEY: 'k', USAJOBS_EMAIL: 'me@example.com' } });
+  const call = calls.find((c) => c.url.includes('usajobs'));
+  assert.ok(call.url.includes('RemoteIndicator=True'));
+  assert.equal(call.headers['authorization-key'], 'k');
+  assert.equal(call.headers['user-agent'], 'me@example.com');
+  assert.equal(call.headers.host, 'data.usajobs.gov');
+  const out = await readOut(root);
+  const fed = out.jobs.find((x) => x.id === 'usajobs:ID-9');
+  assert.equal(fed.source, 'USAJOBS');
+  assert.equal(fed.green, true);
+  assert.equal(fed.field, 'Environmental science');
+  assert.equal(fed.postedAt, '2026-12-02T00:00:00.000Z');
 });

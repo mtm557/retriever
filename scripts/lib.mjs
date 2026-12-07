@@ -259,6 +259,49 @@ export function normalizeAshby(j, company) {
   };
 }
 
+// ---------- USAJOBS (federal jobs) ----------
+// GET https://data.usajobs.gov/api/search?RemoteIndicator=True&ResultsPerPage=500&Page=N
+// Headers: Host: data.usajobs.gov, User-Agent: <email used for the key>, Authorization-Key: <key>
+// Public data; OPM asks that sites link to the official announcement and not imply endorsement.
+const USA_ENV_AGENCIES = /environmental protection|fish and wildlife|geological survey|national park|forest service|oceanic and atmospheric|land management|natural resources conservation|reclamation|ocean energy|surface mining|wildland fire/i;
+const USA_HEALTH_AGENCIES = /veterans health|indian health|health and human services|centers for disease|food and drug|national institutes of health|health resources/i;
+
+export function usaJobsAgencyField(org, dept) {
+  const text = `${org || ''} | ${dept || ''}`;
+  if (USA_ENV_AGENCIES.test(text)) return 'Environmental science';
+  if (USA_HEALTH_AGENCIES.test(text)) return 'Healthcare';
+  return '';
+}
+
+const USA_RATE = { PA: 'year', PH: 'hour', PM: 'month' };
+
+// Returns a normalized job, or null if the announcement has already closed.
+export function normalizeUsaJob(item, nowIso) {
+  const d = item?.MatchedObjectDescriptor || {};
+  const closes = d.ApplicationCloseDate ? Date.parse(d.ApplicationCloseDate) : NaN;
+  if (Number.isFinite(closes) && closes < Date.parse(nowIso)) return null;
+  const org = String(d.OrganizationName || '').trim();
+  const dept = String(d.DepartmentName || '').trim();
+  const category = Array.isArray(d.JobCategory) && d.JobCategory[0] ? String(d.JobCategory[0].Name || '') : '';
+  const pay = Array.isArray(d.PositionRemuneration) ? d.PositionRemuneration[0] : null;
+  const companyField = usaJobsAgencyField(org, dept);
+  const loc = String(d.PositionLocationDisplay || '').trim();
+  return {
+    id: `usajobs:${d.PositionID || item?.MatchedObjectId}`,
+    title: String(d.PositionTitle || '').trim(),
+    company: org || dept || 'U.S. federal government',
+    location: /remote|anywhere/i.test(loc) ? loc : `Remote (US)${loc ? ' · ' + loc : ''}`,
+    url: d.PositionURI,
+    department: category,
+    type: Array.isArray(d.PositionSchedule) && d.PositionSchedule[0] ? String(d.PositionSchedule[0].Name || '') : '',
+    field: classifyField(d.PositionTitle, category, companyField),
+    companyField,
+    salary: pay ? cleanSalary(pay.MinimumRange, pay.MaximumRange, 'USD', USA_RATE[pay.RateIntervalCode] || null) : null,
+    atsPostedAt: toIso(d.PublicationStartDate),
+    source: 'USAJOBS'
+  };
+}
+
 // ---------- Freshness ----------
 // postedAt rules, most trustworthy first:
 // 1. the hiring system's own publish date, when it gives one;

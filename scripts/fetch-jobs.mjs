@@ -9,7 +9,7 @@ import {
   leverIsRemote, normalizeLever,
   ashbyIsRemote, normalizeAshby,
   decidePostedAt, isTooOld, sortJobs, buildFeed,
-  classifyLevel, regionsFor, envInfo
+  classifyLevel, regionsFor, envInfo, normalizeUsaJob
 } from './lib.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -94,12 +94,33 @@ export async function fetchCompany(company, { fetchImpl, state, budget }) {
     return data.jobs.filter(ashbyIsRemote).map((j) => normalizeAshby(j, company));
   }
 
+  if (company.ats === 'usajobs') {
+    const headers = { host: 'data.usajobs.gov', 'user-agent': company.email, 'authorization-key': company.key, accept: 'application/json' };
+    const out = [];
+    const nowIso = new Date().toISOString();
+    for (let page = 1; page <= 20; page++) {
+      const res = await fetchImpl(`https://data.usajobs.gov/api/search?RemoteIndicator=True&ResultsPerPage=500&Page=${page}`, { headers, signal: AbortSignal.timeout(60000) });
+      if (!res.ok) throw new Error(`HTTP ${res.status} from USAJOBS`);
+      const data = await res.json();
+      const items = data?.SearchResult?.SearchResultItems;
+      if (!Array.isArray(items)) throw new Error('Unexpected USAJOBS response');
+      for (const it of items) { const j = normalizeUsaJob(it, nowIso); if (j) out.push(j); }
+      const total = Number(data.SearchResult.SearchResultCountAll) || 0;
+      if (items.length < 500 || page * 500 >= total) break;
+    }
+    return out;
+  }
+
   throw new Error(`Unknown ats "${company.ats}" for ${company.name}`);
 }
 
-export async function run({ fetchImpl = globalThis.fetch, now = new Date(), root = ROOT, log = console.log } = {}) {
-  const companies = await readJson(path.join(root, 'companies.json'), null);
-  if (!Array.isArray(companies) || companies.length === 0) throw new Error('companies.json is missing or empty');
+export async function run({ fetchImpl = globalThis.fetch, now = new Date(), root = ROOT, log = console.log, env = process.env } = {}) {
+  const listed = await readJson(path.join(root, 'companies.json'), null);
+  if (!Array.isArray(listed) || listed.length === 0) throw new Error('companies.json is missing or empty');
+  // USAJOBS joins in only when its key and email are set (GitHub secrets USAJOBS_API_KEY and USAJOBS_EMAIL).
+  const companies = env.USAJOBS_API_KEY && env.USAJOBS_EMAIL
+    ? [...listed, { name: 'USAJOBS', ats: 'usajobs', slug: 'usajobs', field: '', key: env.USAJOBS_API_KEY, email: env.USAJOBS_EMAIL }]
+    : listed;
 
   const statePath = path.join(root, 'data', 'state.json');
   const outPath = path.join(root, 'public', 'jobs.json');
@@ -158,7 +179,8 @@ export async function run({ fetchImpl = globalThis.fetch, now = new Date(), root
         field: job.field,
         level: classifyLevel(job.title),
         regions: regionsFor(job.location, job.title),
-        ...envInfo(job.title, job.department, job.field, company.field),
+        ...envInfo(job.title, job.department, job.field, job.companyField ?? company.field),
+        ...(job.source ? { source: job.source } : {}),
         salary: job.salary || s.salary || null,
         postedAt,
         firstSeen: s.firstSeen
