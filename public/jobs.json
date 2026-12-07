@@ -1,9 +1,29 @@
 {
-  "generatedAt": "2026-12-07T23:08:48.903Z",
+  "generatedAt": "2026-12-07T23:23:46.245Z",
   "sample": false,
   "companyCount": 61,
   "failedCompanies": [],
   "jobs": [
+    {
+      "id": "greenhouse:gitlab:8974924002",
+      "title": "Senior Manager, Global Events",
+      "company": "GitLab",
+      "companyKey": "greenhouse:gitlab",
+      "location": "Remote, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974924002",
+      "department": "Corporate Events",
+      "type": "",
+      "field": "Marketing",
+      "level": "Senior & lead",
+      "regions": [
+        "Worldwide"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-07T23:19:36.000Z",
+      "firstSeen": "2026-12-07T23:23:46.245Z"
+    },
     {
       "id": "greenhouse:swordhealth:4532523009",
       "title": "RVP, Large Sales - Northeast",
@@ -623,7 +643,7 @@
       "companyKey": "greenhouse:canonical",
       "location": "Remote (Home based - EMEA)",
       "url": "https://job-boards.greenhouse.io/canonical/jobs/8456180",
-      "department": "",
+      "department": "Operations",
       "type": "",
       "field": "Finance",
       "level": "Senior & lead",
