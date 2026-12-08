@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:11:29.786Z",
+  "generatedAt": "2026-12-08T00:12:51.379Z",
   "sample": false,
   "companyCount": 222,
   "failedCompanies": [],
@@ -722,7 +722,7 @@
         "period": "year"
       },
       "postedAt": "2026-12-07T18:44:20.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:twilio:8448058",
@@ -1689,7 +1689,7 @@
         "period": "year"
       },
       "postedAt": "2026-12-04T23:58:51.131Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:tailscale:4761113005",
@@ -2918,7 +2918,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-12-04T16:03:32.361Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:muonspace:5317052007",
@@ -3394,7 +3394,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-12-04T14:02:27.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:grafanalabs:6267105004",
@@ -8293,7 +8293,7 @@
         "period": "year"
       },
       "postedAt": "2026-12-02T10:35:59.096Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:grafanalabs:6277264004",
@@ -9153,7 +9153,7 @@
         "period": "year"
       },
       "postedAt": "2026-12-01T20:14:01.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "lever:lyrahealth:75e0237c-8974-47ae-940f-a10a0ccba9c6",
@@ -10063,7 +10063,7 @@
         "period": "year"
       },
       "postedAt": "2026-11-30T23:13:06.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:apexcompanies:5493950008",
@@ -10086,7 +10086,7 @@
         "period": "hour"
       },
       "postedAt": "2026-11-30T23:12:54.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "lever:15five:efe2feb2-4d8d-4ad5-bc01-5a0c3ab526be",
@@ -11169,7 +11169,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-11-30T00:00:00.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:coinbase:8407169",
@@ -12585,7 +12585,7 @@
         "period": "year"
       },
       "postedAt": "2026-11-25T16:07:51.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:imaginepediatrics:4758666005",
@@ -13234,7 +13234,7 @@
         "period": "year"
       },
       "postedAt": "2026-11-24T21:39:51.538Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:twilio:8405799",
@@ -13418,7 +13418,7 @@
         "period": "year"
       },
       "postedAt": "2026-11-24T20:24:19.372Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:customerio:8415048",
@@ -17931,7 +17931,7 @@
       ],
       "salary": null,
       "postedAt": "2026-11-20T19:57:39.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "lever:jumpcloud:c401c627-8627-40ba-ac58-606b3940ad08",
@@ -18802,7 +18802,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-11-20T13:11:18.755Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "lever:jumpcloud:55f817ff-84bc-4662-8d2f-ad895c0e8135",
@@ -19273,7 +19273,7 @@
         "period": "year"
       },
       "postedAt": "2026-11-19T23:11:00.929Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:omadahealth:4738076",
@@ -20976,7 +20976,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-11-19T07:47:25.654Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:coinbase:8349028",
@@ -21021,7 +21021,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-11-19T07:39:56.925Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:springboard:6265980004",
@@ -22883,7 +22883,7 @@
       ],
       "salary": null,
       "postedAt": "2026-11-18T17:48:18.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:mozilla:8395579",
@@ -23317,7 +23317,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-11-18T14:52:11.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:databricks:8870726002",
@@ -23594,7 +23594,7 @@
       ],
       "salary": null,
       "postedAt": "2026-11-18T07:53:40.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "lever:lyrahealth:0848ecbb-21ad-4102-b09c-31ce528365c8",
@@ -23822,7 +23822,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-11-17T22:53:02.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "ashby:allarahealth:f8c51130-0e08-4c9c-8941-225717623fb5",
@@ -24100,7 +24100,7 @@
       ],
       "salary": null,
       "postedAt": "2026-11-17T21:39:17.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:oscar:8336018",
@@ -24284,7 +24284,7 @@
       ],
       "salary": null,
       "postedAt": "2026-11-17T20:39:19.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:databricks:8933257002",
@@ -25425,7 +25425,7 @@
       ],
       "salary": null,
       "postedAt": "2026-11-17T06:49:43.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:twilio:8385881",
@@ -25505,7 +25505,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-11-17T01:29:10.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:midihealth:4754048005",
@@ -25918,7 +25918,7 @@
         "period": "year"
       },
       "postedAt": "2026-11-16T22:04:45.989Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:coinbase:8393768",
@@ -26179,7 +26179,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-11-16T20:09:49.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:twochairs:8945072002",
@@ -26608,7 +26608,7 @@
       ],
       "salary": null,
       "postedAt": "2026-11-16T15:35:29.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:coinbase:8386659",
@@ -27123,7 +27123,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-11-14T01:11:34.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "ashby:clickhouse:6d2d05da-c1f4-4ff6-9d02-a30306940857",
@@ -27975,7 +27975,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-11-13T14:35:39.969Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:imaginepediatrics:4752778005",
@@ -33761,7 +33761,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-11-10T19:16:59.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "ashby:rula:0554c98c-91e2-4d46-83cb-db871c49d6ce",
@@ -36786,7 +36786,7 @@
         "period": "year"
       },
       "postedAt": "2026-11-09T19:41:57.412Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "ashby:secureframe:ee36ed6c-60cb-470e-a859-b2d3569924a9",
@@ -37936,7 +37936,7 @@
       ],
       "salary": null,
       "postedAt": "2026-11-06T21:29:20.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:climatecabinet:5287763007",
@@ -37958,7 +37958,7 @@
       ],
       "salary": null,
       "postedAt": "2026-11-06T20:54:44.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:chargepoint:8933521002",
@@ -38001,7 +38001,7 @@
         "period": "year"
       },
       "postedAt": "2026-11-06T12:38:54.205Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "lever:woodardcurran:0885ef4d-2f1e-497d-9708-e7d7431886b1",
@@ -38028,7 +38028,7 @@
         "period": "year"
       },
       "postedAt": "2026-11-06T00:00:36.078Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "lever:sierraclub:0fc3fb5f-ccc3-4482-9628-c6f372ca7aa2",
@@ -38089,7 +38089,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-11-05T00:00:00.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "ashby:aurorasolar:253fa4a8-4767-405e-8a53-bc04c3a94664",
@@ -38114,7 +38114,7 @@
         "period": "year"
       },
       "postedAt": "2026-11-04T22:11:28.658Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "ashby:enpal:637edfc6-ad6c-4569-b492-e58103ab1db4",
@@ -38132,7 +38132,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-11-04T16:06:50.433Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "ashby:enpal:5e284def-06e3-4344-9e19-2e62247fcd4d",
@@ -38152,7 +38152,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-11-04T12:16:33.444Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:chargepoint:8928964002",
@@ -38242,7 +38242,7 @@
         "period": "year"
       },
       "postedAt": "2026-10-29T20:45:00.398Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "ashby:klim:db37fe8e-fdca-45b4-bd0a-a5189c644580",
@@ -38263,7 +38263,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-10-29T18:09:12.088Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "ashby:enode:fff28f87-ee9c-45d9-969d-90bcc0450a06",
@@ -38366,7 +38366,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-10-28T20:13:52.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:energysolutions:5265637007",
@@ -38388,7 +38388,7 @@
       ],
       "salary": null,
       "postedAt": "2026-10-28T01:39:10.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "ashby:krakentech:ad7abf86-0027-4458-ae61-6e9b7b139ad9",
@@ -38408,7 +38408,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-10-27T23:03:19.990Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "lever:woodardcurran:cbdb668d-745f-4357-bbbe-1b973c721c7c",
@@ -38435,7 +38435,7 @@
         "period": "year"
       },
       "postedAt": "2026-10-26T19:03:26.785Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:apexcompanies:5461026008",
@@ -38458,7 +38458,7 @@
         "period": "year"
       },
       "postedAt": "2026-10-22T15:20:46.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "ashby:krakentech:2d129133-e020-40fd-9d0f-34a90a351cb1",
@@ -38478,7 +38478,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-10-21T14:25:43.748Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "ashby:formenergy:09549207-031c-4832-a874-9cf62054d1be",
@@ -38523,7 +38523,7 @@
         "period": "year"
       },
       "postedAt": "2026-10-19T19:35:04.756Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "lever:sierraclub:cc553b58-f40e-4064-bd15-361bc277d5cd",
@@ -38571,7 +38571,7 @@
         "period": "year"
       },
       "postedAt": "2026-10-16T16:38:01.091Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "greenhouse:pivotbio:8894739002",
@@ -38598,7 +38598,7 @@
         "period": "year"
       },
       "postedAt": "2026-10-16T15:38:28.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "ashby:enpal:fc113f71-fa57-424d-9173-e9c157c26f60",
@@ -38616,7 +38616,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-10-15T13:10:03.798Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "ashby:enpal:83a76458-4dfb-4db5-b1ec-270697a3aaad",
@@ -38636,7 +38636,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-10-15T12:40:12.603Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "lever:voltus:6cb23094-a897-4232-97ba-6275e3540403",
@@ -38726,7 +38726,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-10-13T20:05:04.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "lever:voltus:06a1f7a9-9d3f-4b23-a280-7148ca95aa01",
@@ -38769,7 +38769,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-10-13T19:10:20.000Z",
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:biologicaldiversity:152",
@@ -38789,7 +38789,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:biologicaldiversity:160",
@@ -38809,7 +38809,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:biologicaldiversity:168",
@@ -38829,7 +38829,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:biologicaldiversity:172",
@@ -38849,7 +38849,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:biologicaldiversity:174",
@@ -38869,7 +38869,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:biologicaldiversity:175",
@@ -38889,7 +38889,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:biologicaldiversity:177",
@@ -38909,7 +38909,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:biologicaldiversity:178",
@@ -38929,7 +38929,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:biologicaldiversity:180",
@@ -38951,7 +38951,7 @@
       ],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:biologicaldiversity:182",
@@ -38971,7 +38971,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:biologicaldiversity:183",
@@ -38991,7 +38991,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:americanrivers:234",
@@ -39013,7 +39013,7 @@
       ],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:amazonwatch:31",
@@ -39031,7 +39031,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:boomitra:27",
@@ -39054,7 +39054,7 @@
       ],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:boomitra:29",
@@ -39076,7 +39076,7 @@
       ],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:satellogic:593",
@@ -39096,7 +39096,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:satellogic:600",
@@ -39116,7 +39116,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:satellogic:601",
@@ -39136,7 +39136,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:satellogic:602",
@@ -39154,7 +39154,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:wallbox:259",
@@ -39174,7 +39174,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:wallbox:262",
@@ -39194,7 +39194,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:wallbox:274",
@@ -39214,7 +39214,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:wallbox:286",
@@ -39234,7 +39234,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:wallbox:292",
@@ -39254,7 +39254,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:ghgsat:208",
@@ -39276,7 +39276,7 @@
       ],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "bamboohr:y2y:41",
@@ -39296,7 +39296,7 @@
       "envTopics": [],
       "salary": null,
       "postedAt": null,
-      "firstSeen": "2026-12-08T00:11:29.786Z"
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     }
   ]
 }
