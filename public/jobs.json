@@ -1,9 +1,29 @@
 {
-  "generatedAt": "2026-12-08T00:01:10.222Z",
+  "generatedAt": "2026-12-08T00:03:57.373Z",
   "sample": false,
   "companyCount": 173,
   "failedCompanies": [],
   "jobs": [
+    {
+      "id": "greenhouse:twilio:8460569",
+      "title": "Manager, RevOps Business Automation (AI Workflows & GTM Systems)",
+      "company": "Twilio",
+      "companyKey": "greenhouse:twilio",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8460569",
+      "department": "Sales Operations",
+      "type": "",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-08T00:01:56.000Z",
+      "firstSeen": "2026-12-08T00:03:57.373Z"
+    },
     {
       "id": "lever:lyrahealth:acba3c7f-8ffd-4cfe-88e2-239d09eddaa9",
       "title": "Sr. Financial Analyst",
@@ -36,7 +56,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (United Kingdom)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4761528005",
-      "department": "",
+      "department": "Marketing",
       "type": "",
       "field": "Software",
       "level": "Mid level",
@@ -46,7 +66,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 112970,
+        "max": 141410,
+        "currency": "GBP",
+        "period": "year"
+      },
       "postedAt": "2026-12-07T23:34:12.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -57,7 +82,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (United States)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4761527005",
-      "department": "",
+      "department": "Marketing",
       "type": "",
       "field": "Software",
       "level": "Mid level",
@@ -66,7 +91,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 143000,
+        "max": 179000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-12-07T23:34:08.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -77,7 +107,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (Canada)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4761509005",
-      "department": "",
+      "department": "Marketing",
       "type": "",
       "field": "Software",
       "level": "Mid level",
@@ -86,7 +116,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 191620,
+        "max": 239860,
+        "currency": "CAD",
+        "period": "year"
+      },
       "postedAt": "2026-12-07T23:34:05.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -777,7 +812,7 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8445428",
-      "department": "",
+      "department": "Security, Privacy & Assurance",
       "type": "",
       "field": "IT & security",
       "level": "Senior & lead",
@@ -786,7 +821,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 190800,
+        "max": 267100,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-12-07T17:28:56.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -797,7 +837,7 @@
       "companyKey": "greenhouse:twilio",
       "location": "Remote - Colombia",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8438111",
-      "department": "",
+      "department": "Customer Support",
       "type": "",
       "field": "Customer success",
       "level": "Mid level",
@@ -1598,7 +1638,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (United States)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4761113005",
-      "department": "",
+      "department": "Sales",
       "type": "",
       "field": "Customer success",
       "level": "Mid level",
@@ -1607,7 +1647,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 150000,
+        "max": 200000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-12-04T23:42:08.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -1618,7 +1663,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (Canada)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4761103005",
-      "department": "",
+      "department": "Sales",
       "type": "",
       "field": "Customer success",
       "level": "Mid level",
@@ -1627,7 +1672,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 201000,
+        "max": 268000,
+        "currency": "CAD",
+        "period": "year"
+      },
       "postedAt": "2026-12-04T23:42:06.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -2053,7 +2103,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (Canada)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4761029005",
-      "department": "",
+      "department": "People & Talent",
       "type": "",
       "field": "People & HR",
       "level": "Senior & lead",
@@ -2062,7 +2112,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 74000,
+        "max": 109000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-12-04T19:54:41.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -2093,7 +2148,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (Canada)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4761034005",
-      "department": "",
+      "department": "People & Talent",
       "type": "",
       "field": "People & HR",
       "level": "Mid level",
@@ -2102,7 +2157,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 131320,
+        "max": 186260,
+        "currency": "CAD",
+        "period": "year"
+      },
       "postedAt": "2026-12-04T19:31:02.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -2113,7 +2173,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (Canada)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4761033005",
-      "department": "",
+      "department": "People & Talent",
       "type": "",
       "field": "People & HR",
       "level": "Senior & lead",
@@ -2122,7 +2182,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 190280,
+        "max": 268000,
+        "currency": "CAD",
+        "period": "year"
+      },
       "postedAt": "2026-12-04T19:29:11.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -2133,7 +2198,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (Canada)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4761031005",
-      "department": "",
+      "department": "People & Talent",
       "type": "",
       "field": "People & HR",
       "level": "Senior & lead",
@@ -2142,7 +2207,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 144720,
+        "max": 206360,
+        "currency": "CAD",
+        "period": "year"
+      },
       "postedAt": "2026-12-04T19:27:04.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -2910,7 +2980,7 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - Singapore",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8446490",
-      "department": "",
+      "department": "Sales",
       "type": "",
       "field": "Sales",
       "level": "Senior & lead",
@@ -3024,7 +3094,7 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - Singapore",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8446492",
-      "department": "",
+      "department": "Sales",
       "type": "",
       "field": "Customer success",
       "level": "Senior & lead",
@@ -3044,9 +3114,9 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - Singapore",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8446496",
-      "department": "",
+      "department": "Sales",
       "type": "",
-      "field": "Software",
+      "field": "Sales",
       "level": "Senior & lead",
       "regions": [
         "Asia-Pacific"
@@ -3064,7 +3134,7 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8446546",
-      "department": "",
+      "department": "Marketing",
       "type": "",
       "field": "Data",
       "level": "Senior & lead",
@@ -3073,7 +3143,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 232500,
+        "max": 325500,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-12-04T14:40:55.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -3104,9 +3179,9 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - Singapore",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8446502",
-      "department": "",
+      "department": "Sales",
       "type": "",
-      "field": "Software",
+      "field": "Sales",
       "level": "Senior & lead",
       "regions": [
         "Asia-Pacific"
@@ -3396,7 +3471,7 @@
       "companyKey": "greenhouse:twilio",
       "location": "Remote - India",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8437972",
-      "department": "",
+      "department": "Customer Support",
       "type": "",
       "field": "Customer success",
       "level": "Mid level",
@@ -3773,7 +3848,7 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8444076",
-      "department": "",
+      "department": "Ads Product & Engineering",
       "type": "",
       "field": "Software",
       "level": "Mid level",
@@ -3782,7 +3857,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 217000,
+        "max": 303900,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-12-03T23:13:41.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -4296,7 +4376,7 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8373909",
-      "department": "",
+      "department": "Consumer Engineering",
       "type": "",
       "field": "Software",
       "level": "Mid level",
@@ -4305,7 +4385,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 217000,
+        "max": 303000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-12-03T21:00:46.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -4334,7 +4419,7 @@
       "companyKey": "greenhouse:databricks",
       "location": "Remote - Brazil; Sao Paulo, Brazil",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8686204002",
-      "department": "",
+      "department": "Professional Services Operations",
       "type": "",
       "field": "Software",
       "level": "Entry level",
@@ -4354,7 +4439,7 @@
       "companyKey": "greenhouse:databricks",
       "location": "Remote - Brazil; Sao Paulo, Brazil",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8934111002",
-      "department": "",
+      "department": "Professional Services Operations",
       "type": "",
       "field": "Software",
       "level": "Mid level",
@@ -4720,7 +4805,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (Canada)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4760478005",
-      "department": "",
+      "department": "People & Talent",
       "type": "",
       "field": "People & HR",
       "level": "Senior & lead",
@@ -4729,7 +4814,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 222440,
+        "max": 309540,
+        "currency": "CAD",
+        "period": "year"
+      },
       "postedAt": "2026-12-03T18:30:14.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -4760,7 +4850,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (United States)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4760473005",
-      "department": "",
+      "department": "People & Talent",
       "type": "",
       "field": "People & HR",
       "level": "Senior & lead",
@@ -4769,7 +4859,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 166000,
+        "max": 231000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-12-03T18:13:27.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -4825,7 +4920,7 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8439166",
-      "department": "",
+      "department": "Security, Privacy & Assurance",
       "type": "",
       "field": "Software",
       "level": "Senior & lead",
@@ -4834,7 +4929,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 190800,
+        "max": 267100,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-12-03T17:40:44.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -4948,7 +5048,7 @@
       "companyKey": "greenhouse:cloverhealth",
       "location": "Remote - USA",
       "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8438850",
-      "department": "",
+      "department": "Utilization Management & Appeals",
       "type": "",
       "field": "Healthcare",
       "level": "Mid level",
@@ -4957,7 +5057,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 92300,
+        "max": 120000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-12-03T17:03:38.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -4968,7 +5073,7 @@
       "companyKey": "greenhouse:cloverhealth",
       "location": "Remote - USA",
       "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8438897",
-      "department": "",
+      "department": "Utilization Management & Appeals",
       "type": "",
       "field": "Healthcare",
       "level": "Mid level",
@@ -4977,7 +5082,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 92300,
+        "max": 120000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-12-03T16:52:16.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -5067,7 +5177,7 @@
       "companyKey": "greenhouse:twilio",
       "location": "Remote - Ireland",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8437974",
-      "department": "",
+      "department": "Customer Support",
       "type": "",
       "field": "Customer success",
       "level": "Mid level",
@@ -5491,7 +5601,7 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8440092",
-      "department": "",
+      "department": "Ads Product & Engineering",
       "type": "",
       "field": "Software",
       "level": "Senior & lead",
@@ -5500,7 +5610,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 279200,
+        "max": 390900,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-12-03T01:51:32.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -5676,7 +5791,7 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8415139",
-      "department": "",
+      "department": "Ads Product & Engineering",
       "type": "",
       "field": "Software",
       "level": "Mid level",
@@ -5685,7 +5800,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 190800,
+        "max": 267100,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-12-03T00:45:26.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -5811,7 +5931,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (United States)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4760259005",
-      "department": "",
+      "department": "People & Talent",
       "type": "",
       "field": "People & HR",
       "level": "Mid level",
@@ -5820,7 +5940,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 98000,
+        "max": 139000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-12-02T22:35:41.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -6618,7 +6743,7 @@
       "companyKey": "greenhouse:cloverhealth",
       "location": "Remote - USA",
       "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8406330",
-      "department": "",
+      "department": "Legal",
       "type": "",
       "field": "Legal",
       "level": "Mid level",
@@ -6627,7 +6752,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 196200,
+        "max": 255000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-12-02T20:59:05.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -7066,7 +7196,7 @@
       "companyKey": "greenhouse:cloverhealth",
       "location": "Remote - USA",
       "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8437945",
-      "department": "",
+      "department": "Payment Integrity",
       "type": "",
       "field": "Healthcare",
       "level": "Mid level",
@@ -7075,7 +7205,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 78000,
+        "max": 101000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-12-02T17:19:56.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -8154,7 +8289,7 @@
       "companyKey": "greenhouse:twilio",
       "location": "Remote - India",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8414242",
-      "department": "",
+      "department": "Services",
       "type": "",
       "field": "Customer success",
       "level": "Mid level",
@@ -10030,7 +10165,7 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8329520",
-      "department": "",
+      "department": "Ads Product & Engineering",
       "type": "",
       "field": "Software",
       "level": "Mid level",
@@ -10039,7 +10174,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 217000,
+        "max": 303900,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-30T20:43:23.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -10660,7 +10800,7 @@
       "companyKey": "greenhouse:databricks",
       "location": "Remote - Japan",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937336002",
-      "department": "",
+      "department": "Field Engineering - Other",
       "type": "",
       "field": "Sales",
       "level": "Mid level",
@@ -10702,7 +10842,7 @@
       "companyKey": "greenhouse:databricks",
       "location": "Remote - Virginia; Remote - Washington D.C.; United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8811715002",
-      "department": "",
+      "department": "Security",
       "type": "",
       "field": "IT & security",
       "level": "Senior & lead",
@@ -10711,7 +10851,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 194800,
+        "max": 267850,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-30T05:40:52.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -10954,7 +11099,7 @@
       "companyKey": "greenhouse:twilio",
       "location": "Remote - UK, Spain, Ireland",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8405815",
-      "department": "",
+      "department": "Sales",
       "type": "",
       "field": "Sales",
       "level": "Senior & lead",
@@ -11318,7 +11463,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (United States)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4758795005",
-      "department": "",
+      "department": "People & Talent",
       "type": "",
       "field": "People & HR",
       "level": "Senior & lead",
@@ -11327,7 +11472,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 142000,
+        "max": 200000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-26T02:29:37.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -11338,7 +11488,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (United States)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4758793005",
-      "department": "",
+      "department": "People & Talent",
       "type": "",
       "field": "People & HR",
       "level": "Senior & lead",
@@ -11347,7 +11497,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 74000,
+        "max": 109000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-26T02:17:21.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -11358,7 +11513,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (United States)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4758791005",
-      "department": "",
+      "department": "People & Talent",
       "type": "",
       "field": "People & HR",
       "level": "Senior & lead",
@@ -11367,7 +11522,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 108000,
+        "max": 154000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-26T01:50:53.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -12138,7 +12298,7 @@
       "companyKey": "greenhouse:databricks",
       "location": "Remote - New York",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569483002",
-      "department": "",
+      "department": "HQ Management",
       "type": "",
       "field": "Finance",
       "level": "Senior & lead",
@@ -12147,7 +12307,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 292500,
+        "max": 402150,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-25T15:51:20.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -12805,7 +12970,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (United Kingdom)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4754872005",
-      "department": "",
+      "department": "Customer Success",
       "type": "",
       "field": "Software",
       "level": "Mid level",
@@ -12815,7 +12980,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 118500,
+        "max": 197500,
+        "currency": "GBP",
+        "period": "year"
+      },
       "postedAt": "2026-11-24T21:20:01.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -13012,7 +13182,7 @@
       "companyKey": "greenhouse:twilio",
       "location": "Remote - US",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8350195",
-      "department": "",
+      "department": "Customer Support",
       "type": "",
       "field": "Customer success",
       "level": "Mid level",
@@ -14958,7 +15128,7 @@
       "companyKey": "greenhouse:twilio",
       "location": "Remote - US",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8410798",
-      "department": "",
+      "department": "Sales",
       "type": "",
       "field": "Sales",
       "level": "Senior & lead",
@@ -16049,7 +16219,7 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8411613",
-      "department": "",
+      "department": "Data Science",
       "type": "",
       "field": "Software",
       "level": "Senior & lead",
@@ -16058,7 +16228,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 190800,
+        "max": 267100,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-23T16:12:09.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -16238,7 +16413,7 @@
       "companyKey": "greenhouse:cloverhealth",
       "location": "Remote - Canada",
       "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8399109",
-      "department": "",
+      "department": "Engineering",
       "type": "",
       "field": "Software",
       "level": "Senior & lead",
@@ -16413,7 +16588,7 @@
       "companyKey": "greenhouse:twilio",
       "location": "Remote - Colombia",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8383319",
-      "department": "",
+      "department": "Customer Support",
       "type": "",
       "field": "Customer success",
       "level": "Mid level",
@@ -16908,7 +17083,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (United States)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4757463005",
-      "department": "",
+      "department": "Design",
       "type": "",
       "field": "Design",
       "level": "Mid level",
@@ -16917,7 +17092,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 146000,
+        "max": 183000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-20T21:40:47.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -16928,7 +17108,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (Canada)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4757456005",
-      "department": "",
+      "department": "Design",
       "type": "",
       "field": "Design",
       "level": "Mid level",
@@ -16937,7 +17117,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 195640,
+        "max": 245220,
+        "currency": "CAD",
+        "period": "year"
+      },
       "postedAt": "2026-11-20T21:40:44.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -17177,7 +17362,7 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8399817",
-      "department": "",
+      "department": "Security, Privacy & Assurance",
       "type": "",
       "field": "IT & security",
       "level": "Senior & lead",
@@ -17186,7 +17371,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 268700,
+        "max": 401100,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-20T20:50:03.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -17197,7 +17387,7 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
-      "department": "",
+      "department": "Ads Product & Engineering",
       "type": "",
       "field": "Product",
       "level": "Senior & lead",
@@ -17206,7 +17396,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 217000,
+        "max": 303900,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-20T20:48:08.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -17217,7 +17412,7 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
-      "department": "",
+      "department": "Ads Product & Engineering",
       "type": "",
       "field": "Product",
       "level": "Senior & lead",
@@ -17226,7 +17421,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 217000,
+        "max": 303900,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-20T20:48:04.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -17443,7 +17643,7 @@
       "companyKey": "greenhouse:databricks",
       "location": "Remote - Washington D.C.",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948986002",
-      "department": "",
+      "department": "Public Sector Sales",
       "type": "",
       "field": "Software",
       "level": "Mid level",
@@ -17452,7 +17652,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 353400,
+        "max": 486000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-20T19:27:07.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -17588,7 +17793,7 @@
       "companyKey": "greenhouse:twilio",
       "location": "Remote - Colombia",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8406753",
-      "department": "",
+      "department": "Services",
       "type": "",
       "field": "Customer success",
       "level": "Senior & lead",
@@ -18494,7 +18699,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (United States)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4757135005",
-      "department": "",
+      "department": "Customer Support",
       "type": "",
       "field": "Software",
       "level": "Mid level",
@@ -18503,7 +18708,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 135000,
+        "max": 224000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-20T00:50:38.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -18514,7 +18724,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (New York, New York, United States)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4757134005",
-      "department": "",
+      "department": "Customer Support",
       "type": "",
       "field": "Software",
       "level": "Mid level",
@@ -18523,7 +18733,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 135000,
+        "max": 224000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-20T00:50:35.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -18559,7 +18774,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (United States)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4757131005",
-      "department": "",
+      "department": "Marketing",
       "type": "",
       "field": "Marketing",
       "level": "Mid level",
@@ -18568,7 +18783,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 76000,
+        "max": 92000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-19T23:22:29.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -18579,7 +18799,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (Canada)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4757119005",
-      "department": "",
+      "department": "Marketing",
       "type": "",
       "field": "Marketing",
       "level": "Mid level",
@@ -18588,7 +18808,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 101840,
+        "max": 123280,
+        "currency": "CAD",
+        "period": "year"
+      },
       "postedAt": "2026-11-19T23:22:26.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -18820,7 +19045,7 @@
       "companyKey": "greenhouse:twilio",
       "location": "Remote - Colombia",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8379039",
-      "department": "",
+      "department": "Customer Support",
       "type": "",
       "field": "Customer success",
       "level": "Mid level",
@@ -19375,7 +19600,7 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8368600",
-      "department": "",
+      "department": "Ads Product & Engineering",
       "type": "",
       "field": "Data",
       "level": "Senior & lead",
@@ -19384,7 +19609,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 266000,
+        "max": 372400,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-19T19:18:02.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -19395,7 +19625,7 @@
       "companyKey": "greenhouse:cloverhealth",
       "location": "Remote - USA",
       "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8378788",
-      "department": "",
+      "department": "Legal",
       "type": "",
       "field": "Legal",
       "level": "Mid level",
@@ -19404,7 +19634,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 146200,
+        "max": 190000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-19T19:10:08.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -20527,7 +20762,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (United States)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4756307005",
-      "department": "",
+      "department": "Operations",
       "type": "",
       "field": "Operations",
       "level": "Senior & lead",
@@ -20536,7 +20771,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 124000,
+        "max": 180000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-19T01:59:09.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -20547,7 +20787,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (Canada)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4756305005",
-      "department": "",
+      "department": "Operations",
       "type": "",
       "field": "Operations",
       "level": "Senior & lead",
@@ -20556,7 +20796,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 166160,
+        "max": 241200,
+        "currency": "CAD",
+        "period": "year"
+      },
       "postedAt": "2026-11-19T01:59:04.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -20878,16 +21123,21 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (United States)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4756274005",
-      "department": "",
+      "department": "Sales",
       "type": "",
-      "field": "Software",
+      "field": "Sales",
       "level": "Senior & lead",
       "regions": [
         "US"
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 200000,
+        "max": 275000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-18T23:19:11.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -20898,16 +21148,21 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (Canada)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4756270005",
-      "department": "",
+      "department": "Sales",
       "type": "",
-      "field": "Software",
+      "field": "Sales",
       "level": "Senior & lead",
       "regions": [
         "Canada"
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 268000,
+        "max": 368500,
+        "currency": "CAD",
+        "period": "year"
+      },
       "postedAt": "2026-11-18T23:19:09.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -22513,7 +22768,7 @@
       "companyKey": "greenhouse:databricks",
       "location": "Remote - Washington D.C.",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8870726002",
-      "department": "",
+      "department": "Public Sector Sales",
       "type": "",
       "field": "Sales",
       "level": "Mid level",
@@ -22522,7 +22777,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 272000,
+        "max": 374000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-18T14:29:45.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -23393,7 +23653,7 @@
       "companyKey": "greenhouse:databricks",
       "location": "Los Angeles, California; Remote - California; San Francisco, California",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8933257002",
-      "department": "",
+      "department": "Enterprise Sales",
       "type": "",
       "field": "Sales",
       "level": "Mid level",
@@ -24332,7 +24592,7 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8395504",
-      "department": "",
+      "department": "Finance & Accounting",
       "type": "",
       "field": "Software",
       "level": "Mid level",
@@ -24341,7 +24601,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 154700,
+        "max": 216600,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-17T14:15:24.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -24456,7 +24721,7 @@
       "companyKey": "greenhouse:cloverhealth",
       "location": "Remote - USA",
       "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8395037",
-      "department": "",
+      "department": "Engineering",
       "type": "",
       "field": "Software",
       "level": "Senior & lead",
@@ -24465,7 +24730,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 176900,
+        "max": 230000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-17T07:05:32.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -24967,7 +25237,7 @@
       "companyKey": "greenhouse:cloverhealth",
       "location": "Remote - USA",
       "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8394126",
-      "department": "",
+      "department": "Clover R&D",
       "type": "",
       "field": "Operations",
       "level": "Senior & lead",
@@ -24976,7 +25246,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 180000,
+        "max": 220000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-16T21:36:01.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -25413,7 +25688,7 @@
       "companyKey": "greenhouse:twilio",
       "location": "Remote - US",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8356811",
-      "department": "",
+      "department": "Sales",
       "type": "",
       "field": "Sales",
       "level": "Senior & lead",
@@ -25451,16 +25726,21 @@
       "companyKey": "greenhouse:cloverhealth",
       "location": "Remote - USA",
       "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8382877",
-      "department": "",
+      "department": "Finance",
       "type": "",
-      "field": "Healthcare",
+      "field": "Finance",
       "level": "Senior & lead",
       "regions": [
         "US"
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 111000,
+        "max": 144000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-16T16:32:31.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -26411,7 +26691,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (Canada)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4754059005",
-      "department": "",
+      "department": "Marketing",
       "type": "",
       "field": "Software",
       "level": "Mid level",
@@ -26420,7 +26700,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 170180,
+        "max": 188940,
+        "currency": "CAD",
+        "period": "year"
+      },
       "postedAt": "2026-11-13T20:40:06.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -26431,7 +26716,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (United States)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4754084005",
-      "department": "",
+      "department": "Marketing",
       "type": "",
       "field": "Software",
       "level": "Mid level",
@@ -26440,7 +26725,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 127000,
+        "max": 141000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-13T20:40:04.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -26451,7 +26741,7 @@
       "companyKey": "greenhouse:tailscale",
       "location": "Remote (United Kingdom)",
       "url": "https://job-boards.greenhouse.io/tailscale/jobs/4754085005",
-      "department": "",
+      "department": "Marketing",
       "type": "",
       "field": "Software",
       "level": "Mid level",
@@ -26461,7 +26751,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 100330,
+        "max": 111390,
+        "currency": "GBP",
+        "period": "year"
+      },
       "postedAt": "2026-11-13T20:40:02.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -26914,7 +27209,7 @@
       "companyKey": "greenhouse:databricks",
       "location": "Remote - California; San Francisco, California",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8938652002",
-      "department": "",
+      "department": "Field Engineering - FE Direct Enterprise",
       "type": "",
       "field": "Sales",
       "level": "Mid level",
@@ -26923,7 +27218,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 180000,
+        "max": 247500,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-13T14:02:25.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -27316,7 +27616,7 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8367400",
-      "department": "",
+      "department": "Tech Admin",
       "type": "",
       "field": "Software",
       "level": "Mid level",
@@ -27325,7 +27625,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 260800,
+        "max": 365100,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-12T22:06:51.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -27336,7 +27641,7 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8148055",
-      "department": "",
+      "department": "Consumer Product",
       "type": "",
       "field": "Product",
       "level": "Mid level",
@@ -27345,7 +27650,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 232500,
+        "max": 325500,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-12T22:03:15.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -27609,7 +27919,7 @@
       "companyKey": "greenhouse:cloverhealth",
       "location": "Remote - USA",
       "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8383522",
-      "department": "",
+      "department": "Clover R&D",
       "type": "",
       "field": "Software",
       "level": "Senior & lead",
@@ -27618,7 +27928,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 223100,
+        "max": 290000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-12T19:58:11.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -27629,7 +27944,7 @@
       "companyKey": "greenhouse:cloverhealth",
       "location": "Remote - USA",
       "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8383491",
-      "department": "",
+      "department": "Clover R&D",
       "type": "",
       "field": "Software",
       "level": "Senior & lead",
@@ -27638,7 +27953,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 223100,
+        "max": 290000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-12T19:56:15.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -28252,7 +28572,7 @@
       "companyKey": "greenhouse:cloverhealth",
       "location": "Remote - USA",
       "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8383424",
-      "department": "",
+      "department": "Clover R&D",
       "type": "",
       "field": "Healthcare",
       "level": "Senior & lead",
@@ -28261,7 +28581,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 207000,
+        "max": 270000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-12T17:30:34.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -29123,7 +29448,7 @@
       "companyKey": "greenhouse:cloverhealth",
       "location": "Remote - USA",
       "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8380182",
-      "department": "",
+      "department": "Payment Integrity",
       "type": "",
       "field": "Finance",
       "level": "Mid level",
@@ -29132,7 +29457,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 76000,
+        "max": 99000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-11T18:45:06.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -29143,7 +29473,7 @@
       "companyKey": "greenhouse:cloverhealth",
       "location": "Remote - USA",
       "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8380180",
-      "department": "",
+      "department": "Payment Integrity",
       "type": "",
       "field": "Healthcare",
       "level": "Mid level",
@@ -29152,7 +29482,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 76000,
+        "max": 99000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-11T18:43:40.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -29868,7 +30203,7 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8350761",
-      "department": "",
+      "department": "Infrastructure",
       "type": "",
       "field": "Software",
       "level": "Senior & lead",
@@ -29877,7 +30212,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 286700,
+        "max": 401400,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-11T16:07:20.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -29888,7 +30228,7 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8379092",
-      "department": "",
+      "department": "Infrastructure",
       "type": "",
       "field": "Software",
       "level": "Mid level",
@@ -29897,7 +30237,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 230000,
+        "max": 322000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-11T16:03:16.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -30044,7 +30389,7 @@
       "companyKey": "greenhouse:cloverhealth",
       "location": "Remote - USA",
       "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8374561",
-      "department": "",
+      "department": "Clover R&D",
       "type": "",
       "field": "Software",
       "level": "Senior & lead",
@@ -30053,7 +30398,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 169200,
+        "max": 220000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-11T14:11:15.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -30064,7 +30414,7 @@
       "companyKey": "greenhouse:cloverhealth",
       "location": "Remote - Canada",
       "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8375253",
-      "department": "",
+      "department": "Clover R&D",
       "type": "",
       "field": "Software",
       "level": "Senior & lead",
@@ -31667,7 +32017,7 @@
       "companyKey": "greenhouse:databricks",
       "location": "New Jersey; New York City, New York; Remote - New York",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885039002",
-      "department": "",
+      "department": "Field Engineering - Other",
       "type": "",
       "field": "Sales",
       "level": "Mid level",
@@ -31676,7 +32026,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 180000,
+        "max": 247500,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-10T21:48:11.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -34944,7 +35299,7 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8369169",
-      "department": "",
+      "department": "Infrastructure",
       "type": "",
       "field": "Software",
       "level": "Senior & lead",
@@ -34953,7 +35308,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 232500,
+        "max": 325500,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-10T01:05:06.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -34964,7 +35324,7 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8369767",
-      "department": "",
+      "department": "Infrastructure",
       "type": "",
       "field": "Software",
       "level": "Senior & lead",
@@ -34973,7 +35333,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 190800,
+        "max": 267100,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-10T00:48:16.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -35636,7 +36001,7 @@
       "companyKey": "greenhouse:reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8331370",
-      "department": "",
+      "department": "Consumer Product",
       "type": "",
       "field": "Software",
       "level": "Mid level",
@@ -35645,7 +36010,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 232500,
+        "max": 325000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-09T18:38:01.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -36302,7 +36672,7 @@
       "companyKey": "greenhouse:databricks",
       "location": "Remote - New York",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8932854002",
-      "department": "",
+      "department": "Enterprise Sales",
       "type": "",
       "field": "Sales",
       "level": "Mid level",
@@ -36311,7 +36681,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 272000,
+        "max": 374000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-09T15:28:14.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -36342,7 +36717,7 @@
       "companyKey": "greenhouse:cloverhealth",
       "location": "Remote - USA",
       "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8359111",
-      "department": "",
+      "department": "Engineering",
       "type": "",
       "field": "Software",
       "level": "Mid level",
@@ -36351,7 +36726,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 180000,
+        "max": 230000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-09T14:25:30.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -36362,7 +36742,7 @@
       "companyKey": "greenhouse:cloverhealth",
       "location": "Remote - USA",
       "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8353858",
-      "department": "",
+      "department": "Engineering",
       "type": "",
       "field": "Software",
       "level": "Senior & lead",
@@ -36371,7 +36751,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 176900,
+        "max": 230000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-11-09T14:22:48.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
@@ -36382,7 +36767,7 @@
       "companyKey": "greenhouse:cloverhealth",
       "location": "Remote - Canada",
       "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8353860",
-      "department": "",
+      "department": "Engineering",
       "type": "",
       "field": "Software",
       "level": "Senior & lead",

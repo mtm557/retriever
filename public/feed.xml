@@ -6,7 +6,15 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:01:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:03:57 GMT</lastBuildDate>
+    <item>
+      <title>Manager, RevOps Business Automation (AI Workflows &amp; GTM Systems) at Twilio</title>
+      <link>https://job-boards.greenhouse.io/twilio/jobs/8460569</link>
+      <guid isPermaLink="false">greenhouse:twilio:8460569</guid>
+      <pubDate>Tue, 08 Dec 2026 00:01:56 GMT</pubDate>
+      <category>Software</category>
+      <description>Twilio · Remote - US · Software</description>
+    </item>
     <item>
       <title>Sr. Financial Analyst at Lyra Health</title>
       <link>https://jobs.lever.co/lyrahealth/acba3c7f-8ffd-4cfe-88e2-239d09eddaa9</link>
@@ -21,7 +29,7 @@
       <guid isPermaLink="false">greenhouse:tailscale:4761528005</guid>
       <pubDate>Mon, 07 Dec 2026 23:34:12 GMT</pubDate>
       <category>Software</category>
-      <description>Tailscale · Remote (United Kingdom) · Software</description>
+      <description>Tailscale · Remote (United Kingdom) · GBP 112,970–141,410 per year · Software</description>
     </item>
     <item>
       <title>GTM Engineer at Tailscale</title>
@@ -29,7 +37,7 @@
       <guid isPermaLink="false">greenhouse:tailscale:4761527005</guid>
       <pubDate>Mon, 07 Dec 2026 23:34:08 GMT</pubDate>
       <category>Software</category>
-      <description>Tailscale · Remote (United States) · Software</description>
+      <description>Tailscale · Remote (United States) · USD 143,000–179,000 per year · Software</description>
     </item>
     <item>
       <title>GTM Engineer at Tailscale</title>
@@ -37,7 +45,7 @@
       <guid isPermaLink="false">greenhouse:tailscale:4761509005</guid>
       <pubDate>Mon, 07 Dec 2026 23:34:05 GMT</pubDate>
       <category>Software</category>
-      <description>Tailscale · Remote (Canada) · Software</description>
+      <description>Tailscale · Remote (Canada) · CAD 191,620–239,860 per year · Software</description>
     </item>
     <item>
       <title>Senior Manager, Global Events at GitLab</title>
@@ -285,7 +293,7 @@
       <guid isPermaLink="false">greenhouse:reddit:8445428</guid>
       <pubDate>Mon, 07 Dec 2026 17:28:56 GMT</pubDate>
       <category>IT &amp; security</category>
-      <description>Reddit · Remote - United States · IT &amp; security</description>
+      <description>Reddit · Remote - United States · USD 190,800–267,100 per year · IT &amp; security</description>
     </item>
     <item>
       <title>Technical Support Expert 2 at Twilio</title>
@@ -597,7 +605,7 @@
       <guid isPermaLink="false">greenhouse:tailscale:4761113005</guid>
       <pubDate>Fri, 04 Dec 2026 23:42:08 GMT</pubDate>
       <category>Customer success</category>
-      <description>Tailscale · Remote (United States) · Customer success</description>
+      <description>Tailscale · Remote (United States) · USD 150,000–200,000 per year · Customer success</description>
     </item>
     <item>
       <title>Manager, Customer Experience Operations at Tailscale</title>
@@ -605,7 +613,7 @@
       <guid isPermaLink="false">greenhouse:tailscale:4761103005</guid>
       <pubDate>Fri, 04 Dec 2026 23:42:06 GMT</pubDate>
       <category>Customer success</category>
-      <description>Tailscale · Remote (Canada) · Customer success</description>
+      <description>Tailscale · Remote (Canada) · CAD 201,000–268,000 per year · Customer success</description>
     </item>
     <item>
       <title>Senior Recruiter, Revenue &amp; Growth at Included Health</title>
@@ -765,7 +773,7 @@
       <guid isPermaLink="false">greenhouse:tailscale:4761029005</guid>
       <pubDate>Fri, 04 Dec 2026 19:54:41 GMT</pubDate>
       <category>People &amp; HR</category>
-      <description>Tailscale · Remote (Canada) · People &amp; HR</description>
+      <description>Tailscale · Remote (Canada) · USD 74,000–109,000 per year · People &amp; HR</description>
     </item>
     <item>
       <title>Sr. Customer Success Manager at Twilio</title>
@@ -781,7 +789,7 @@
       <guid isPermaLink="false">greenhouse:tailscale:4761034005</guid>
       <pubDate>Fri, 04 Dec 2026 19:31:02 GMT</pubDate>
       <category>People &amp; HR</category>
-      <description>Tailscale · Remote (Canada) · People &amp; HR</description>
+      <description>Tailscale · Remote (Canada) · CAD 131,320–186,260 per year · People &amp; HR</description>
     </item>
     <item>
       <title>Senior Compensation Analyst at Tailscale</title>
@@ -789,7 +797,7 @@
       <guid isPermaLink="false">greenhouse:tailscale:4761033005</guid>
       <pubDate>Fri, 04 Dec 2026 19:29:11 GMT</pubDate>
       <category>People &amp; HR</category>
-      <description>Tailscale · Remote (Canada) · People &amp; HR</description>
+      <description>Tailscale · Remote (Canada) · CAD 190,280–268,000 per year · People &amp; HR</description>
     </item>
     <item>
       <title>People Services Partner, Operations &amp; Compliance at Tailscale</title>
@@ -797,7 +805,7 @@
       <guid isPermaLink="false">greenhouse:tailscale:4761031005</guid>
       <pubDate>Fri, 04 Dec 2026 19:27:04 GMT</pubDate>
       <category>People &amp; HR</category>
-      <description>Tailscale · Remote (Canada) · People &amp; HR</description>
+      <description>Tailscale · Remote (Canada) · CAD 144,720–206,360 per year · People &amp; HR</description>
     </item>
     <item>
       <title>Software Engineer I, Backend at Affirm</title>
@@ -1140,8 +1148,8 @@
       <link>https://job-boards.greenhouse.io/reddit/jobs/8446496</link>
       <guid isPermaLink="false">greenhouse:reddit:8446496</guid>
       <pubDate>Fri, 04 Dec 2026 14:43:05 GMT</pubDate>
-      <category>Software</category>
-      <description>Reddit · Remote - Singapore · Software</description>
+      <category>Sales</category>
+      <description>Reddit · Remote - Singapore · Sales</description>
     </item>
     <item>
       <title>Senior Manager, Growth Marketing Strategy &amp; Analytics at Reddit</title>
@@ -1149,7 +1157,7 @@
       <guid isPermaLink="false">greenhouse:reddit:8446546</guid>
       <pubDate>Fri, 04 Dec 2026 14:40:55 GMT</pubDate>
       <category>Data</category>
-      <description>Reddit · Remote - United States · Data</description>
+      <description>Reddit · Remote - United States · USD 232,500–325,500 per year · Data</description>
     </item>
     <item>
       <title>Senior Software Engineer, Backend (International Payments) at Affirm</title>
@@ -1164,8 +1172,8 @@
       <link>https://job-boards.greenhouse.io/reddit/jobs/8446502</link>
       <guid isPermaLink="false">greenhouse:reddit:8446502</guid>
       <pubDate>Fri, 04 Dec 2026 14:34:57 GMT</pubDate>
-      <category>Software</category>
-      <description>Reddit · Remote - Singapore · Software</description>
+      <category>Sales</category>
+      <description>Reddit · Remote - Singapore · Sales</description>
     </item>
     <item>
       <title>Public Sector Account Executive at ClickHouse</title>
@@ -1413,7 +1421,7 @@
       <guid isPermaLink="false">greenhouse:reddit:8444076</guid>
       <pubDate>Thu, 03 Dec 2026 23:13:41 GMT</pubDate>
       <category>Software</category>
-      <description>Reddit · Remote - United States · Software</description>
+      <description>Reddit · Remote - United States · USD 217,000–303,900 per year · Software</description>
     </item>
     <item>
       <title>Senior Software Engineer, Test Infrastructure at Coinbase</title>
@@ -1597,7 +1605,7 @@
       <guid isPermaLink="false">greenhouse:reddit:8373909</guid>
       <pubDate>Thu, 03 Dec 2026 21:00:46 GMT</pubDate>
       <category>Software</category>
-      <description>Reddit · Remote - United States · Software</description>
+      <description>Reddit · Remote - United States · USD 217,000–303,000 per year · Software</description>
     </item>
     <item>
       <title>Staff Engineer, Mobile at Healthie</title>
@@ -1757,7 +1765,7 @@
       <guid isPermaLink="false">greenhouse:tailscale:4760478005</guid>
       <pubDate>Thu, 03 Dec 2026 18:30:14 GMT</pubDate>
       <category>People &amp; HR</category>
-      <description>Tailscale · Remote (Canada) · People &amp; HR</description>
+      <description>Tailscale · Remote (Canada) · CAD 222,440–309,540 per year · People &amp; HR</description>
     </item>
     <item>
       <title>Software Engineer at Coinbase</title>
@@ -1773,7 +1781,7 @@
       <guid isPermaLink="false">greenhouse:tailscale:4760473005</guid>
       <pubDate>Thu, 03 Dec 2026 18:13:27 GMT</pubDate>
       <category>People &amp; HR</category>
-      <description>Tailscale · Remote (United States) · People &amp; HR</description>
+      <description>Tailscale · Remote (United States) · USD 166,000–231,000 per year · People &amp; HR</description>
     </item>
     <item>
       <title>Deal Desk Manager at Abridge</title>
@@ -1797,7 +1805,7 @@
       <guid isPermaLink="false">greenhouse:reddit:8439166</guid>
       <pubDate>Thu, 03 Dec 2026 17:40:44 GMT</pubDate>
       <category>Software</category>
-      <description>Reddit · Remote - United States · Software</description>
+      <description>Reddit · Remote - United States · USD 190,800–267,100 per year · Software</description>
     </item>
     <item>
       <title>VP, North American Higher Education at Instructure</title>
@@ -1845,7 +1853,7 @@
       <guid isPermaLink="false">greenhouse:cloverhealth:8438850</guid>
       <pubDate>Thu, 03 Dec 2026 17:03:38 GMT</pubDate>
       <category>Healthcare</category>
-      <description>Clover Health · Remote - USA · Healthcare</description>
+      <description>Clover Health · Remote - USA · USD 92,300–120,000 per year · Healthcare</description>
     </item>
     <item>
       <title>Registered Nurse (RN), Home Health Utilization Management at Clover Health</title>
@@ -1853,7 +1861,7 @@
       <guid isPermaLink="false">greenhouse:cloverhealth:8438897</guid>
       <pubDate>Thu, 03 Dec 2026 16:52:16 GMT</pubDate>
       <category>Healthcare</category>
-      <description>Clover Health · Remote - USA · Healthcare</description>
+      <description>Clover Health · Remote - USA · USD 92,300–120,000 per year · Healthcare</description>
     </item>
     <item>
       <title>SEO &amp; Website Executive at Monzo</title>
@@ -2045,7 +2053,7 @@
       <guid isPermaLink="false">greenhouse:reddit:8440092</guid>
       <pubDate>Thu, 03 Dec 2026 01:51:32 GMT</pubDate>
       <category>Software</category>
-      <description>Reddit · Remote - United States · Software</description>
+      <description>Reddit · Remote - United States · USD 279,200–390,900 per year · Software</description>
     </item>
     <item>
       <title>Engineering Manager - Data API at Supabase</title>
@@ -2117,7 +2125,7 @@
       <guid isPermaLink="false">greenhouse:reddit:8415139</guid>
       <pubDate>Thu, 03 Dec 2026 00:45:26 GMT</pubDate>
       <category>Software</category>
-      <description>Reddit · Remote - United States · Software</description>
+      <description>Reddit · Remote - United States · USD 190,800–267,100 per year · Software</description>
     </item>
     <item>
       <title>Research Operations Lead at Dropbox</title>
@@ -2165,7 +2173,7 @@
       <guid isPermaLink="false">greenhouse:tailscale:4760259005</guid>
       <pubDate>Wed, 02 Dec 2026 22:35:41 GMT</pubDate>
       <category>People &amp; HR</category>
-      <description>Tailscale · Remote (United States) · People &amp; HR</description>
+      <description>Tailscale · Remote (United States) · USD 98,000–139,000 per year · People &amp; HR</description>
     </item>
     <item>
       <title>Lead Admissions Inquiry Representative at Equip Health</title>
@@ -2461,7 +2469,7 @@
       <guid isPermaLink="false">greenhouse:cloverhealth:8406330</guid>
       <pubDate>Wed, 02 Dec 2026 20:59:05 GMT</pubDate>
       <category>Legal</category>
-      <description>Clover Health · Remote - USA · Legal</description>
+      <description>Clover Health · Remote - USA · USD 196,200–255,000 per year · Legal</description>
     </item>
     <item>
       <title>Agent Manager at Infinitus</title>
@@ -2629,7 +2637,7 @@
       <guid isPermaLink="false">greenhouse:cloverhealth:8437945</guid>
       <pubDate>Wed, 02 Dec 2026 17:19:56 GMT</pubDate>
       <category>Healthcare</category>
-      <description>Clover Health · Remote - USA · Healthcare</description>
+      <description>Clover Health · Remote - USA · USD 78,000–101,000 per year · Healthcare</description>
     </item>
     <item>
       <title>Legal Fellow (Summer 2027) at Wikimedia Foundation</title>
