@@ -17,7 +17,7 @@ import {
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const USER_AGENT = 'RetrieverJobsBot/1.0 (remote job board; reads public job-board APIs only)';
-const MAX_DETAIL_CALLS_PER_RUN = 300; // Greenhouse needs one extra call per job for its publish date and pay
+const MAX_DETAIL_CALLS_PER_RUN = 600; // Greenhouse needs one extra call per job for its publish date and pay
 const STATE_KEEP_DAYS = 45;
 
 // The site's public address, for the digest feed. Set SITE_URL if you use your own domain;
