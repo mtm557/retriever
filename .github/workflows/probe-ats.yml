@@ -1,0 +1,23 @@
+name: Probe hiring systems
+
+# Research only: run by hand. Tries each organization in data/env-candidates.json
+# on seven hiring systems and prints which boards exist plus raw sample jobs.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/probe-ats.mjs data/env-candidates.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: probe-report
+          path: probe-report.json
