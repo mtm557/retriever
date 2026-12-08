@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T00:12:51.379Z",
+  "generatedAt": "2026-12-08T00:25:48.904Z",
   "sample": false,
-  "companyCount": 222,
+  "companyCount": 223,
   "failedCompanies": [],
   "jobs": [
     {
@@ -3383,7 +3383,7 @@
       "companyKey": "greenhouse:tomorrow",
       "location": "Remote US",
       "url": "https://boards.greenhouse.io/tomorrow/jobs/8225415003?gh_jid=8225415003",
-      "department": "",
+      "department": "Gov & Biz Dev",
       "type": "",
       "field": "Data",
       "level": "Senior & lead",
@@ -3850,6 +3850,31 @@
       "salary": null,
       "postedAt": "2026-12-04T00:06:58.462Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
+    },
+    {
+      "id": "bamboohr:biologicaldiversity:183",
+      "title": "Public Lands Attorney - Staff or Senior",
+      "company": "Center for Biological Diversity",
+      "companyKey": "bamboohr:biologicaldiversity",
+      "location": "Remote (United States)",
+      "url": "https://biologicaldiversity.bamboohr.com/careers/183",
+      "department": "Great Basin",
+      "type": "Full-Time",
+      "field": "Legal",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": {
+        "min": 75000,
+        "max": 95000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-04T00:00:00.000Z",
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "ashby:headway:edff975c-9ede-4db6-afe6-5213aeafee8e",
@@ -5976,6 +6001,31 @@
       },
       "postedAt": "2026-12-03T00:36:40.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
+    },
+    {
+      "id": "bamboohr:biologicaldiversity:152",
+      "title": "Urban Wildlands Staff Attorney",
+      "company": "Center for Biological Diversity",
+      "companyKey": "bamboohr:biologicaldiversity",
+      "location": "Remote, California, United States",
+      "url": "https://biologicaldiversity.bamboohr.com/careers/152",
+      "department": "013 Urban Wildlands",
+      "type": "Full-Time",
+      "field": "Legal",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": {
+        "min": 75000,
+        "max": 95000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-03T00:00:00.000Z",
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "ashby:zapier:b942f43e-6684-47f5-8caf-36af4cbfa7e8",
@@ -13012,6 +13062,28 @@
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
+      "id": "bamboohr:ghgsat:208",
+      "title": "Remote Sensing Operations Technician/Specialist",
+      "company": "GHGSat",
+      "companyKey": "bamboohr:ghgsat",
+      "location": "Remote (Australia)",
+      "url": "https://ghgsat.bamboohr.com/careers/208",
+      "department": "Operations",
+      "type": "Fixed-Term",
+      "field": "Environmental science",
+      "level": "Mid level",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "green": true,
+      "envTopics": [
+        "Earth data & GIS"
+      ],
+      "salary": null,
+      "postedAt": "2026-11-25T00:00:00.000Z",
+      "firstSeen": "2026-12-08T00:12:51.379Z"
+    },
+    {
       "id": "lever:lyrahealth:c1f9e18d-82cb-49ec-867d-70d2c35a9adb",
       "title": "Pediatric Clinical Quality Consultant",
       "company": "Lyra Health",
@@ -19198,6 +19270,31 @@
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
+      "id": "bamboohr:biologicaldiversity:182",
+      "title": "Senior Attorney - Urban Wildlands",
+      "company": "Center for Biological Diversity",
+      "companyKey": "bamboohr:biologicaldiversity",
+      "location": "Remote (California), California, United States",
+      "url": "https://biologicaldiversity.bamboohr.com/careers/182",
+      "department": "013 Urban Wildlands",
+      "type": "Full-Time",
+      "field": "Legal",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": {
+        "min": 95000,
+        "max": 140000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-11-20T00:00:00.000Z",
+      "firstSeen": "2026-12-08T00:12:51.379Z"
+    },
+    {
       "id": "greenhouse:tailscale:4757131005",
       "title": "Demand Generation Coordinator",
       "company": "Tailscale",
@@ -23811,7 +23908,7 @@
       "companyKey": "greenhouse:blacksky",
       "location": "Seattle, WA ; Herndon, VA ; Remote-US",
       "url": "https://boards.greenhouse.io/blacksky/jobs/8930117002?gh_jid=8930117002",
-      "department": "",
+      "department": "Technology/Constellation Execution 40-042",
       "type": "",
       "field": "Software",
       "level": "Senior & lead",
@@ -25494,7 +25591,7 @@
       "companyKey": "greenhouse:blacksky",
       "location": "Seattle, WA; Herndon, VA; Remote",
       "url": "https://boards.greenhouse.io/blacksky/jobs/8868555002?gh_jid=8868555002",
-      "department": "",
+      "department": "Technology/Ground Svcs & Apps 60-142",
       "type": "",
       "field": "Software",
       "level": "Senior & lead",
@@ -26168,9 +26265,9 @@
       "companyKey": "greenhouse:blacksky",
       "location": "US-Remote, International-Remote",
       "url": "https://boards.greenhouse.io/blacksky/jobs/8939797002?gh_jid=8939797002",
-      "department": "",
+      "department": "GTM/International Sales 10-255",
       "type": "",
-      "field": "Data",
+      "field": "Sales",
       "level": "Senior & lead",
       "regions": [
         "Worldwide"
@@ -26595,7 +26692,7 @@
       "companyKey": "greenhouse:reflective",
       "location": "Remote or San Francisco, California, United States",
       "url": "https://job-boards.greenhouse.io/reflective/jobs/5480304008",
-      "department": "",
+      "department": "External Affairs",
       "type": "",
       "field": "Operations",
       "level": "Senior & lead",
@@ -26979,6 +27076,24 @@
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
+      "id": "bamboohr:satellogic:602",
+      "title": "Optomechanical Engineer",
+      "company": "Satellogic",
+      "companyKey": "bamboohr:satellogic",
+      "location": "Remote",
+      "url": "https://satellogic.bamboohr.com/careers/602",
+      "department": "RDO",
+      "type": "Full-Time",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-16T00:00:00.000Z",
+      "firstSeen": "2026-12-08T00:12:51.379Z"
+    },
+    {
       "id": "lever:lifestance:596be4a4-6a41-482e-806d-c7e0fb6132df",
       "title": "Licensed Marriage & Family Therapist (LMFT) - Couples & Family Therapy",
       "company": "Lifestance",
@@ -27112,7 +27227,7 @@
       "companyKey": "greenhouse:blacksky",
       "location": "Seattle, WA; Remote",
       "url": "https://boards.greenhouse.io/blacksky/jobs/8930194002?gh_jid=8930194002",
-      "department": "",
+      "department": "Technology/Ground Svcs & Apps 60-142",
       "type": "",
       "field": "Software",
       "level": "Senior & lead",
@@ -28238,6 +28353,60 @@
       },
       "postedAt": "2026-11-13T00:14:20.737Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
+    },
+    {
+      "id": "bamboohr:biologicaldiversity:180",
+      "title": "Campaigner, Carnivore Conservation (Staff or Senior)",
+      "company": "Center for Biological Diversity",
+      "companyKey": "bamboohr:biologicaldiversity",
+      "location": "Remote (United States)",
+      "url": "https://biologicaldiversity.bamboohr.com/careers/180",
+      "department": "019 Carnivore Conservation",
+      "type": "Full-Time",
+      "field": "Environmental science",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [
+        "Conservation & ecology"
+      ],
+      "salary": {
+        "min": 58300,
+        "max": 77000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-11-13T00:00:00.000Z",
+      "firstSeen": "2026-12-08T00:12:51.379Z"
+    },
+    {
+      "id": "bamboohr:americanrivers:234",
+      "title": "Director, River Restoration, MAR",
+      "company": "American Rivers",
+      "companyKey": "bamboohr:americanrivers",
+      "location": "Remote (Pennsylvania, United States)",
+      "url": "https://americanrivers.bamboohr.com/careers/234",
+      "department": "Mid-Atlantic Region",
+      "type": "Full-Time",
+      "field": "Environmental science",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [
+        "Conservation & ecology"
+      ],
+      "salary": {
+        "min": 77100,
+        "max": 86799,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-11-13T00:00:00.000Z",
+      "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
       "id": "ashby:clickhouse:ead3a360-720d-45b1-92ef-33ec5083eb02",
@@ -38411,6 +38580,29 @@
       "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
+      "id": "bamboohr:amazonwatch:31",
+      "title": "Western Amazon Communications Advisor",
+      "company": "Amazon Watch",
+      "companyKey": "bamboohr:amazonwatch",
+      "location": "Remote (Quito, Pichincha, Ecuador)",
+      "url": "https://amazonwatch.bamboohr.com/careers/31",
+      "department": "Ecuador Program",
+      "type": "Contractor",
+      "field": "Marketing",
+      "level": "Mid level",
+      "regions": [],
+      "green": true,
+      "envTopics": [],
+      "salary": {
+        "min": 40000,
+        "max": 45000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-10-27T00:00:00.000Z",
+      "firstSeen": "2026-12-08T00:12:51.379Z"
+    },
+    {
       "id": "lever:woodardcurran:cbdb668d-745f-4357-bbbe-1b973c721c7c",
       "title": "Senior Hydrogeologist",
       "company": "Woodard & Curran",
@@ -38435,6 +38627,26 @@
         "period": "year"
       },
       "postedAt": "2026-10-26T19:03:26.785Z",
+      "firstSeen": "2026-12-08T00:12:51.379Z"
+    },
+    {
+      "id": "bamboohr:wallbox:292",
+      "title": "Senior Account Executive - Mid-West Region",
+      "company": "Wallbox",
+      "companyKey": "bamboohr:wallbox",
+      "location": "Remote (United States)",
+      "url": "https://wallbox.bamboohr.com/careers/292",
+      "department": "Business",
+      "type": "Full Time - US",
+      "field": "Sales",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-10-26T00:00:00.000Z",
       "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
@@ -38478,6 +38690,46 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-10-21T14:25:43.748Z",
+      "firstSeen": "2026-12-08T00:12:51.379Z"
+    },
+    {
+      "id": "bamboohr:biologicaldiversity:177",
+      "title": "Law Clerk Spring 2027 (Florida and Caribbean)",
+      "company": "Center for Biological Diversity",
+      "companyKey": "bamboohr:biologicaldiversity",
+      "location": "Remote",
+      "url": "https://biologicaldiversity.bamboohr.com/careers/177",
+      "department": "Florida/Caribbean",
+      "type": "Temp",
+      "field": "Environmental science",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-10-20T00:00:00.000Z",
+      "firstSeen": "2026-12-08T00:12:51.379Z"
+    },
+    {
+      "id": "bamboohr:biologicaldiversity:178",
+      "title": "Law Clerk Summer 2027 (Florida and Caribbean)",
+      "company": "Center for Biological Diversity",
+      "companyKey": "bamboohr:biologicaldiversity",
+      "location": "Remote",
+      "url": "https://biologicaldiversity.bamboohr.com/careers/178",
+      "department": "Florida/Caribbean",
+      "type": "Temp",
+      "field": "Environmental science",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-10-20T00:00:00.000Z",
       "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
@@ -38715,7 +38967,7 @@
       "companyKey": "greenhouse:reflective",
       "location": "Remote or San Francisco, California, United States",
       "url": "https://job-boards.greenhouse.io/reflective/jobs/5451463008",
-      "department": "",
+      "department": "Research",
       "type": "",
       "field": "Environmental science",
       "level": "Senior & lead",
@@ -38758,7 +39010,7 @@
       "companyKey": "greenhouse:reflective",
       "location": "Remote or San Francisco, California, United States",
       "url": "https://job-boards.greenhouse.io/reflective/jobs/5451191008",
-      "department": "",
+      "department": "Research",
       "type": "",
       "field": "Environmental science",
       "level": "Mid level",
@@ -38769,513 +39021,6 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-10-13T19:10:20.000Z",
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:biologicaldiversity:152",
-      "title": "Urban Wildlands Staff Attorney",
-      "company": "Center for Biological Diversity",
-      "companyKey": "bamboohr:biologicaldiversity",
-      "location": "Remote, California, United States",
-      "url": "https://biologicaldiversity.bamboohr.com/careers/152",
-      "department": "013 Urban Wildlands",
-      "type": "Full-Time",
-      "field": "Legal",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:biologicaldiversity:160",
-      "title": "Senior Attorney",
-      "company": "Center for Biological Diversity",
-      "companyKey": "bamboohr:biologicaldiversity",
-      "location": "Remote (Portland, Oregon, United States)",
-      "url": "https://biologicaldiversity.bamboohr.com/careers/160",
-      "department": "006 Endangered Species",
-      "type": "Full-Time",
-      "field": "Legal",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:biologicaldiversity:168",
-      "title": "Donor Relations Manager",
-      "company": "Center for Biological Diversity",
-      "companyKey": "bamboohr:biologicaldiversity",
-      "location": "Remote - Mountain or Pacific time zones, California, United States",
-      "url": "https://biologicaldiversity.bamboohr.com/careers/168",
-      "department": "005 Development and Membership",
-      "type": "Full-Time",
-      "field": "Environmental science",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:biologicaldiversity:172",
-      "title": "Oceans Special Project Attorney",
-      "company": "Center for Biological Diversity",
-      "companyKey": "bamboohr:biologicaldiversity",
-      "location": "Remote or Oakland, CA, California, United States",
-      "url": "https://biologicaldiversity.bamboohr.com/careers/172",
-      "department": "009 Oceans",
-      "type": "Full-Time",
-      "field": "Legal",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:biologicaldiversity:174",
-      "title": "Southwest Law Clerk",
-      "company": "Center for Biological Diversity",
-      "companyKey": "bamboohr:biologicaldiversity",
-      "location": "Remote, United States",
-      "url": "https://biologicaldiversity.bamboohr.com/careers/174",
-      "department": "Southwest",
-      "type": "FT Temp",
-      "field": "Environmental science",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:biologicaldiversity:175",
-      "title": "Oceans Campaigner",
-      "company": "Center for Biological Diversity",
-      "companyKey": "bamboohr:biologicaldiversity",
-      "location": "Remote (New Orleans, Louisiana, United States)",
-      "url": "https://biologicaldiversity.bamboohr.com/careers/175",
-      "department": "009 Oceans",
-      "type": "Full-Time",
-      "field": "Environmental science",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:biologicaldiversity:177",
-      "title": "Law Clerk Spring 2027 (Florida and Caribbean)",
-      "company": "Center for Biological Diversity",
-      "companyKey": "bamboohr:biologicaldiversity",
-      "location": "Remote",
-      "url": "https://biologicaldiversity.bamboohr.com/careers/177",
-      "department": "Florida/Caribbean",
-      "type": "Temp",
-      "field": "Environmental science",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:biologicaldiversity:178",
-      "title": "Law Clerk Summer 2027 (Florida and Caribbean)",
-      "company": "Center for Biological Diversity",
-      "companyKey": "bamboohr:biologicaldiversity",
-      "location": "Remote",
-      "url": "https://biologicaldiversity.bamboohr.com/careers/178",
-      "department": "Florida/Caribbean",
-      "type": "Temp",
-      "field": "Environmental science",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:biologicaldiversity:180",
-      "title": "Campaigner, Carnivore Conservation (Staff or Senior)",
-      "company": "Center for Biological Diversity",
-      "companyKey": "bamboohr:biologicaldiversity",
-      "location": "Remote (United States)",
-      "url": "https://biologicaldiversity.bamboohr.com/careers/180",
-      "department": "019 Carnivore Conservation",
-      "type": "Full-Time",
-      "field": "Environmental science",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": true,
-      "envTopics": [
-        "Conservation & ecology"
-      ],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:biologicaldiversity:182",
-      "title": "Senior Attorney - Urban Wildlands",
-      "company": "Center for Biological Diversity",
-      "companyKey": "bamboohr:biologicaldiversity",
-      "location": "Remote (California), California, United States",
-      "url": "https://biologicaldiversity.bamboohr.com/careers/182",
-      "department": "013 Urban Wildlands",
-      "type": "Full-Time",
-      "field": "Legal",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:biologicaldiversity:183",
-      "title": "Public Lands Attorney - Staff or Senior",
-      "company": "Center for Biological Diversity",
-      "companyKey": "bamboohr:biologicaldiversity",
-      "location": "Remote (United States)",
-      "url": "https://biologicaldiversity.bamboohr.com/careers/183",
-      "department": "Great Basin",
-      "type": "Full-Time",
-      "field": "Legal",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:americanrivers:234",
-      "title": "Director, River Restoration, MAR",
-      "company": "American Rivers",
-      "companyKey": "bamboohr:americanrivers",
-      "location": "Remote (Pennsylvania, United States)",
-      "url": "https://americanrivers.bamboohr.com/careers/234",
-      "department": "Mid-Atlantic Region",
-      "type": "Full-Time",
-      "field": "Environmental science",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": true,
-      "envTopics": [
-        "Conservation & ecology"
-      ],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:amazonwatch:31",
-      "title": "Western Amazon Communications Advisor",
-      "company": "Amazon Watch",
-      "companyKey": "bamboohr:amazonwatch",
-      "location": "Remote (Quito, Pichincha, Ecuador)",
-      "url": "https://amazonwatch.bamboohr.com/careers/31",
-      "department": "Ecuador Program",
-      "type": "Contractor",
-      "field": "Marketing",
-      "level": "Mid level",
-      "regions": [],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:boomitra:27",
-      "title": "Director Sales (Nature Based Solutions)",
-      "company": "Boomitra",
-      "companyKey": "bamboohr:boomitra",
-      "location": "Remote (London, London, City of, United Kingdom)",
-      "url": "https://boomitra.bamboohr.com/careers/27",
-      "department": "Sales",
-      "type": "Full-Time",
-      "field": "Sales",
-      "level": "Senior & lead",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": true,
-      "envTopics": [
-        "Conservation & ecology"
-      ],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:boomitra:29",
-      "title": "Manager Sales (Nature Based Solutions)",
-      "company": "Boomitra",
-      "companyKey": "bamboohr:boomitra",
-      "location": "Remote (Paris, Paris, France)",
-      "url": "https://boomitra.bamboohr.com/careers/29",
-      "department": "HR & Admin",
-      "type": "Full-Time",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "Europe"
-      ],
-      "green": true,
-      "envTopics": [
-        "Conservation & ecology"
-      ],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:satellogic:593",
-      "title": "Account Manager – APAC",
-      "company": "Satellogic",
-      "companyKey": "bamboohr:satellogic",
-      "location": "Remote",
-      "url": "https://satellogic.bamboohr.com/careers/593",
-      "department": "Product",
-      "type": "Full-Time",
-      "field": "Customer success",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:satellogic:600",
-      "title": "Platform Engineer (India)",
-      "company": "Satellogic",
-      "companyKey": "bamboohr:satellogic",
-      "location": "Remote (India)",
-      "url": "https://satellogic.bamboohr.com/careers/600",
-      "department": "Operations",
-      "type": "Full-Time",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:satellogic:601",
-      "title": "Space Systems Commercial & Legal Contracts Specialist",
-      "company": "Satellogic",
-      "companyKey": "bamboohr:satellogic",
-      "location": "Remote (United States)",
-      "url": "https://satellogic.bamboohr.com/careers/601",
-      "department": "Operations",
-      "type": "Full-Time",
-      "field": "Legal",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:satellogic:602",
-      "title": "Optomechanical Engineer",
-      "company": "Satellogic",
-      "companyKey": "bamboohr:satellogic",
-      "location": "Remote",
-      "url": "https://satellogic.bamboohr.com/careers/602",
-      "department": "RDO",
-      "type": "Full-Time",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:wallbox:259",
-      "title": "Sales Executive Canada",
-      "company": "Wallbox",
-      "companyKey": "bamboohr:wallbox",
-      "location": "Remote (Canada)",
-      "url": "https://wallbox.bamboohr.com/careers/259",
-      "department": "Sales",
-      "type": "Permanent Contract (Full - time)",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "Canada"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:wallbox:262",
-      "title": "Account Executive (m/w/d) – B2B Sales & Business Development - Deutschlandweit",
-      "company": "Wallbox",
-      "companyKey": "bamboohr:wallbox",
-      "location": "Remote (Germany)",
-      "url": "https://wallbox.bamboohr.com/careers/262",
-      "department": "Business",
-      "type": "Permanent Contract (Full - time)",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "Europe"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:wallbox:274",
-      "title": "Sales Executive - Swedish-Speaking",
-      "company": "Wallbox",
-      "companyKey": "bamboohr:wallbox",
-      "location": "Remote (Germany)",
-      "url": "https://wallbox.bamboohr.com/careers/274",
-      "department": "Sales",
-      "type": "Permanent Contract (Full - time)",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "Europe"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:wallbox:286",
-      "title": "Area Sales Manager (m/w/d) Mitteldeutschland",
-      "company": "Wallbox",
-      "companyKey": "bamboohr:wallbox",
-      "location": "Remote (Germany)",
-      "url": "https://wallbox.bamboohr.com/careers/286",
-      "department": "Sales",
-      "type": "Permanent Contract (Full - time)",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "Europe"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:wallbox:292",
-      "title": "Senior Account Executive - Mid-West Region",
-      "company": "Wallbox",
-      "companyKey": "bamboohr:wallbox",
-      "location": "Remote (United States)",
-      "url": "https://wallbox.bamboohr.com/careers/292",
-      "department": "Business",
-      "type": "Full Time - US",
-      "field": "Sales",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": null,
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "bamboohr:ghgsat:208",
-      "title": "Remote Sensing Operations Technician/Specialist",
-      "company": "GHGSat",
-      "companyKey": "bamboohr:ghgsat",
-      "location": "Remote (Australia)",
-      "url": "https://ghgsat.bamboohr.com/careers/208",
-      "department": "Operations",
-      "type": "Fixed-Term",
-      "field": "Environmental science",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": true,
-      "envTopics": [
-        "Earth data & GIS"
-      ],
-      "salary": null,
-      "postedAt": null,
       "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
@@ -39294,8 +39039,13 @@
       ],
       "green": true,
       "envTopics": [],
-      "salary": null,
-      "postedAt": null,
+      "salary": {
+        "min": 75000,
+        "max": 90000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-10-13T00:00:00.000Z",
       "firstSeen": "2026-12-08T00:12:51.379Z"
     }
   ]
