@@ -6,7 +6,7 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 01:05:32 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:07:27 GMT</lastBuildDate>
     <item>
       <title>Manager, RevOps Business Automation (AI Workflows &amp; GTM Systems) at Twilio</title>
       <link>https://job-boards.greenhouse.io/twilio/jobs/8460569</link>
@@ -16,12 +16,36 @@
       <description>Twilio · Remote - US · Software</description>
     </item>
     <item>
+      <title>Enterprise Business Development Representative, West at Chainguard</title>
+      <link>https://job-boards.greenhouse.io/chainguard/jobs/4727776006</link>
+      <guid isPermaLink="false">greenhouse:chainguard:4727776006</guid>
+      <pubDate>Tue, 08 Dec 2026 00:01:38 GMT</pubDate>
+      <category>Sales</category>
+      <description>Chainguard · Washington - Remote · Sales</description>
+    </item>
+    <item>
       <title>Sr. Financial Analyst at Lyra Health</title>
       <link>https://jobs.lever.co/lyrahealth/acba3c7f-8ffd-4cfe-88e2-239d09eddaa9</link>
       <guid isPermaLink="false">lever:lyrahealth:acba3c7f-8ffd-4cfe-88e2-239d09eddaa9</guid>
       <pubDate>Mon, 07 Dec 2026 23:56:30 GMT</pubDate>
       <category>Finance</category>
       <description>Lyra Health · Remote (United States) · USD 95,000–131,000 per year · Finance</description>
+    </item>
+    <item>
+      <title>Account Manager, Growth Accounts at Branch</title>
+      <link>https://job-boards.greenhouse.io/branch/jobs/8227814003</link>
+      <guid isPermaLink="false">greenhouse:branch:8227814003</guid>
+      <pubDate>Mon, 07 Dec 2026 23:45:27 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Branch · Remote, US · Customer success</description>
+    </item>
+    <item>
+      <title>Paralegal at Branch</title>
+      <link>https://job-boards.greenhouse.io/branch/jobs/8227809003</link>
+      <guid isPermaLink="false">greenhouse:branch:8227809003</guid>
+      <pubDate>Mon, 07 Dec 2026 23:40:47 GMT</pubDate>
+      <category>Legal</category>
+      <description>Branch · Remote, US · Legal</description>
     </item>
     <item>
       <title>GTM Engineer at Tailscale</title>
@@ -48,6 +72,14 @@
       <description>Tailscale · Remote (Canada) · CAD 191,620–239,860 per year · Software</description>
     </item>
     <item>
+      <title>Senior Customer Engineer, Enterprise - North Central at Cloudflare</title>
+      <link>https://boards.greenhouse.io/cloudflare/jobs/8439590?gh_jid=8439590</link>
+      <guid isPermaLink="false">greenhouse:cloudflare:8439590</guid>
+      <pubDate>Mon, 07 Dec 2026 23:30:51 GMT</pubDate>
+      <category>Software</category>
+      <description>Cloudflare · Distributed · Software</description>
+    </item>
+    <item>
       <title>Senior Manager, Global Events at GitLab</title>
       <link>https://job-boards.greenhouse.io/gitlab/jobs/8974924002</link>
       <guid isPermaLink="false">greenhouse:gitlab:8974924002</guid>
@@ -72,12 +104,28 @@
       <description>Dropbox · Remote - US: Select locations · USD 200,400–271,200 per year · Design</description>
     </item>
     <item>
+      <title>Director, Technical Program Management at Pinterest</title>
+      <link>https://www.pinterestcareers.com/jobs/?gh_jid=7494656</link>
+      <guid isPermaLink="false">greenhouse:pinterest:7494656</guid>
+      <pubDate>Mon, 07 Dec 2026 23:06:02 GMT</pubDate>
+      <category>Software</category>
+      <description>Pinterest · San Francisco, CA, US; Remote, US · USD 145,747–300,067 per year · Software</description>
+    </item>
+    <item>
       <title>RVP, Large Sales - Northeast at Sword Health</title>
       <link>https://job-boards.greenhouse.io/swordhealth/jobs/4532523009</link>
       <guid isPermaLink="false">greenhouse:swordhealth:4532523009</guid>
       <pubDate>Mon, 07 Dec 2026 22:50:25 GMT</pubDate>
       <category>Sales</category>
       <description>Sword Health · Remote - US · USD 346,215–447,306 per year · Sales</description>
+    </item>
+    <item>
+      <title>AI Engineering Intern at G2</title>
+      <link>https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537</link>
+      <guid isPermaLink="false">ashby:g2:95a9509c-ef18-4386-af96-f9ba88eb8537</guid>
+      <pubDate>Mon, 07 Dec 2026 22:49:33 GMT</pubDate>
+      <category>Software</category>
+      <description>G2 · Remote (Chicago, IL) · USD 24 per hour · Software</description>
     </item>
     <item>
       <title>RVP, Large Enterprise - Central Territories at Sword Health</title>
@@ -120,6 +168,14 @@
       <description>Omni · Remote - US · USD 220,000–250,000 per year · Sales</description>
     </item>
     <item>
+      <title>Growth Marketing Manager, Video &amp; Offline at Kin Insurance</title>
+      <link>https://jobs.ashbyhq.com/kin/a1e3cb15-5342-4105-ae25-b55f4ea9c47f</link>
+      <guid isPermaLink="false">ashby:kin:a1e3cb15-5342-4105-ae25-b55f4ea9c47f</guid>
+      <pubDate>Mon, 07 Dec 2026 22:34:01 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Kin Insurance · Remote (United States) · USD 120,000–155,000 per year · Marketing</description>
+    </item>
+    <item>
       <title>Senior Program Manager, Enterprise Technology &amp; AI at GitLab</title>
       <link>https://job-boards.greenhouse.io/gitlab/jobs/8974092002</link>
       <guid isPermaLink="false">greenhouse:gitlab:8974092002</guid>
@@ -144,6 +200,22 @@
       <description>Affirm · Remote US · Operations</description>
     </item>
     <item>
+      <title>Senior Sales Engineer - Majors at Datadog</title>
+      <link>https://careers.datadoghq.com/detail/8433689/?gh_jid=8433689</link>
+      <guid isPermaLink="false">greenhouse:datadog:8433689</guid>
+      <pubDate>Mon, 07 Dec 2026 22:21:16 GMT</pubDate>
+      <category>Sales</category>
+      <description>Datadog · Mexico, Remote · Sales</description>
+    </item>
+    <item>
+      <title>People Operations Generalist at Cohere</title>
+      <link>https://jobs.ashbyhq.com/cohere/9635da1d-2fb1-4738-818c-89d4d472dd15</link>
+      <guid isPermaLink="false">ashby:cohere:9635da1d-2fb1-4738-818c-89d4d472dd15</guid>
+      <pubDate>Mon, 07 Dec 2026 22:15:47 GMT</pubDate>
+      <category>People &amp; HR</category>
+      <description>Cohere · Remote (Toronto) · USD 95,000–125,000 per year · People &amp; HR</description>
+    </item>
+    <item>
       <title>Senior Forward Deployed Engineer, Applied AI at Rula Health</title>
       <link>https://jobs.ashbyhq.com/rula/e00921e0-a0e0-425d-8987-1211fba11397</link>
       <guid isPermaLink="false">ashby:rula:e00921e0-a0e0-425d-8987-1211fba11397</guid>
@@ -160,12 +232,68 @@
       <description>Rula Health · Remote - United States · USD 166,000–203,000 per year · Software</description>
     </item>
     <item>
+      <title>Director of AI/ML Platform at G2</title>
+      <link>https://jobs.ashbyhq.com/G2/1efe638d-32bf-4800-9175-90a20704030c</link>
+      <guid isPermaLink="false">ashby:g2:1efe638d-32bf-4800-9175-90a20704030c</guid>
+      <pubDate>Mon, 07 Dec 2026 21:56:56 GMT</pubDate>
+      <category>Data</category>
+      <description>G2 · Remote (US) · USD 250,000–270,000 per year · Data</description>
+    </item>
+    <item>
       <title>Provider Recruiter, Psychiatric Prescribers (Psychiatrists &amp; PMHNPs) at Rula Health</title>
       <link>https://jobs.ashbyhq.com/rula/50f6fc6c-672f-4f89-a452-1d7cecf68843</link>
       <guid isPermaLink="false">ashby:rula:50f6fc6c-672f-4f89-a452-1d7cecf68843</guid>
       <pubDate>Mon, 07 Dec 2026 21:56:50 GMT</pubDate>
       <category>People &amp; HR</category>
       <description>Rula Health · Remote - United States · USD 31.25–35.63 per hour · People &amp; HR</description>
+    </item>
+    <item>
+      <title>Account Executive, Travel at Airwallex</title>
+      <link>https://jobs.ashbyhq.com/airwallex/4d9b1eda-d15d-4ec6-9318-99d7be25727d</link>
+      <guid isPermaLink="false">ashby:airwallex:4d9b1eda-d15d-4ec6-9318-99d7be25727d</guid>
+      <pubDate>Mon, 07 Dec 2026 21:47:20 GMT</pubDate>
+      <category>Sales</category>
+      <description>Airwallex · US - Remote · USD 150,000–300,000 per year · Sales</description>
+    </item>
+    <item>
+      <title>Account Executive, Commercial (Mountain / Central Time Zone) at Airwallex</title>
+      <link>https://jobs.ashbyhq.com/airwallex/8c0ec957-a9c9-4ac5-94a2-5c49f0c12c35</link>
+      <guid isPermaLink="false">ashby:airwallex:8c0ec957-a9c9-4ac5-94a2-5c49f0c12c35</guid>
+      <pubDate>Mon, 07 Dec 2026 21:43:49 GMT</pubDate>
+      <category>Sales</category>
+      <description>Airwallex · US - Remote · USD 146,000–182,000 per year · Sales</description>
+    </item>
+    <item>
+      <title>Culture &amp; Communications Multimedia Specialist (Contractor) at Chainguard</title>
+      <link>https://job-boards.greenhouse.io/chainguard/jobs/4734025006</link>
+      <guid isPermaLink="false">greenhouse:chainguard:4734025006</guid>
+      <pubDate>Mon, 07 Dec 2026 21:40:33 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Chainguard · United States - Remote · USD 48–58 per hour · Marketing</description>
+    </item>
+    <item>
+      <title>HR Process Design Manager at Jamf</title>
+      <link>https://www.jamf.com/about/careers/jobs/?gh_jid=6274326004&amp;gh_jid=6274326004</link>
+      <guid isPermaLink="false">greenhouse:jamf:6274326004</guid>
+      <pubDate>Mon, 07 Dec 2026 21:37:16 GMT</pubDate>
+      <category>Design</category>
+      <description>Jamf · US Remote · Design</description>
+    </item>
+    <item>
+      <title>Associate Director, Marketing Science (Remote Canada) - Future Opening at Directive</title>
+      <link>https://jobs.ashbyhq.com/directive/0bbc51ac-1dee-4c12-b6cb-1d6ce0d0a0d5</link>
+      <guid isPermaLink="false">ashby:directive:0bbc51ac-1dee-4c12-b6cb-1d6ce0d0a0d5</guid>
+      <pubDate>Mon, 07 Dec 2026 21:31:10 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Directive · Remote - Canada · Marketing</description>
+    </item>
+    <item>
+      <title>Recruiting Business Operations Analyst at Stripe</title>
+      <link>https://stripe.com/jobs/search?gh_jid=8404120</link>
+      <guid isPermaLink="false">greenhouse:stripe:8404120</guid>
+      <pubDate>Mon, 07 Dec 2026 21:21:25 GMT</pubDate>
+      <category>People &amp; HR</category>
+      <description>Stripe · US-Remote, Chicago, Atlanta · People &amp; HR</description>
     </item>
     <item>
       <title>Staff Security Engineer, IAM at GitLab</title>
@@ -176,12 +304,52 @@
       <description>GitLab · Remote, Canada; Remote, United States · USD 168,000–238,000 per year · IT &amp; security</description>
     </item>
     <item>
+      <title>Billing Operations Manager at ElevenLabs</title>
+      <link>https://jobs.ashbyhq.com/ElevenLabs/a2910e63-1dcc-4da2-a8ee-bc2a044e4613</link>
+      <guid isPermaLink="false">ashby:elevenlabs:a2910e63-1dcc-4da2-a8ee-bc2a044e4613</guid>
+      <pubDate>Mon, 07 Dec 2026 21:17:13 GMT</pubDate>
+      <category>Finance</category>
+      <description>ElevenLabs · Remote (London) · Finance</description>
+    </item>
+    <item>
+      <title>Regional Director - AE (EST) at Human Interest</title>
+      <link>https://job-boards.greenhouse.io/humaninterest/jobs/8458038</link>
+      <guid isPermaLink="false">greenhouse:humaninterest:8458038</guid>
+      <pubDate>Mon, 07 Dec 2026 21:11:25 GMT</pubDate>
+      <category>People &amp; HR</category>
+      <description>Human Interest · United States, Remote · People &amp; HR</description>
+    </item>
+    <item>
+      <title>Navan Pro Consultant at Navan</title>
+      <link>https://navan.com/careers/openings?gh_jid=8399377</link>
+      <guid isPermaLink="false">greenhouse:tripactions:8399377</guid>
+      <pubDate>Mon, 07 Dec 2026 20:45:42 GMT</pubDate>
+      <category>Finance</category>
+      <description>Navan · Remote (USA) · Finance</description>
+    </item>
+    <item>
+      <title>Director of Product Management, Safety at Pinterest</title>
+      <link>https://www.pinterestcareers.com/jobs/?gh_jid=8430338</link>
+      <guid isPermaLink="false">greenhouse:pinterest:8430338</guid>
+      <pubDate>Mon, 07 Dec 2026 20:42:00 GMT</pubDate>
+      <category>Product</category>
+      <description>Pinterest · San Francisco, CA, US; Seattle, WA, US; Remote, US · USD 228,911–471,286 per year · Product</description>
+    </item>
+    <item>
       <title>Senior Solutions Engineer, Acquisition | West Coast | Remote at Grafana Labs</title>
       <link>https://job-boards.greenhouse.io/grafanalabs/jobs/6239641004</link>
       <guid isPermaLink="false">greenhouse:grafanalabs:6239641004</guid>
       <pubDate>Mon, 07 Dec 2026 20:35:16 GMT</pubDate>
       <category>Sales</category>
       <description>Grafana Labs · United States (Remote) · Sales</description>
+    </item>
+    <item>
+      <title>HR Business Partner at Cohere</title>
+      <link>https://jobs.ashbyhq.com/cohere/bd998a07-8e85-47c3-a8b5-b889f4a31b86</link>
+      <guid isPermaLink="false">ashby:cohere:bd998a07-8e85-47c3-a8b5-b889f4a31b86</guid>
+      <pubDate>Mon, 07 Dec 2026 20:26:44 GMT</pubDate>
+      <category>People &amp; HR</category>
+      <description>Cohere · Remote (Toronto) · USD 105,000–150,000 per year · People &amp; HR</description>
     </item>
     <item>
       <title>Provider Partnership Manager - Texas at SonderMind</title>
@@ -192,6 +360,14 @@
       <description>SonderMind · Remote (Dallas) · Sales</description>
     </item>
     <item>
+      <title>Head of Talent at Render</title>
+      <link>https://jobs.ashbyhq.com/render/daf35ac8-551d-48ec-95f4-e692bdb73892</link>
+      <guid isPermaLink="false">ashby:render:daf35ac8-551d-48ec-95f4-e692bdb73892</guid>
+      <pubDate>Mon, 07 Dec 2026 20:11:48 GMT</pubDate>
+      <category>People &amp; HR</category>
+      <description>Render · Remote: United States · People &amp; HR</description>
+    </item>
+    <item>
       <title>Manager, T&amp;D Data &amp; Special Projects at Amplify</title>
       <link>https://jobs.ashbyhq.com/amplify/85e979f1-95fb-4db4-aecd-b14445d6b120</link>
       <guid isPermaLink="false">ashby:amplify:85e979f1-95fb-4db4-aecd-b14445d6b120</guid>
@@ -200,12 +376,52 @@
       <description>Amplify · Remote - United States · USD 85,000–95,000 per year · Data</description>
     </item>
     <item>
+      <title>Correspondent Banking Compliance (Spanish-speaking) at Column</title>
+      <link>https://jobs.ashbyhq.com/column/b94c8ec2-af7d-4f2d-8c7e-43a63979b9cb</link>
+      <guid isPermaLink="false">ashby:column:b94c8ec2-af7d-4f2d-8c7e-43a63979b9cb</guid>
+      <pubDate>Mon, 07 Dec 2026 19:57:19 GMT</pubDate>
+      <category>Legal</category>
+      <description>Column · Remote, USA · Legal</description>
+    </item>
+    <item>
+      <title>Correspondent Banking Compliance (French-speaking) at Column</title>
+      <link>https://jobs.ashbyhq.com/column/afc116ed-8cfb-4024-a8a2-43034912bff9</link>
+      <guid isPermaLink="false">ashby:column:afc116ed-8cfb-4024-a8a2-43034912bff9</guid>
+      <pubDate>Mon, 07 Dec 2026 19:57:04 GMT</pubDate>
+      <category>Legal</category>
+      <description>Column · Remote, USA · Legal</description>
+    </item>
+    <item>
+      <title>Correspondent Banking Compliance (Russian-speaking) at Column</title>
+      <link>https://jobs.ashbyhq.com/column/a2caf1d1-ce64-4152-97c2-53e25a865537</link>
+      <guid isPermaLink="false">ashby:column:a2caf1d1-ce64-4152-97c2-53e25a865537</guid>
+      <pubDate>Mon, 07 Dec 2026 19:56:47 GMT</pubDate>
+      <category>Legal</category>
+      <description>Column · Remote, USA · Legal</description>
+    </item>
+    <item>
+      <title>Sr. Customer Success Manager - Upmarket at 6sense</title>
+      <link>https://boards.greenhouse.io/6sense/jobs/8444320?gh_jid=8444320</link>
+      <guid isPermaLink="false">greenhouse:6sense:8444320</guid>
+      <pubDate>Mon, 07 Dec 2026 19:35:45 GMT</pubDate>
+      <category>Customer success</category>
+      <description>6sense · United States, Remote · Customer success</description>
+    </item>
+    <item>
       <title>Senior Production Designer (Contractor) at Amplify</title>
       <link>https://jobs.ashbyhq.com/amplify/2e15c7dc-1fd8-4448-91f1-0e275f543ec6</link>
       <guid isPermaLink="false">ashby:amplify:2e15c7dc-1fd8-4448-91f1-0e275f543ec6</guid>
       <pubDate>Mon, 07 Dec 2026 19:22:25 GMT</pubDate>
       <category>Design</category>
       <description>Amplify · Remote - United States · USD 55–60 per hour · Design</description>
+    </item>
+    <item>
+      <title>VP Federal Strategy &amp; Partnership at Replit</title>
+      <link>https://jobs.ashbyhq.com/replit/b29a67f9-3c02-4bea-9658-4cd429715e08</link>
+      <guid isPermaLink="false">ashby:replit:b29a67f9-3c02-4bea-9658-4cd429715e08</guid>
+      <pubDate>Mon, 07 Dec 2026 19:20:04 GMT</pubDate>
+      <category>Sales</category>
+      <description>Replit · Remote · USD 240,000–330,000 per year · Sales</description>
     </item>
     <item>
       <title>Staff, Software Engineer (L4) at Twilio</title>
@@ -256,12 +472,28 @@
       <description>Oklo · Santa Clara, CA or Remote · Software</description>
     </item>
     <item>
+      <title>Support Engineer at CircleCI</title>
+      <link>http://www.circleci.com/careers/jobs/8950379002/?gh_jid=8950379002</link>
+      <guid isPermaLink="false">greenhouse:circleci:8950379002</guid>
+      <pubDate>Mon, 07 Dec 2026 18:49:06 GMT</pubDate>
+      <category>Customer success</category>
+      <description>CircleCI · Remote; Remote United States · Customer success</description>
+    </item>
+    <item>
       <title>Principal Planner ( South Florida) at Apex Companies</title>
       <link>https://job-boards.greenhouse.io/apexcompanies/jobs/5503927008</link>
       <guid isPermaLink="false">greenhouse:apexcompanies:5503927008</guid>
       <pubDate>Mon, 07 Dec 2026 18:44:20 GMT</pubDate>
       <category>Environmental science</category>
       <description>Apex Companies · Remote · USD 130,000–150,000 per year · Environmental science</description>
+    </item>
+    <item>
+      <title>Director, EMEA Sales Operations at Temporal</title>
+      <link>https://jobs.ashbyhq.com/temporal/b8e8ea05-cb08-4d30-9c5e-63339611719c</link>
+      <guid isPermaLink="false">ashby:temporal:b8e8ea05-cb08-4d30-9c5e-63339611719c</guid>
+      <pubDate>Mon, 07 Dec 2026 18:38:00 GMT</pubDate>
+      <category>Sales</category>
+      <description>Temporal · Remote (London, England) · USD 224,000–280,000 per year · Sales</description>
     </item>
     <item>
       <title>Architect, Software Engineering at Twilio</title>
@@ -288,6 +520,22 @@
       <description>Great Minds · Remote · USD 102,000–112,000 per year · Finance</description>
     </item>
     <item>
+      <title>Agent Relationship Specialist II at Openly</title>
+      <link>https://jobs.ashbyhq.com/openly/d9886418-c3a9-4ba9-ac46-fa91683f16eb</link>
+      <guid isPermaLink="false">ashby:openly:d9886418-c3a9-4ba9-ac46-fa91683f16eb</guid>
+      <pubDate>Mon, 07 Dec 2026 18:26:47 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Openly · Remote - United States · USD 29.5–35.15 per hour · Customer success</description>
+    </item>
+    <item>
+      <title>Engineering Manager at Bestow</title>
+      <link>https://jobs.ashbyhq.com/bestow/9d04a633-2328-41f9-82c0-d71cb3a0ec00</link>
+      <guid isPermaLink="false">ashby:bestow:9d04a633-2328-41f9-82c0-d71cb3a0ec00</guid>
+      <pubDate>Mon, 07 Dec 2026 18:00:30 GMT</pubDate>
+      <category>Software</category>
+      <description>Bestow · Remote, US · USD 180,000–205,000 per year · Software</description>
+    </item>
+    <item>
       <title>Account Executive - Mid Market at Lattice</title>
       <link>https://lattice.com/job?gh_jid=8969771002</link>
       <guid isPermaLink="false">greenhouse:lattice:8969771002</guid>
@@ -304,12 +552,44 @@
       <description>Equip Health · Remote - USA · USD 75,000–80,000 per year · Education</description>
     </item>
     <item>
+      <title>Senior Insurance Product Manager, Property at Lemonade</title>
+      <link>https://jobs.ashbyhq.com/Lemonade/584df396-3464-4aeb-b163-d201475b9139</link>
+      <guid isPermaLink="false">ashby:lemonade:584df396-3464-4aeb-b163-d201475b9139</guid>
+      <pubDate>Mon, 07 Dec 2026 17:37:37 GMT</pubDate>
+      <category>Product</category>
+      <description>Lemonade · Remote · Product</description>
+    </item>
+    <item>
+      <title>Regional Vice President, Northeast at Dataiku</title>
+      <link>https://job-boards.greenhouse.io/dataiku/jobs/6281806004</link>
+      <guid isPermaLink="false">greenhouse:dataiku:6281806004</guid>
+      <pubDate>Mon, 07 Dec 2026 17:30:39 GMT</pubDate>
+      <category>Data</category>
+      <description>Dataiku · United States, New York; United States, Remote · Data</description>
+    </item>
+    <item>
       <title>Senior Product Security Engineer at Reddit</title>
       <link>https://job-boards.greenhouse.io/reddit/jobs/8445428</link>
       <guid isPermaLink="false">greenhouse:reddit:8445428</guid>
       <pubDate>Mon, 07 Dec 2026 17:28:56 GMT</pubDate>
       <category>IT &amp; security</category>
       <description>Reddit · Remote - United States · USD 190,800–267,100 per year · IT &amp; security</description>
+    </item>
+    <item>
+      <title>AI Visibility &amp; Agent Experience Manager, Marketing Growth at Temporal</title>
+      <link>https://jobs.ashbyhq.com/temporal/26508751-fe5e-41f3-b7a6-2b3612703f26</link>
+      <guid isPermaLink="false">ashby:temporal:26508751-fe5e-41f3-b7a6-2b3612703f26</guid>
+      <pubDate>Mon, 07 Dec 2026 17:27:06 GMT</pubDate>
+      <category>Software</category>
+      <description>Temporal · Remote (San Francisco, California) · USD 128,000–210,000 per year · Software</description>
+    </item>
+    <item>
+      <title>Staff Growth Engineer, Marketing Growth at Temporal</title>
+      <link>https://jobs.ashbyhq.com/temporal/d8ce9e41-bd0f-498f-b81b-20d6dcc2d9e1</link>
+      <guid isPermaLink="false">ashby:temporal:d8ce9e41-bd0f-498f-b81b-20d6dcc2d9e1</guid>
+      <pubDate>Mon, 07 Dec 2026 17:26:12 GMT</pubDate>
+      <category>Software</category>
+      <description>Temporal · Remote (San Francisco, California) · USD 169,600–278,250 per year · Software</description>
     </item>
     <item>
       <title>Technical Support Expert 2 at Twilio</title>
@@ -336,12 +616,44 @@
       <description>Twilio · Remote - Colombia · Legal</description>
     </item>
     <item>
+      <title>Regional Vice President, West at Dataiku</title>
+      <link>https://job-boards.greenhouse.io/dataiku/jobs/6281803004</link>
+      <guid isPermaLink="false">greenhouse:dataiku:6281803004</guid>
+      <pubDate>Mon, 07 Dec 2026 17:22:15 GMT</pubDate>
+      <category>Data</category>
+      <description>Dataiku · United States, Los Angeles; United States, Remote; United States, San Francisco; United States, Seattle · Data</description>
+    </item>
+    <item>
+      <title>People Operations Manager at Dave</title>
+      <link>https://jobs.ashbyhq.com/dave/aeb65600-ae24-4b46-ac97-9585595dbfa1</link>
+      <guid isPermaLink="false">ashby:dave:aeb65600-ae24-4b46-ac97-9585595dbfa1</guid>
+      <pubDate>Mon, 07 Dec 2026 17:16:38 GMT</pubDate>
+      <category>People &amp; HR</category>
+      <description>Dave · Remote (United States) · USD 104,000–130,000 per year · People &amp; HR</description>
+    </item>
+    <item>
+      <title>Director, Product Management (Platform) at Bestow</title>
+      <link>https://jobs.ashbyhq.com/bestow/5ddeb3ba-2915-462a-85de-4fb8bbd3be1d</link>
+      <guid isPermaLink="false">ashby:bestow:5ddeb3ba-2915-462a-85de-4fb8bbd3be1d</guid>
+      <pubDate>Mon, 07 Dec 2026 17:11:38 GMT</pubDate>
+      <category>Product</category>
+      <description>Bestow · Remote, US · USD 225,000–250,000 per year · Product</description>
+    </item>
+    <item>
       <title>Senior Regulatory Engineer, Codes and Standards at Oklo</title>
       <link>https://job-boards.greenhouse.io/oklo/jobs/6268823004</link>
       <guid isPermaLink="false">greenhouse:oklo:6268823004</guid>
       <pubDate>Mon, 07 Dec 2026 17:11:21 GMT</pubDate>
       <category>Software</category>
       <description>Oklo · Santa Clara, CA or Remote · Software</description>
+    </item>
+    <item>
+      <title>Director, GTM Finance at LaunchDarkly</title>
+      <link>https://job-boards.greenhouse.io/launchdarkly/jobs/8225662003</link>
+      <guid isPermaLink="false">greenhouse:launchdarkly:8225662003</guid>
+      <pubDate>Mon, 07 Dec 2026 17:01:37 GMT</pubDate>
+      <category>Finance</category>
+      <description>LaunchDarkly · Remote - US · Finance</description>
     </item>
     <item>
       <title>Account Executive at Dropbox</title>
@@ -368,12 +680,36 @@
       <description>Hex · Remote - US · USD 250,000–316,000 per year · Sales</description>
     </item>
     <item>
+      <title>Global Alliance Director at Pigment</title>
+      <link>https://jobs.lever.co/pigment/f7b62ce0-5b6e-4c88-b535-50da4cc96ff3</link>
+      <guid isPermaLink="false">lever:pigment:f7b62ce0-5b6e-4c88-b535-50da4cc96ff3</guid>
+      <pubDate>Mon, 07 Dec 2026 16:39:56 GMT</pubDate>
+      <category>Finance</category>
+      <description>Pigment · Remote (Austin, Texas) · USD 240,000–300,000 per year · Finance</description>
+    </item>
+    <item>
       <title>Customer Support Engineer at Owkin</title>
       <link>https://jobs.ashbyhq.com/owkin/44e6fc3e-513c-455c-b5f3-cc88fc565c02</link>
       <guid isPermaLink="false">ashby:owkin:44e6fc3e-513c-455c-b5f3-cc88fc565c02</guid>
       <pubDate>Mon, 07 Dec 2026 16:37:24 GMT</pubDate>
       <category>Customer success</category>
       <description>Owkin · Remote (United States) · Customer success</description>
+    </item>
+    <item>
+      <title>Senior Counsel at Branch</title>
+      <link>https://job-boards.greenhouse.io/branch/jobs/8225869003</link>
+      <guid isPermaLink="false">greenhouse:branch:8225869003</guid>
+      <pubDate>Mon, 07 Dec 2026 16:31:09 GMT</pubDate>
+      <category>Legal</category>
+      <description>Branch · Remote, US · Legal</description>
+    </item>
+    <item>
+      <title>GRC Analyst at Tines</title>
+      <link>https://job-boards.greenhouse.io/tines/jobs/6281459004</link>
+      <guid isPermaLink="false">greenhouse:tines:6281459004</guid>
+      <pubDate>Mon, 07 Dec 2026 16:19:00 GMT</pubDate>
+      <category>Operations</category>
+      <description>Tines · United States (Remote) · Operations</description>
     </item>
     <item>
       <title>Associate, Risk Adjustment Auditor at Oscar Health</title>
@@ -384,12 +720,28 @@
       <description>Oscar Health · Remote · Finance</description>
     </item>
     <item>
+      <title>Information Security Engineer II at Payscale</title>
+      <link>https://jobs.ashbyhq.com/Payscale/2fffaa19-1fe0-4572-afca-f7606dfeeeb7</link>
+      <guid isPermaLink="false">ashby:payscale:2fffaa19-1fe0-4572-afca-f7606dfeeeb7</guid>
+      <pubDate>Mon, 07 Dec 2026 15:48:59 GMT</pubDate>
+      <category>IT &amp; security</category>
+      <description>Payscale · Remote-United States · USD 95,440–119,300 per year · IT &amp; security</description>
+    </item>
+    <item>
       <title>Field Sales Representative (California, Central Coast) at Equip Health</title>
       <link>https://jobs.ashbyhq.com/equip/3330d1cd-a815-4af7-9e00-8c7dd8e24e19</link>
       <guid isPermaLink="false">ashby:equip:3330d1cd-a815-4af7-9e00-8c7dd8e24e19</guid>
       <pubDate>Mon, 07 Dec 2026 15:48:03 GMT</pubDate>
       <category>Sales</category>
       <description>Equip Health · Remote - USA · USD 105,000 per year · Sales</description>
+    </item>
+    <item>
+      <title>Account Manager II - Mid Market at Payscale</title>
+      <link>https://jobs.ashbyhq.com/Payscale/a8700eb1-34d5-4e6f-99f0-3797c00ec607</link>
+      <guid isPermaLink="false">ashby:payscale:a8700eb1-34d5-4e6f-99f0-3797c00ec607</guid>
+      <pubDate>Mon, 07 Dec 2026 15:47:26 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Payscale · Remote-United States · USD 75,000 per year · Customer success</description>
     </item>
     <item>
       <title>Renewals Manager at Astronomer</title>
@@ -416,6 +768,14 @@
       <description>Databricks · Remote - Ohio · USD 311,600–428,450 per year · Sales</description>
     </item>
     <item>
+      <title>Director, Corporate Communications at Iterable</title>
+      <link>https://jobs.ashbyhq.com/iterable/29908736-e6fd-4bc0-b0e6-77538e36cbf3</link>
+      <guid isPermaLink="false">ashby:iterable:29908736-e6fd-4bc0-b0e6-77538e36cbf3</guid>
+      <pubDate>Mon, 07 Dec 2026 15:34:05 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Iterable · REMOTE - US · USD 185,000–244,000 per year · Marketing</description>
+    </item>
+    <item>
       <title>Sales Manager, Provider Growth at Headway</title>
       <link>https://jobs.ashbyhq.com/headway/879d7a26-39ef-4b6f-9f92-2f38e29f4850</link>
       <guid isPermaLink="false">ashby:headway:879d7a26-39ef-4b6f-9f92-2f38e29f4850</guid>
@@ -430,6 +790,22 @@
       <pubDate>Mon, 07 Dec 2026 15:03:14 GMT</pubDate>
       <category>Operations</category>
       <description>Coinbase · Remote - Singapore · SGD 86,165–90,700 per year · Operations</description>
+    </item>
+    <item>
+      <title>Geotechnical Engineer, Data Center Development at OpenAI</title>
+      <link>https://jobs.ashbyhq.com/openai/a10e9a97-90e5-4dc0-8c0e-17e1cfbeb6f9</link>
+      <guid isPermaLink="false">ashby:openai:a10e9a97-90e5-4dc0-8c0e-17e1cfbeb6f9</guid>
+      <pubDate>Mon, 07 Dec 2026 15:03:09 GMT</pubDate>
+      <category>Data</category>
+      <description>OpenAI · US - Remote · USD 257,000–285,000 per year · Data</description>
+    </item>
+    <item>
+      <title>Controls Engineer, Power Generation &amp; Microgrid at OpenAI</title>
+      <link>https://jobs.ashbyhq.com/openai/13aea5c2-b971-48a7-8e8a-c105afd6c2ef</link>
+      <guid isPermaLink="false">ashby:openai:13aea5c2-b971-48a7-8e8a-c105afd6c2ef</guid>
+      <pubDate>Mon, 07 Dec 2026 15:02:42 GMT</pubDate>
+      <category>Software</category>
+      <description>OpenAI · US - Remote · USD 257,000–285,000 per year · Software</description>
     </item>
     <item>
       <title>Senior Software Engineer - Platform InfraSec | Canada | Remote at Grafana Labs</title>
@@ -454,6 +830,14 @@
       <pubDate>Mon, 07 Dec 2026 14:54:10 GMT</pubDate>
       <category>Software</category>
       <description>Grafana Labs · United States (Remote) · Software</description>
+    </item>
+    <item>
+      <title>Creative Producer at Pendo</title>
+      <link>https://job-boards.greenhouse.io/pendo/jobs/8960775002</link>
+      <guid isPermaLink="false">greenhouse:pendo:8960775002</guid>
+      <pubDate>Mon, 07 Dec 2026 14:48:16 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Pendo · Raleigh, NC / New York, NY / Remote · Marketing</description>
     </item>
     <item>
       <title>Senior AI Solutions Engineer at Oyster</title>
@@ -486,6 +870,14 @@
       <pubDate>Mon, 07 Dec 2026 14:00:50 GMT</pubDate>
       <category>Customer success</category>
       <description>Found · Remote · Customer success</description>
+    </item>
+    <item>
+      <title>Demand Generation Manager - Product Campaigns &amp; ABM at Motive</title>
+      <link>https://job-boards.greenhouse.io/gomotive/jobs/8758185002</link>
+      <guid isPermaLink="false">greenhouse:gomotive:8758185002</guid>
+      <pubDate>Mon, 07 Dec 2026 13:53:19 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Motive · United States - Remote · USD 89,000–111,000 per year · Marketing</description>
     </item>
     <item>
       <title>Senior Solutions Architect I, Pre-Sales at Planet Labs</title>
@@ -528,6 +920,30 @@
       <description>Canonical · Remote (Home based - EMEA) · Finance</description>
     </item>
     <item>
+      <title>Partner Success Manager at Five9</title>
+      <link>https://www.five9.com/about/careers/job-detail?gh_jid=6281639004</link>
+      <guid isPermaLink="false">greenhouse:five9:6281639004</guid>
+      <pubDate>Mon, 07 Dec 2026 10:39:21 GMT</pubDate>
+      <category>Software</category>
+      <description>Five9 · Germany (Remote) · Software</description>
+    </item>
+    <item>
+      <title>Office Experience Coordinator - Distributed Offices at Anthropic</title>
+      <link>https://job-boards.greenhouse.io/anthropic/jobs/5498169008</link>
+      <guid isPermaLink="false">greenhouse:anthropic:5498169008</guid>
+      <pubDate>Mon, 07 Dec 2026 10:03:21 GMT</pubDate>
+      <category>Operations</category>
+      <description>Anthropic · Remote (Dublin, IE) · Operations</description>
+    </item>
+    <item>
+      <title>Office Experience Coordinator - Distributed Offices at Anthropic</title>
+      <link>https://job-boards.greenhouse.io/anthropic/jobs/5498173008</link>
+      <guid isPermaLink="false">greenhouse:anthropic:5498173008</guid>
+      <pubDate>Mon, 07 Dec 2026 09:57:37 GMT</pubDate>
+      <category>Operations</category>
+      <description>Anthropic · Remote (London, UK) · Operations</description>
+    </item>
+    <item>
       <title>Payroll Specialist (France) at Oyster</title>
       <link>https://jobs.ashbyhq.com/oyster/6aac1272-c8a4-49d2-b390-b31e5e6985b2</link>
       <guid isPermaLink="false">ashby:oyster:6aac1272-c8a4-49d2-b390-b31e5e6985b2</guid>
@@ -552,6 +968,14 @@
       <description>Oyster · Remote (Ireland) · Sales</description>
     </item>
     <item>
+      <title>Strategic Account Director - São Paulo at Decagon</title>
+      <link>https://jobs.ashbyhq.com/decagon/3c2c018f-5f77-49fc-b7cf-b88b0ad60f2e</link>
+      <guid isPermaLink="false">ashby:decagon:3c2c018f-5f77-49fc-b7cf-b88b0ad60f2e</guid>
+      <pubDate>Mon, 07 Dec 2026 06:28:38 GMT</pubDate>
+      <category>Sales</category>
+      <description>Decagon · Remote · BRL 1,036,000–1,400,000 per year · Sales</description>
+    </item>
+    <item>
       <title>Senior Customer Success Architect at Amplitude</title>
       <link>https://jobs.ashbyhq.com/amplitude/e2ba3428-c5d6-4366-8cb3-da53f9d52036</link>
       <guid isPermaLink="false">ashby:amplitude:e2ba3428-c5d6-4366-8cb3-da53f9d52036</guid>
@@ -574,6 +998,14 @@
       <pubDate>Sun, 06 Dec 2026 18:35:00 GMT</pubDate>
       <category>Marketing</category>
       <description>Gorgias · Remote (London) · GBP 50,720–56,059 per year · Marketing</description>
+    </item>
+    <item>
+      <title>Financial Operations: Invoicing Specialist I at Loadsmart</title>
+      <link>https://jobs.lever.co/loadsmart/ba724cbb-4bfc-4675-9b23-f7b49619e148</link>
+      <guid isPermaLink="false">lever:loadsmart:ba724cbb-4bfc-4675-9b23-f7b49619e148</guid>
+      <pubDate>Sun, 06 Dec 2026 17:27:28 GMT</pubDate>
+      <category>Finance</category>
+      <description>Loadsmart · Philippines / Remote · Finance</description>
     </item>
     <item>
       <title>Sr. Clinical Operations Manager at Rula Health</title>
@@ -608,12 +1040,28 @@
       <description>Gainsight · MEX - Remote · Customer success</description>
     </item>
     <item>
+      <title>Account Executive, Commercial (Pacific Time Zone) at Airwallex</title>
+      <link>https://jobs.ashbyhq.com/airwallex/696011fb-e887-4e3e-beb8-bd17aea0986e</link>
+      <guid isPermaLink="false">ashby:airwallex:696011fb-e887-4e3e-beb8-bd17aea0986e</guid>
+      <pubDate>Sat, 05 Dec 2026 04:03:13 GMT</pubDate>
+      <category>Sales</category>
+      <description>Airwallex · US - Remote · USD 146,000–182,000 per year · Sales</description>
+    </item>
+    <item>
       <title>Principal Product Manager - ClickStack at ClickHouse</title>
       <link>https://jobs.ashbyhq.com/clickhouse/399ca6d5-9a30-40f7-ba58-7a712bb17831</link>
       <guid isPermaLink="false">ashby:clickhouse:399ca6d5-9a30-40f7-ba58-7a712bb17831</guid>
       <pubDate>Sat, 05 Dec 2026 01:48:38 GMT</pubDate>
       <category>Product</category>
       <description>ClickHouse · Remote (United States) · USD 190,000–265,000 per year · Product</description>
+    </item>
+    <item>
+      <title>Director, Capability Accelerator Growth &amp; Solutions at InStride</title>
+      <link>https://job-boards.greenhouse.io/instride/jobs/5316638007</link>
+      <guid isPermaLink="false">greenhouse:instride:5316638007</guid>
+      <pubDate>Sat, 05 Dec 2026 00:55:30 GMT</pubDate>
+      <category>Marketing</category>
+      <description>InStride · Remote · Marketing</description>
     </item>
     <item>
       <title>Senior / Staff Product Designer at Linear</title>
@@ -662,6 +1110,14 @@
       <pubDate>Fri, 04 Dec 2026 23:08:55 GMT</pubDate>
       <category>Finance</category>
       <description>Doximity · San Francisco, CA or Remote (U.S.) · Finance</description>
+    </item>
+    <item>
+      <title>Strategic Account Executive - Chicago at Tines</title>
+      <link>https://job-boards.greenhouse.io/tines/jobs/6281379004</link>
+      <guid isPermaLink="false">greenhouse:tines:6281379004</guid>
+      <pubDate>Fri, 04 Dec 2026 22:58:48 GMT</pubDate>
+      <category>Sales</category>
+      <description>Tines · United States - Central (Remote) · Sales</description>
     </item>
     <item>
       <title>Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff) at GitLab</title>
@@ -728,12 +1184,36 @@
       <description>GitLab · Remote, United Kingdom · Software</description>
     </item>
     <item>
+      <title>Senior Product Manager (PayAdmin) at Branch</title>
+      <link>https://job-boards.greenhouse.io/branch/jobs/8225841003</link>
+      <guid isPermaLink="false">greenhouse:branch:8225841003</guid>
+      <pubDate>Fri, 04 Dec 2026 21:43:43 GMT</pubDate>
+      <category>Product</category>
+      <description>Branch · Remote, US · Product</description>
+    </item>
+    <item>
+      <title>Senior Product Manager (Tax) at Branch</title>
+      <link>https://job-boards.greenhouse.io/branch/jobs/8225846003</link>
+      <guid isPermaLink="false">greenhouse:branch:8225846003</guid>
+      <pubDate>Fri, 04 Dec 2026 21:42:47 GMT</pubDate>
+      <category>Product</category>
+      <description>Branch · Remote, US · Product</description>
+    </item>
+    <item>
       <title>Executive Partnerships &amp; Commercial Development Lead at Commure</title>
       <link>https://jobs.ashbyhq.com/Commure/6a6ec95e-1fc3-43cd-bbd8-483e5b9441fd</link>
       <guid isPermaLink="false">ashby:commure:6a6ec95e-1fc3-43cd-bbd8-483e5b9441fd</guid>
       <pubDate>Fri, 04 Dec 2026 21:39:42 GMT</pubDate>
       <category>Sales</category>
       <description>Commure · Remote (United States) · USD 150,000 per year · Sales</description>
+    </item>
+    <item>
+      <title>IT Support Specialist at Carrot</title>
+      <link>https://job-boards.greenhouse.io/carrotfertility/jobs/6279015004</link>
+      <guid isPermaLink="false">greenhouse:carrotfertility:6279015004</guid>
+      <pubDate>Fri, 04 Dec 2026 21:11:52 GMT</pubDate>
+      <category>IT &amp; security</category>
+      <description>Carrot · Remote · IT &amp; security</description>
     </item>
     <item>
       <title>Counsel, Institutional at Coinbase</title>
@@ -760,6 +1240,14 @@
       <description>Mapbox · Remote (Mapbox UK) · Sales</description>
     </item>
     <item>
+      <title>Renewals Specialist - Remote at n8n</title>
+      <link>https://jobs.ashbyhq.com/n8n/4dc9d6a7-3e1a-414a-b4eb-936e12ea07a9</link>
+      <guid isPermaLink="false">ashby:n8n:4dc9d6a7-3e1a-414a-b4eb-936e12ea07a9</guid>
+      <pubDate>Fri, 04 Dec 2026 20:54:06 GMT</pubDate>
+      <category>Sales</category>
+      <description>n8n · Remote (Germany) · Sales</description>
+    </item>
+    <item>
       <title>Senior Market Operations Analyst at Voltus</title>
       <link>https://jobs.lever.co/voltus/4cb361d8-041e-48f1-b732-6db76dc1d6ab</link>
       <guid isPermaLink="false">lever:voltus:4cb361d8-041e-48f1-b732-6db76dc1d6ab</guid>
@@ -774,6 +1262,14 @@
       <pubDate>Fri, 04 Dec 2026 20:42:25 GMT</pubDate>
       <category>Marketing</category>
       <description>1Password · Remote (United States | Canada) · Marketing</description>
+    </item>
+    <item>
+      <title>Senior Analyst, Procurement (13-month Fixed Term Contract) at Wealthsimple</title>
+      <link>https://jobs.ashbyhq.com/wealthsimple/6de812f1-5f7b-46dd-b2af-d1951979acfd</link>
+      <guid isPermaLink="false">ashby:wealthsimple:6de812f1-5f7b-46dd-b2af-d1951979acfd</guid>
+      <pubDate>Fri, 04 Dec 2026 20:17:19 GMT</pubDate>
+      <category>Operations</category>
+      <description>Wealthsimple · Remote (Canada) · CAD 93,600–117,000 per year · Operations</description>
     </item>
     <item>
       <title>Compliance Lead at Headway</title>
@@ -792,6 +1288,38 @@
       <description>Rula Health · Remote - United States · USD 180,000–221,000 per year · Operations</description>
     </item>
     <item>
+      <title>Low-touch Customer Success Manager (DACH) - Remote at n8n</title>
+      <link>https://jobs.ashbyhq.com/n8n/79ed339f-6e3f-4db3-a205-6c2cdbda9a62</link>
+      <guid isPermaLink="false">ashby:n8n:79ed339f-6e3f-4db3-a205-6c2cdbda9a62</guid>
+      <pubDate>Fri, 04 Dec 2026 20:10:55 GMT</pubDate>
+      <category>Customer success</category>
+      <description>n8n · Remote (Germany) · Customer success</description>
+    </item>
+    <item>
+      <title>Senior Financial Analyst, Product &amp; Technology at Cohere</title>
+      <link>https://jobs.ashbyhq.com/cohere/cf424011-c37e-4477-b19c-65dcfb416054</link>
+      <guid isPermaLink="false">ashby:cohere:cf424011-c37e-4477-b19c-65dcfb416054</guid>
+      <pubDate>Fri, 04 Dec 2026 20:07:15 GMT</pubDate>
+      <category>Finance</category>
+      <description>Cohere · Remote (United States) · USD 95,000–145,000 per year · Finance</description>
+    </item>
+    <item>
+      <title>Head of Global Campaigns at Asana</title>
+      <link>https://www.asana.com/jobs/apply/8447897?gh_jid=8447897</link>
+      <guid isPermaLink="false">greenhouse:asana:8447897</guid>
+      <pubDate>Fri, 04 Dec 2026 20:01:43 GMT</pubDate>
+      <category>Software</category>
+      <description>Asana · Remote · Software</description>
+    </item>
+    <item>
+      <title>Enterprise Account Executive at Asana</title>
+      <link>https://www.asana.com/jobs/apply/8418174?gh_jid=8418174</link>
+      <guid isPermaLink="false">greenhouse:asana:8418174</guid>
+      <pubDate>Fri, 04 Dec 2026 19:58:52 GMT</pubDate>
+      <category>Sales</category>
+      <description>Asana · US CA - Remote · Sales</description>
+    </item>
+    <item>
       <title>GTM Enablement Lead at Affirm</title>
       <link>https://job-boards.greenhouse.io/affirm/jobs/8222343003</link>
       <guid isPermaLink="false">greenhouse:affirm:8222343003</guid>
@@ -808,6 +1336,22 @@
       <description>Tailscale · Remote (Canada) · USD 74,000–109,000 per year · People &amp; HR</description>
     </item>
     <item>
+      <title>Product Lead, Authorization Boost at Stripe</title>
+      <link>https://stripe.com/jobs/search?gh_jid=8447249</link>
+      <guid isPermaLink="false">greenhouse:stripe:8447249</guid>
+      <pubDate>Fri, 04 Dec 2026 19:44:20 GMT</pubDate>
+      <category>Product</category>
+      <description>Stripe · New York, Seattle, San Francisco, US - Remote · Product</description>
+    </item>
+    <item>
+      <title>Senior Customer Engineer, Denver/Las Vegas/Utah at Cloudflare</title>
+      <link>https://boards.greenhouse.io/cloudflare/jobs/8446858?gh_jid=8446858</link>
+      <guid isPermaLink="false">greenhouse:cloudflare:8446858</guid>
+      <pubDate>Fri, 04 Dec 2026 19:37:31 GMT</pubDate>
+      <category>Software</category>
+      <description>Cloudflare · Distributed · Software</description>
+    </item>
+    <item>
       <title>Sr. Customer Success Manager at Twilio</title>
       <link>https://job-boards.greenhouse.io/twilio/jobs/8447684</link>
       <guid isPermaLink="false">greenhouse:twilio:8447684</guid>
@@ -822,6 +1366,14 @@
       <pubDate>Fri, 04 Dec 2026 19:31:02 GMT</pubDate>
       <category>People &amp; HR</category>
       <description>Tailscale · Remote (Canada) · CAD 131,320–186,260 per year · People &amp; HR</description>
+    </item>
+    <item>
+      <title>Senior Customer Success Manager - EMEA (Remote) at n8n</title>
+      <link>https://jobs.ashbyhq.com/n8n/f46b6270-0fe9-410e-a52f-da82753ff719</link>
+      <guid isPermaLink="false">ashby:n8n:f46b6270-0fe9-410e-a52f-da82753ff719</guid>
+      <pubDate>Fri, 04 Dec 2026 19:30:09 GMT</pubDate>
+      <category>Customer success</category>
+      <description>n8n · Remote (Germany) · Customer success</description>
     </item>
     <item>
       <title>Senior Compensation Analyst at Tailscale</title>
@@ -864,12 +1416,36 @@
       <description>Commure · Remote (United States) · USD 80,000–95,000 per year · Customer success</description>
     </item>
     <item>
+      <title>Principal Software Engineer (Applied AI) at ZoomInfo</title>
+      <link>https://www.zoominfo.com/careers?gh_jid=8963296002</link>
+      <guid isPermaLink="false">greenhouse:zoominfo:8963296002</guid>
+      <pubDate>Fri, 04 Dec 2026 19:05:59 GMT</pubDate>
+      <category>Software</category>
+      <description>ZoomInfo · Remote-US-WA · Software</description>
+    </item>
+    <item>
       <title>Solution Architect, Schoolytics by EveryDay Labs at Newsela</title>
       <link>https://job-boards.greenhouse.io/newsela/jobs/8447602</link>
       <guid isPermaLink="false">greenhouse:newsela:8447602</guid>
       <pubDate>Fri, 04 Dec 2026 18:57:57 GMT</pubDate>
       <category>Sales</category>
       <description>Newsela · Remote - US · USD 120,000–127,000 per year · Sales</description>
+    </item>
+    <item>
+      <title>Regional Manager, Sales Engineering - Key Accounts (Central) at Datadog</title>
+      <link>https://careers.datadoghq.com/detail/8443249/?gh_jid=8443249</link>
+      <guid isPermaLink="false">greenhouse:datadog:8443249</guid>
+      <pubDate>Fri, 04 Dec 2026 18:57:37 GMT</pubDate>
+      <category>Sales</category>
+      <description>Datadog · Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote · Sales</description>
+    </item>
+    <item>
+      <title>Senior Sales Engineer - Key Accounts at Datadog</title>
+      <link>https://careers.datadoghq.com/detail/8443242/?gh_jid=8443242</link>
+      <guid isPermaLink="false">greenhouse:datadog:8443242</guid>
+      <pubDate>Fri, 04 Dec 2026 18:57:17 GMT</pubDate>
+      <category>Sales</category>
+      <description>Datadog · Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote · Sales</description>
     </item>
     <item>
       <title>Customer Engineering Lead, Commercial at Hex</title>
@@ -880,6 +1456,22 @@
       <description>Hex · Remote - US · USD 166,000–230,000 per year · Software</description>
     </item>
     <item>
+      <title>Compliance Lead at Pinterest</title>
+      <link>https://www.pinterestcareers.com/jobs/?gh_jid=8414366</link>
+      <guid isPermaLink="false">greenhouse:pinterest:8414366</guid>
+      <pubDate>Fri, 04 Dec 2026 18:53:59 GMT</pubDate>
+      <category>Legal</category>
+      <description>Pinterest · San Francisco, CA, US; Remote, US · USD 120,321–247,718 per year · Legal</description>
+    </item>
+    <item>
+      <title>Senior Manager, Investor Relations at Wealthsimple</title>
+      <link>https://jobs.ashbyhq.com/wealthsimple/16932a79-ab82-4b86-9c81-84a5b7300568</link>
+      <guid isPermaLink="false">ashby:wealthsimple:16932a79-ab82-4b86-9c81-84a5b7300568</guid>
+      <pubDate>Fri, 04 Dec 2026 18:48:28 GMT</pubDate>
+      <category>Finance</category>
+      <description>Wealthsimple · Remote (Canada) · CAD 152,000–190,000 per year · Finance</description>
+    </item>
+    <item>
       <title>Engineering Manager, Privileged Access Management (PAM)  - India at JumpCloud</title>
       <link>https://jobs.lever.co/jumpcloud/828ca670-fdab-4b79-91ef-8995db298a19</link>
       <guid isPermaLink="false">lever:jumpcloud:828ca670-fdab-4b79-91ef-8995db298a19</guid>
@@ -888,12 +1480,36 @@
       <description>JumpCloud · Bangalore, India - Remote · Software</description>
     </item>
     <item>
+      <title>Global IT Cloud Systems Manager at G-P (Globalization Partners)</title>
+      <link>https://job-boards.greenhouse.io/globalizationpartners/jobs/8222183003</link>
+      <guid isPermaLink="false">greenhouse:globalizationpartners:8222183003</guid>
+      <pubDate>Fri, 04 Dec 2026 18:35:48 GMT</pubDate>
+      <category>People &amp; HR</category>
+      <description>G-P (Globalization Partners) · United States (Remote-First) · People &amp; HR</description>
+    </item>
+    <item>
+      <title>Strategic Customer Success Manager (DACH) - Remote at n8n</title>
+      <link>https://jobs.ashbyhq.com/n8n/40093b9a-979c-478a-b5b2-dda3860f4b9a</link>
+      <guid isPermaLink="false">ashby:n8n:40093b9a-979c-478a-b5b2-dda3860f4b9a</guid>
+      <pubDate>Fri, 04 Dec 2026 18:34:58 GMT</pubDate>
+      <category>Customer success</category>
+      <description>n8n · Remote (Germany) · Customer success</description>
+    </item>
+    <item>
       <title>Customer Engineering Lead, Enterprise at Hex</title>
       <link>https://jobs.ashbyhq.com/hex/42ef0c8c-6ba4-4510-9e65-dc624f78044d</link>
       <guid isPermaLink="false">ashby:hex:42ef0c8c-6ba4-4510-9e65-dc624f78044d</guid>
       <pubDate>Fri, 04 Dec 2026 18:24:23 GMT</pubDate>
       <category>Software</category>
       <description>Hex · Remote - US · USD 204,000–256,000 per year · Software</description>
+    </item>
+    <item>
+      <title>Account Executive at Vestwell</title>
+      <link>https://job-boards.greenhouse.io/vestwell/jobs/8225680003</link>
+      <guid isPermaLink="false">greenhouse:vestwell:8225680003</guid>
+      <pubDate>Fri, 04 Dec 2026 18:18:45 GMT</pubDate>
+      <category>Sales</category>
+      <description>Vestwell · New York, NY | Austin, TX | Remote · Sales</description>
     </item>
     <item>
       <title>Fully Licensed Therapist- Remote (Pennsylvania) at Equip Health</title>
@@ -912,12 +1528,28 @@
       <description>Twilio · Remote - US · Design</description>
     </item>
     <item>
+      <title>People Process Optimization Specialist at Stripe</title>
+      <link>https://stripe.com/jobs/search?gh_jid=8386608</link>
+      <guid isPermaLink="false">greenhouse:stripe:8386608</guid>
+      <pubDate>Fri, 04 Dec 2026 17:55:46 GMT</pubDate>
+      <category>People &amp; HR</category>
+      <description>Stripe · US-Remote; US-Chicago; US-Illinois; CA-Remote; CA-Toronto · People &amp; HR</description>
+    </item>
+    <item>
       <title>Head of National Accounts, Enterprise Sales at Commure</title>
       <link>https://jobs.ashbyhq.com/Commure/a8b0bfa6-838e-45ee-a048-5bcbcea43f8e</link>
       <guid isPermaLink="false">ashby:commure:a8b0bfa6-838e-45ee-a048-5bcbcea43f8e</guid>
       <pubDate>Fri, 04 Dec 2026 17:49:27 GMT</pubDate>
       <category>Sales</category>
       <description>Commure · Remote (United States) · USD 250,000 per year · Sales</description>
+    </item>
+    <item>
+      <title>Key Accounts Director at Okta</title>
+      <link>https://www.okta.com/company/careers/opportunity/8292718?gh_jid=8292718</link>
+      <guid isPermaLink="false">greenhouse:okta:8292718</guid>
+      <pubDate>Fri, 04 Dec 2026 17:48:23 GMT</pubDate>
+      <category>Software</category>
+      <description>Okta · Michigan Remote · Software</description>
     </item>
     <item>
       <title>Contractor: Customer Support Representative (Philippines, US hours) at Newsela</title>
@@ -944,12 +1576,36 @@
       <description>Grafana Labs · Germany (Remote) · People &amp; HR</description>
     </item>
     <item>
+      <title>IT Systems Engineer at Thumbtack</title>
+      <link>https://jobs.ashbyhq.com/thumbtack/d76c08fc-b3c7-4243-8510-2bdbf15a69fa</link>
+      <guid isPermaLink="false">ashby:thumbtack:d76c08fc-b3c7-4243-8510-2bdbf15a69fa</guid>
+      <pubDate>Fri, 04 Dec 2026 17:37:08 GMT</pubDate>
+      <category>Software</category>
+      <description>Thumbtack · Remote, Ontario; Remote, British Columbia · Software</description>
+    </item>
+    <item>
+      <title>AI Builder at Wellhub</title>
+      <link>https://job-boards.greenhouse.io/gympass/jobs/8944998002</link>
+      <guid isPermaLink="false">greenhouse:gympass:8944998002</guid>
+      <pubDate>Fri, 04 Dec 2026 17:22:12 GMT</pubDate>
+      <category>Software</category>
+      <description>Wellhub · Brazil (Remote) · Software</description>
+    </item>
+    <item>
       <title>Patient Billing Support Specialist at Midi Health</title>
       <link>https://job-boards.greenhouse.io/midihealth/jobs/4754329005</link>
       <guid isPermaLink="false">greenhouse:midihealth:4754329005</guid>
       <pubDate>Fri, 04 Dec 2026 17:19:48 GMT</pubDate>
       <category>Healthcare</category>
       <description>Midi Health · Remote · Healthcare</description>
+    </item>
+    <item>
+      <title>Senior Technical Support Engineer(Singapore; 12pm-9pm shift) at Semgrep</title>
+      <link>https://jobs.ashbyhq.com/semgrep/24668903-d414-42b8-880f-26c94e93b6ca</link>
+      <guid isPermaLink="false">ashby:semgrep:24668903-d414-42b8-880f-26c94e93b6ca</guid>
+      <pubDate>Fri, 04 Dec 2026 17:08:29 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Semgrep · Remote - International · Customer success</description>
     </item>
     <item>
       <title>Compliance Program Manager at Dropbox</title>
@@ -974,6 +1630,14 @@
       <pubDate>Fri, 04 Dec 2026 16:57:50 GMT</pubDate>
       <category>Software</category>
       <description>EnergyHub · Remote - United States · USD 200,000–240,000 per year · Software</description>
+    </item>
+    <item>
+      <title>Strategic Customer Success Manager (East Coast) at n8n</title>
+      <link>https://jobs.ashbyhq.com/n8n/1cd5e2ed-548c-4343-99ae-b97aa5b7f15f</link>
+      <guid isPermaLink="false">ashby:n8n:1cd5e2ed-548c-4343-99ae-b97aa5b7f15f</guid>
+      <pubDate>Fri, 04 Dec 2026 16:52:30 GMT</pubDate>
+      <category>Customer success</category>
+      <description>n8n · Remote (New York, United States) · Customer success</description>
     </item>
     <item>
       <title>Staff Software Engineer, Full Stack (App Experience) at Affirm</title>
@@ -1040,6 +1704,14 @@
       <description>Mozilla · Remote US · USD 137,000–183,000 per year · Software</description>
     </item>
     <item>
+      <title>Senior Technical Support Engineer - Czechia (Midnight to 9 AM working hours) at Outreach</title>
+      <link>https://jobs.lever.co/outreach/dbdbe0ec-5aa7-4942-b296-47d91c31a8a7</link>
+      <guid isPermaLink="false">lever:outreach:dbdbe0ec-5aa7-4942-b296-47d91c31a8a7</guid>
+      <pubDate>Fri, 04 Dec 2026 16:26:44 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Outreach · Remote (Prague) · Customer success</description>
+    </item>
+    <item>
       <title>Financial Crime Operations Manager, Anti-Money Laundering at Monzo</title>
       <link>https://job-boards.greenhouse.io/monzo/jobs/8446471</link>
       <guid isPermaLink="false">greenhouse:monzo:8446471</guid>
@@ -1062,6 +1734,14 @@
       <pubDate>Fri, 04 Dec 2026 16:19:14 GMT</pubDate>
       <category>People &amp; HR</category>
       <description>Grafana Labs · United Kingdom (Remote) · People &amp; HR</description>
+    </item>
+    <item>
+      <title>Regional Vice President, Sales, Nordics at Wiz</title>
+      <link>https://www.wiz.io/careers/job/4733594006/:title?gh_jid=4733594006</link>
+      <guid isPermaLink="false">greenhouse:wizinc:4733594006</guid>
+      <pubDate>Fri, 04 Dec 2026 16:18:05 GMT</pubDate>
+      <category>Sales</category>
+      <description>Wiz · Remote - Denmark · Sales</description>
     </item>
     <item>
       <title>Product Marketing Manager, Technical at Vanta</title>
@@ -1168,6 +1848,14 @@
       <description>Talkspace · Remote · Healthcare</description>
     </item>
     <item>
+      <title>Technical Consultant at 360Learning</title>
+      <link>https://jobs.lever.co/360learning/167a10ac-fa11-4ab2-8ae8-1d96f31adc88</link>
+      <guid isPermaLink="false">lever:360learning:167a10ac-fa11-4ab2-8ae8-1d96f31adc88</guid>
+      <pubDate>Fri, 04 Dec 2026 14:57:43 GMT</pubDate>
+      <category>Customer success</category>
+      <description>360Learning · Canada, Remote · Customer success</description>
+    </item>
+    <item>
       <title>Senior Credentialing Specialist at CertifyOS</title>
       <link>https://jobs.ashbyhq.com/certifyos/592c5565-6e04-4a54-83ea-e4dc14e9c5d9</link>
       <guid isPermaLink="false">ashby:certifyos:592c5565-6e04-4a54-83ea-e4dc14e9c5d9</guid>
@@ -1184,12 +1872,28 @@
       <description>Supabase · Remote, APAC · Software</description>
     </item>
     <item>
+      <title>Strategic Account Executive at Iterable</title>
+      <link>https://jobs.ashbyhq.com/iterable/1e52a0c5-4d25-48a5-b3a6-01e57d379703</link>
+      <guid isPermaLink="false">ashby:iterable:1e52a0c5-4d25-48a5-b3a6-01e57d379703</guid>
+      <pubDate>Fri, 04 Dec 2026 14:50:57 GMT</pubDate>
+      <category>Sales</category>
+      <description>Iterable · REMOTE - US · USD 336,000–420,000 per year · Sales</description>
+    </item>
+    <item>
       <title>Senior Client Account Manager App Dev, APAC at Reddit</title>
       <link>https://job-boards.greenhouse.io/reddit/jobs/8446492</link>
       <guid isPermaLink="false">greenhouse:reddit:8446492</guid>
       <pubDate>Fri, 04 Dec 2026 14:48:44 GMT</pubDate>
       <category>Customer success</category>
       <description>Reddit · Remote - Singapore · Customer success</description>
+    </item>
+    <item>
+      <title>Account Executive at Iterable</title>
+      <link>https://jobs.ashbyhq.com/iterable/6af56f2b-5813-4ac7-8022-7dcb645a5c45</link>
+      <guid isPermaLink="false">ashby:iterable:6af56f2b-5813-4ac7-8022-7dcb645a5c45</guid>
+      <pubDate>Fri, 04 Dec 2026 14:48:26 GMT</pubDate>
+      <category>Sales</category>
+      <description>Iterable · REMOTE - US · USD 221,000–285,000 per year · Sales</description>
     </item>
     <item>
       <title>Senior Client Partner App Dev, APAC at Reddit</title>
@@ -1240,6 +1944,14 @@
       <description>Paddle · Remote (UK) · Operations</description>
     </item>
     <item>
+      <title>Account Executive - Brazil - Mid Market at ElevenLabs</title>
+      <link>https://jobs.ashbyhq.com/ElevenLabs/a58cd00b-3bc3-4c2b-a1ee-cf6c36068a77</link>
+      <guid isPermaLink="false">ashby:elevenlabs:a58cd00b-3bc3-4c2b-a1ee-cf6c36068a77</guid>
+      <pubDate>Fri, 04 Dec 2026 14:19:20 GMT</pubDate>
+      <category>Sales</category>
+      <description>ElevenLabs · Remote (Brazil) · Sales</description>
+    </item>
+    <item>
       <title>Strategic Account Executive, Financial Services - US West at GitLab</title>
       <link>https://job-boards.greenhouse.io/gitlab/jobs/8965167002</link>
       <guid isPermaLink="false">greenhouse:gitlab:8965167002</guid>
@@ -1256,6 +1968,14 @@
       <description>Dropbox · Remote - US: All locations · USD 306,000–414,000 per year · Sales</description>
     </item>
     <item>
+      <title>Senior Partner Manager - Channels (Central EMEA) at Datadog</title>
+      <link>https://careers.datadoghq.com/detail/8437261/?gh_jid=8437261</link>
+      <guid isPermaLink="false">greenhouse:datadog:8437261</guid>
+      <pubDate>Fri, 04 Dec 2026 14:05:52 GMT</pubDate>
+      <category>Software</category>
+      <description>Datadog · Amsterdam, The Netherlands; Germany, Remote; Poland, Remote · Software</description>
+    </item>
+    <item>
       <title>Sr. Manager, International Government Programs at Tomorrow.io</title>
       <link>https://boards.greenhouse.io/tomorrow/jobs/8225415003?gh_jid=8225415003</link>
       <guid isPermaLink="false">greenhouse:tomorrow:8225415003</guid>
@@ -1270,6 +1990,38 @@
       <pubDate>Fri, 04 Dec 2026 13:54:23 GMT</pubDate>
       <category>Sales</category>
       <description>Grafana Labs · Germany (Remote) · Sales</description>
+    </item>
+    <item>
+      <title>Senior Product Manager, Clients &amp; Accounts at Wealthsimple</title>
+      <link>https://jobs.ashbyhq.com/wealthsimple/b6df1708-ebd6-4699-a31e-c6a1f346b0d1</link>
+      <guid isPermaLink="false">ashby:wealthsimple:b6df1708-ebd6-4699-a31e-c6a1f346b0d1</guid>
+      <pubDate>Fri, 04 Dec 2026 13:51:56 GMT</pubDate>
+      <category>Product</category>
+      <description>Wealthsimple · Remote (Canada) · CAD 154,000–193,000 per year · Product</description>
+    </item>
+    <item>
+      <title>Sales Development - ANZ at ElevenLabs</title>
+      <link>https://jobs.ashbyhq.com/ElevenLabs/aac94946-449f-4822-8299-2c0c19cf6a7d</link>
+      <guid isPermaLink="false">ashby:elevenlabs:aac94946-449f-4822-8299-2c0c19cf6a7d</guid>
+      <pubDate>Fri, 04 Dec 2026 13:48:22 GMT</pubDate>
+      <category>Sales</category>
+      <description>ElevenLabs · Remote (Australia) · Sales</description>
+    </item>
+    <item>
+      <title>Forward Deployed Engineer at Kong</title>
+      <link>https://jobs.ashbyhq.com/kong/2762e9d3-738b-41ad-a84e-c1471a334b68</link>
+      <guid isPermaLink="false">ashby:kong:2762e9d3-738b-41ad-a84e-c1471a334b68</guid>
+      <pubDate>Fri, 04 Dec 2026 13:33:35 GMT</pubDate>
+      <category>Software</category>
+      <description>Kong · Remote (England, United Kingdom) · Software</description>
+    </item>
+    <item>
+      <title>Forward Deployed Engineer at Kong</title>
+      <link>https://jobs.ashbyhq.com/kong/456324ef-164a-4698-be6d-d94ec1a90761</link>
+      <guid isPermaLink="false">ashby:kong:456324ef-164a-4698-be6d-d94ec1a90761</guid>
+      <pubDate>Fri, 04 Dec 2026 13:32:45 GMT</pubDate>
+      <category>Software</category>
+      <description>Kong · Remote (France) · Software</description>
     </item>
     <item>
       <title>Software Development Engineer (L2) at Twilio</title>
@@ -1320,6 +2072,14 @@
       <description>Affirm · Remote Spain · Software</description>
     </item>
     <item>
+      <title>Partner Success Associate at Five9</title>
+      <link>https://www.five9.com/about/careers/job-detail?gh_jid=6280593004</link>
+      <guid isPermaLink="false">greenhouse:five9:6280593004</guid>
+      <pubDate>Fri, 04 Dec 2026 12:07:38 GMT</pubDate>
+      <category>Software</category>
+      <description>Five9 · Colombia (Remote) · Software</description>
+    </item>
+    <item>
       <title>Senior Solutions Architect at GitLab</title>
       <link>https://job-boards.greenhouse.io/gitlab/jobs/8968272002</link>
       <guid isPermaLink="false">greenhouse:gitlab:8968272002</guid>
@@ -1336,12 +2096,68 @@
       <description>PostHog · Remote · People &amp; HR</description>
     </item>
     <item>
+      <title>Senior Account Executive, New Logo at Temporal</title>
+      <link>https://jobs.ashbyhq.com/temporal/03123815-8acd-4d4c-9e4e-e3c82f977f1e</link>
+      <guid isPermaLink="false">ashby:temporal:03123815-8acd-4d4c-9e4e-e3c82f977f1e</guid>
+      <pubDate>Fri, 04 Dec 2026 10:32:02 GMT</pubDate>
+      <category>Sales</category>
+      <description>Temporal · Remote (London, England) · GBP 140,000 per year · Sales</description>
+    </item>
+    <item>
       <title>VP Operations at ICEYE</title>
       <link>https://jobs.ashbyhq.com/iceye/d70b37ae-2d50-429d-97d5-6e791659da90</link>
       <guid isPermaLink="false">ashby:iceye:d70b37ae-2d50-429d-97d5-6e791659da90</guid>
       <pubDate>Fri, 04 Dec 2026 09:52:30 GMT</pubDate>
       <category>Operations</category>
       <description>ICEYE · Remote (Munich) · Operations</description>
+    </item>
+    <item>
+      <title>Sales Success Senior Specialist (B2B) at Thumbtack</title>
+      <link>https://jobs.ashbyhq.com/thumbtack/63d0b486-84f8-480a-9763-07b8e4b4d992</link>
+      <guid isPermaLink="false">ashby:thumbtack:63d0b486-84f8-480a-9763-07b8e4b4d992</guid>
+      <pubDate>Fri, 04 Dec 2026 09:45:08 GMT</pubDate>
+      <category>Sales</category>
+      <description>Thumbtack · Remote, Philippines · Sales</description>
+    </item>
+    <item>
+      <title>Community Lead &amp; Talent Acquisition Advisor - AMER at Ashby</title>
+      <link>https://jobs.ashbyhq.com/Ashby/43417a55-d261-4351-9841-7d15551a91b9</link>
+      <guid isPermaLink="false">ashby:ashby:43417a55-d261-4351-9841-7d15551a91b9</guid>
+      <pubDate>Fri, 04 Dec 2026 08:47:20 GMT</pubDate>
+      <category>People &amp; HR</category>
+      <description>Ashby · Remote - US · USD 145,000–186,000 per year · People &amp; HR</description>
+    </item>
+    <item>
+      <title>Community Lead &amp; Talent Acquisition Advisor - DACH at Ashby</title>
+      <link>https://jobs.ashbyhq.com/Ashby/1f7e3bd7-a3a6-4ead-ab68-f126084868e3</link>
+      <guid isPermaLink="false">ashby:ashby:1f7e3bd7-a3a6-4ead-ab68-f126084868e3</guid>
+      <pubDate>Fri, 04 Dec 2026 08:47:00 GMT</pubDate>
+      <category>People &amp; HR</category>
+      <description>Ashby · Remote - European Union · EUR 100,000–130,000 per year · People &amp; HR</description>
+    </item>
+    <item>
+      <title>Community Lead &amp; Talent Acquisition Advisor - EMEA at Ashby</title>
+      <link>https://jobs.ashbyhq.com/Ashby/7eebfe58-26ce-4d83-8e87-5e2b1e61a0d9</link>
+      <guid isPermaLink="false">ashby:ashby:7eebfe58-26ce-4d83-8e87-5e2b1e61a0d9</guid>
+      <pubDate>Fri, 04 Dec 2026 08:46:46 GMT</pubDate>
+      <category>People &amp; HR</category>
+      <description>Ashby · Remote (United Kingdom) · GBP 80,000–135,000 per year · People &amp; HR</description>
+    </item>
+    <item>
+      <title>Senior Customer Engineer (Pre-sales), Shanghai at Cloudflare</title>
+      <link>https://boards.greenhouse.io/cloudflare/jobs/8413959?gh_jid=8413959</link>
+      <guid isPermaLink="false">greenhouse:cloudflare:8413959</guid>
+      <pubDate>Fri, 04 Dec 2026 06:51:01 GMT</pubDate>
+      <category>Sales</category>
+      <description>Cloudflare · Distributed · Sales</description>
+    </item>
+    <item>
+      <title>Senior Customer Engineer (Pre-sales), South China at Cloudflare</title>
+      <link>https://boards.greenhouse.io/cloudflare/jobs/8413992?gh_jid=8413992</link>
+      <guid isPermaLink="false">greenhouse:cloudflare:8413992</guid>
+      <pubDate>Fri, 04 Dec 2026 06:50:11 GMT</pubDate>
+      <category>Sales</category>
+      <description>Cloudflare · Distributed · Sales</description>
     </item>
     <item>
       <title>Technical Support Engineer 2 at Twilio</title>
@@ -1408,6 +2224,14 @@
       <description>ClickHouse · Remote (Singapore) · IT &amp; security</description>
     </item>
     <item>
+      <title>Senior Sales Strategy &amp; Operations Manager at Ethos</title>
+      <link>https://job-boards.greenhouse.io/ethoslife/jobs/8971874002</link>
+      <guid isPermaLink="false">greenhouse:ethoslife:8971874002</guid>
+      <pubDate>Fri, 04 Dec 2026 01:27:24 GMT</pubDate>
+      <category>Sales</category>
+      <description>Ethos · Remote US · Sales</description>
+    </item>
+    <item>
       <title>Supply Chain Program Management, Program Manager II at Omada Health</title>
       <link>https://job-boards.greenhouse.io/omadahealth/jobs/8439482</link>
       <guid isPermaLink="false">greenhouse:omadahealth:8439482</guid>
@@ -1416,12 +2240,36 @@
       <description>Omada Health · Remote, USA · Operations</description>
     </item>
     <item>
+      <title>Product Counsel, Tokenization &amp; Digital Assets at Alpaca</title>
+      <link>https://job-boards.greenhouse.io/alpaca/jobs/6280466004</link>
+      <guid isPermaLink="false">greenhouse:alpaca:6280466004</guid>
+      <pubDate>Fri, 04 Dec 2026 01:06:09 GMT</pubDate>
+      <category>Legal</category>
+      <description>Alpaca · Remote - Americas · Legal</description>
+    </item>
+    <item>
       <title>Enterprise Account Executive-ASEAN at ClickHouse</title>
       <link>https://jobs.ashbyhq.com/clickhouse/bb1fec39-20ad-4a0d-8cf4-a3745fccd2cd</link>
       <guid isPermaLink="false">ashby:clickhouse:bb1fec39-20ad-4a0d-8cf4-a3745fccd2cd</guid>
       <pubDate>Fri, 04 Dec 2026 00:52:32 GMT</pubDate>
       <category>Sales</category>
       <description>ClickHouse · Remote (Singapore) · Sales</description>
+    </item>
+    <item>
+      <title>Sr. Data Scientist, Business Analytics at Thumbtack</title>
+      <link>https://jobs.ashbyhq.com/thumbtack/5c82c34a-9cbc-4073-99fc-bacfc2ef8853</link>
+      <guid isPermaLink="false">ashby:thumbtack:5c82c34a-9cbc-4073-99fc-bacfc2ef8853</guid>
+      <pubDate>Fri, 04 Dec 2026 00:45:44 GMT</pubDate>
+      <category>Data</category>
+      <description>Thumbtack · Remote, Ontario; Remote, British Columbia · Data</description>
+    </item>
+    <item>
+      <title>Sr. Data Scientist, Business Analytics at Thumbtack</title>
+      <link>https://jobs.ashbyhq.com/thumbtack/b9c0ff3d-e1a5-43f7-975d-b8e4495fb17b</link>
+      <guid isPermaLink="false">ashby:thumbtack:b9c0ff3d-e1a5-43f7-975d-b8e4495fb17b</guid>
+      <pubDate>Fri, 04 Dec 2026 00:45:38 GMT</pubDate>
+      <category>Data</category>
+      <description>Thumbtack · Remote, United States · Data</description>
     </item>
     <item>
       <title>RVP, Solutions Architecture - APJ at ClickHouse</title>
@@ -1496,6 +2344,14 @@
       <description>Reddit · Remote - United States · USD 217,000–303,900 per year · Software</description>
     </item>
     <item>
+      <title>Instructional Designer, Customer Education &amp; Enablement (US) at CreatorIQ</title>
+      <link>https://jobs.ashbyhq.com/creatoriq/a47a1d2a-9944-4918-a8ae-5c0ade1ef2cf</link>
+      <guid isPermaLink="false">ashby:creatoriq:a47a1d2a-9944-4918-a8ae-5c0ade1ef2cf</guid>
+      <pubDate>Thu, 03 Dec 2026 22:59:44 GMT</pubDate>
+      <category>Education</category>
+      <description>CreatorIQ · Remote (New York) · USD 82,000–98,000 per year · Education</description>
+    </item>
+    <item>
       <title>Senior Software Engineer, Test Infrastructure at Coinbase</title>
       <link>https://www.coinbase.com/careers/positions/7964406?gh_jid=7964406</link>
       <guid isPermaLink="false">greenhouse:coinbase:7964406</guid>
@@ -1510,6 +2366,14 @@
       <pubDate>Thu, 03 Dec 2026 22:53:14 GMT</pubDate>
       <category>Healthcare</category>
       <description>Pair Team · Remote, United States · Healthcare</description>
+    </item>
+    <item>
+      <title>Director, AI Capability Solutions at InStride</title>
+      <link>https://job-boards.greenhouse.io/instride/jobs/5316530007</link>
+      <guid isPermaLink="false">greenhouse:instride:5316530007</guid>
+      <pubDate>Thu, 03 Dec 2026 22:53:12 GMT</pubDate>
+      <category>Software</category>
+      <description>InStride · Remote · Software</description>
     </item>
     <item>
       <title>Director, Channel Operations at 1Password</title>
@@ -1600,6 +2464,22 @@
       <description>Overstory · Remote (Canada) · Customer success</description>
     </item>
     <item>
+      <title>Technical Support Engineer - Mobile at Iterable</title>
+      <link>https://jobs.ashbyhq.com/iterable/a2ac2d86-9a21-47b6-aed6-dc189bb4c1ca</link>
+      <guid isPermaLink="false">ashby:iterable:a2ac2d86-9a21-47b6-aed6-dc189bb4c1ca</guid>
+      <pubDate>Thu, 03 Dec 2026 22:33:20 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Iterable · REMOTE - US · USD 80,000–110,000 per year · Customer success</description>
+    </item>
+    <item>
+      <title>Public Sector Account Executive at Checkr</title>
+      <link>https://job-boards.greenhouse.io/checkr/jobs/8246084</link>
+      <guid isPermaLink="false">greenhouse:checkr:8246084</guid>
+      <pubDate>Thu, 03 Dec 2026 22:17:58 GMT</pubDate>
+      <category>Sales</category>
+      <description>Checkr · Remote, United States · Sales</description>
+    </item>
+    <item>
       <title>Tax Manager at Lattice</title>
       <link>https://lattice.com/job?gh_jid=8967392002</link>
       <guid isPermaLink="false">greenhouse:lattice:8967392002</guid>
@@ -1616,12 +2496,60 @@
       <description>Muon Space · Remote · Software</description>
     </item>
     <item>
+      <title>Data Scientist II, Business Analytics at Thumbtack</title>
+      <link>https://jobs.ashbyhq.com/thumbtack/1599c6fe-3ab6-49f5-aae8-743c2b80bd30</link>
+      <guid isPermaLink="false">ashby:thumbtack:1599c6fe-3ab6-49f5-aae8-743c2b80bd30</guid>
+      <pubDate>Thu, 03 Dec 2026 21:45:22 GMT</pubDate>
+      <category>Data</category>
+      <description>Thumbtack · Remote, Ontario; Remote, British Columbia · Data</description>
+    </item>
+    <item>
+      <title>Data Scientist II, Business Analytics at Thumbtack</title>
+      <link>https://jobs.ashbyhq.com/thumbtack/29ebb16a-538a-45f3-ba5c-a89c751b5be5</link>
+      <guid isPermaLink="false">ashby:thumbtack:29ebb16a-538a-45f3-ba5c-a89c751b5be5</guid>
+      <pubDate>Thu, 03 Dec 2026 21:45:16 GMT</pubDate>
+      <category>Data</category>
+      <description>Thumbtack · Remote, United States · Data</description>
+    </item>
+    <item>
+      <title>Senior Analyst, Insurance Operations at Lemonade</title>
+      <link>https://jobs.ashbyhq.com/Lemonade/dbcbf2ec-62b9-4a0c-9a43-1220481adc1b</link>
+      <guid isPermaLink="false">ashby:lemonade:dbcbf2ec-62b9-4a0c-9a43-1220481adc1b</guid>
+      <pubDate>Thu, 03 Dec 2026 21:45:16 GMT</pubDate>
+      <category>Operations</category>
+      <description>Lemonade · Remote · Operations</description>
+    </item>
+    <item>
+      <title>Manager, Content Strategy at Siege Media</title>
+      <link>https://jobs.ashbyhq.com/siegemedia/a679e02d-1630-43fe-a0ed-95c39fe0791e</link>
+      <guid isPermaLink="false">ashby:siegemedia:a679e02d-1630-43fe-a0ed-95c39fe0791e</guid>
+      <pubDate>Thu, 03 Dec 2026 21:43:53 GMT</pubDate>
+      <category>Writing &amp; content</category>
+      <description>Siege Media · Remote (Atlanta) · USD 77,000–87,000 per year · Writing &amp; content</description>
+    </item>
+    <item>
+      <title>Creative Director, Narrative at Pendo</title>
+      <link>https://job-boards.greenhouse.io/pendo/jobs/8960621002</link>
+      <guid isPermaLink="false">greenhouse:pendo:8960621002</guid>
+      <pubDate>Thu, 03 Dec 2026 21:38:11 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Pendo · Raleigh, NC / New York, NY / Remote · Marketing</description>
+    </item>
+    <item>
       <title>Account Executive, Parchment Higher Education at Instructure</title>
       <link>https://jobs.ashbyhq.com/instructure/146b84db-0fe4-45cb-8160-06f8c68f58f1</link>
       <guid isPermaLink="false">ashby:instructure:146b84db-0fe4-45cb-8160-06f8c68f58f1</guid>
       <pubDate>Thu, 03 Dec 2026 21:28:51 GMT</pubDate>
       <category>Sales</category>
       <description>Instructure · Remote (United States) · USD 80,000–92,300 per year · Sales</description>
+    </item>
+    <item>
+      <title>Senior Campaign Marketing Manager at Descript</title>
+      <link>https://boards.greenhouse.io/descript/jobs/8210978003?gh_jid=8210978003</link>
+      <guid isPermaLink="false">greenhouse:descript:8210978003</guid>
+      <pubDate>Thu, 03 Dec 2026 21:24:02 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Descript · San Francisco, CA or Remote, US · Marketing</description>
     </item>
     <item>
       <title>People Operations Specialist (IC2–IC3) at Sourcegraph</title>
@@ -1638,6 +2566,14 @@
       <pubDate>Thu, 03 Dec 2026 21:22:42 GMT</pubDate>
       <category>Healthcare</category>
       <description>Lifestance · Remote (San Francisco, CA) · Healthcare</description>
+    </item>
+    <item>
+      <title>Manager, Consolidations &amp; Financial Reporting at Wellhub</title>
+      <link>https://job-boards.greenhouse.io/gympass/jobs/8971595002</link>
+      <guid isPermaLink="false">greenhouse:gympass:8971595002</guid>
+      <pubDate>Thu, 03 Dec 2026 21:17:43 GMT</pubDate>
+      <category>Finance</category>
+      <description>Wellhub · US (Remote) · Finance</description>
     </item>
     <item>
       <title>Account Executive, Upmarket at Lattice</title>
@@ -1696,6 +2632,22 @@
       <description>Databricks · Remote - Brazil; Sao Paulo, Brazil · Software</description>
     </item>
     <item>
+      <title>Data Science Manager II, Search Quality &amp; Intelligence at Pinterest</title>
+      <link>https://www.pinterestcareers.com/jobs/?gh_jid=8384746</link>
+      <guid isPermaLink="false">greenhouse:pinterest:8384746</guid>
+      <pubDate>Thu, 03 Dec 2026 20:30:54 GMT</pubDate>
+      <category>Data</category>
+      <description>Pinterest · San Francisco, CA, US; Remote, US · USD 164,695–339,078 per year · Data</description>
+    </item>
+    <item>
+      <title>Data Science Manager II, Content at Pinterest</title>
+      <link>https://www.pinterestcareers.com/jobs/?gh_jid=8414600</link>
+      <guid isPermaLink="false">greenhouse:pinterest:8414600</guid>
+      <pubDate>Thu, 03 Dec 2026 20:30:32 GMT</pubDate>
+      <category>Data</category>
+      <description>Pinterest · San Francisco, CA, US; Remote, US · USD 164,695–339,078 per year · Data</description>
+    </item>
+    <item>
       <title>Forward Deployed Engineer at Databricks</title>
       <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8934111002</link>
       <guid isPermaLink="false">greenhouse:databricks:8934111002</guid>
@@ -1728,6 +2680,14 @@
       <description>CertifyOS · Remote US · Customer success</description>
     </item>
     <item>
+      <title>Senior Backend Developer, Distributed Systems (Remote) at Movable Ink</title>
+      <link>https://movableink.com/job-listing?gh_jid=8396583</link>
+      <guid isPermaLink="false">greenhouse:movableink:8396583</guid>
+      <pubDate>Thu, 03 Dec 2026 20:10:46 GMT</pubDate>
+      <category>Software</category>
+      <description>Movable Ink · Remote (Movable Ink - Toronto) · Software</description>
+    </item>
+    <item>
       <title>Community Health Worker, Patient Engagement at Imagine Pediatrics</title>
       <link>https://job-boards.greenhouse.io/imaginepediatrics/jobs/4760055005</link>
       <guid isPermaLink="false">greenhouse:imaginepediatrics:4760055005</guid>
@@ -1752,12 +2712,76 @@
       <description>Daybreak Health · Remote (North Carolina) · USD 35–45 per hour · Healthcare</description>
     </item>
     <item>
+      <title>Sr. Technical Program Manager at Chainguard</title>
+      <link>https://job-boards.greenhouse.io/chainguard/jobs/4730756006</link>
+      <guid isPermaLink="false">greenhouse:chainguard:4730756006</guid>
+      <pubDate>Thu, 03 Dec 2026 19:53:06 GMT</pubDate>
+      <category>Operations</category>
+      <description>Chainguard · United States - Remote · USD 169,000–198,500 per year · Operations</description>
+    </item>
+    <item>
+      <title>Manager, Data Science - Marketplace Intelligence &amp; Forecasting (Inference) at Airbnb</title>
+      <link>https://careers.airbnb.com/positions/8393942?gh_jid=8393942</link>
+      <guid isPermaLink="false">greenhouse:airbnb:8393942</guid>
+      <pubDate>Thu, 03 Dec 2026 19:44:47 GMT</pubDate>
+      <category>Data</category>
+      <description>Airbnb · Remote - USA · Data</description>
+    </item>
+    <item>
+      <title>Senior Technical Account Manager - Travel Supply at Hopper</title>
+      <link>https://jobs.ashbyhq.com/hopper/10806f01-8d4b-4d36-8824-362a87caf1ab</link>
+      <guid isPermaLink="false">ashby:hopper:10806f01-8d4b-4d36-8824-362a87caf1ab</guid>
+      <pubDate>Thu, 03 Dec 2026 19:35:23 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Hopper · United Kingdom - Remote · GBP 95,000–130,000 per year · Customer success</description>
+    </item>
+    <item>
+      <title>Senior Technical Account Manager - Travel Supply at Hopper</title>
+      <link>https://jobs.ashbyhq.com/hopper/c4d3214c-b766-47ab-ab4f-269187b36786</link>
+      <guid isPermaLink="false">ashby:hopper:c4d3214c-b766-47ab-ab4f-269187b36786</guid>
+      <pubDate>Thu, 03 Dec 2026 19:35:21 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Hopper · Ireland - Remote · EUR 100,000–155,000 per year · Customer success</description>
+    </item>
+    <item>
+      <title>Senior Technical Account Manager - Travel Supply at Hopper</title>
+      <link>https://jobs.ashbyhq.com/hopper/5ae670d9-cb6b-409c-bd54-f9a7e4d47eda</link>
+      <guid isPermaLink="false">ashby:hopper:5ae670d9-cb6b-409c-bd54-f9a7e4d47eda</guid>
+      <pubDate>Thu, 03 Dec 2026 19:35:20 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Hopper · Spain - Remote · EUR 110,000–155,000 per year · Customer success</description>
+    </item>
+    <item>
+      <title>Gestionnaire de comptes techniques principal(e) - Approvisionnement voyage// Senior Technical Account Manager - Travel Supply at Hopper</title>
+      <link>https://jobs.ashbyhq.com/hopper/2e8076c1-7d0d-419f-8bfd-a2d0f7442dd2</link>
+      <guid isPermaLink="false">ashby:hopper:2e8076c1-7d0d-419f-8bfd-a2d0f7442dd2</guid>
+      <pubDate>Thu, 03 Dec 2026 19:35:19 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Hopper · Montréal - Remote; Québec - Remote · CAD 120,000–170,000 per year · Customer success</description>
+    </item>
+    <item>
+      <title>Senior Technical Account Manager - Travel Supply at Hopper</title>
+      <link>https://jobs.ashbyhq.com/hopper/0a28c6dd-a141-4f83-96f6-bb153087860b</link>
+      <guid isPermaLink="false">ashby:hopper:0a28c6dd-a141-4f83-96f6-bb153087860b</guid>
+      <pubDate>Thu, 03 Dec 2026 19:35:17 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Hopper · Ontario - Remote; Toronto - Remote; British Columbia - Remote; Alberta - Remote · CAD 120,000–170,000 per year · Customer success</description>
+    </item>
+    <item>
       <title>Senior Brand Designer, Systems &amp; AI at Paddle</title>
       <link>https://jobs.ashbyhq.com/paddle/b442873f-9ca4-47e2-8aa2-826c1d43a3ec</link>
       <guid isPermaLink="false">ashby:paddle:b442873f-9ca4-47e2-8aa2-826c1d43a3ec</guid>
       <pubDate>Thu, 03 Dec 2026 19:34:24 GMT</pubDate>
       <category>Software</category>
       <description>Paddle · Remote (Toronto) · CAD 125,000–136,000 per year · Software</description>
+    </item>
+    <item>
+      <title>Growth Strategy Manager, Emerging Products at Kin Insurance</title>
+      <link>https://jobs.ashbyhq.com/kin/503c5533-bcc7-4f3b-9f0a-d2b13f83a630</link>
+      <guid isPermaLink="false">ashby:kin:503c5533-bcc7-4f3b-9f0a-d2b13f83a630</guid>
+      <pubDate>Thu, 03 Dec 2026 19:27:06 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Kin Insurance · Remote · USD 130,000–150,000 per year · Marketing</description>
     </item>
     <item>
       <title>Legal Operations Specialist at Supabase</title>
@@ -1798,6 +2822,22 @@
       <pubDate>Thu, 03 Dec 2026 19:05:54 GMT</pubDate>
       <category>Sales</category>
       <description>GitLab · Remote, Netherlands · Sales</description>
+    </item>
+    <item>
+      <title>Director, Customer Operations at Demandbase</title>
+      <link>https://jobs.ashbyhq.com/demandbase/ba3c62c7-2e7c-45b9-ad63-4fc2e95b9fc4</link>
+      <guid isPermaLink="false">ashby:demandbase:ba3c62c7-2e7c-45b9-ad63-4fc2e95b9fc4</guid>
+      <pubDate>Thu, 03 Dec 2026 18:53:32 GMT</pubDate>
+      <category>Operations</category>
+      <description>Demandbase · US - Remote · Operations</description>
+    </item>
+    <item>
+      <title>Staff iOS Engineer, App Foundation at Airbnb</title>
+      <link>https://careers.airbnb.com/positions/8443252?gh_jid=8443252</link>
+      <guid isPermaLink="false">greenhouse:airbnb:8443252</guid>
+      <pubDate>Thu, 03 Dec 2026 18:46:01 GMT</pubDate>
+      <category>Software</category>
+      <description>Airbnb · Remote, USA · Software</description>
     </item>
     <item>
       <title>Director, Outbound Operations &amp; Growth Development at Foodsmart</title>
@@ -1856,12 +2896,36 @@
       <description>Tailscale · Remote (United States) · USD 166,000–231,000 per year · People &amp; HR</description>
     </item>
     <item>
+      <title>Sales Development Representative, Japan at Cresta</title>
+      <link>https://job-boards.greenhouse.io/cresta/jobs/5500803008</link>
+      <guid isPermaLink="false">greenhouse:cresta:5500803008</guid>
+      <pubDate>Thu, 03 Dec 2026 18:13:00 GMT</pubDate>
+      <category>Sales</category>
+      <description>Cresta · Japan (Remote) · Sales</description>
+    </item>
+    <item>
       <title>Deal Desk Manager at Abridge</title>
       <link>https://jobs.ashbyhq.com/Abridge/3bcf99c2-2196-43e4-a596-15305b34ef0b</link>
       <guid isPermaLink="false">ashby:abridge:3bcf99c2-2196-43e4-a596-15305b34ef0b</guid>
       <pubDate>Thu, 03 Dec 2026 17:55:02 GMT</pubDate>
       <category>Healthcare</category>
       <description>Abridge · United States - Remote · USD 143,650–194,040 per year · Healthcare</description>
+    </item>
+    <item>
+      <title>Full-Stack Engineer, AI Platform at Thumbtack</title>
+      <link>https://jobs.ashbyhq.com/thumbtack/a642325b-bda0-4279-b285-455168f19e70</link>
+      <guid isPermaLink="false">ashby:thumbtack:a642325b-bda0-4279-b285-455168f19e70</guid>
+      <pubDate>Thu, 03 Dec 2026 17:53:18 GMT</pubDate>
+      <category>Software</category>
+      <description>Thumbtack · Remote, Ontario; Remote, British Columbia · Software</description>
+    </item>
+    <item>
+      <title>Full-Stack Engineer, AI Platform at Thumbtack</title>
+      <link>https://jobs.ashbyhq.com/thumbtack/f8e13e37-c559-49e1-9b52-5871ce5cf2ae</link>
+      <guid isPermaLink="false">ashby:thumbtack:f8e13e37-c559-49e1-9b52-5871ce5cf2ae</guid>
+      <pubDate>Thu, 03 Dec 2026 17:53:15 GMT</pubDate>
+      <category>Software</category>
+      <description>Thumbtack · Remote, United States · Software</description>
     </item>
     <item>
       <title>Senior Revenue Operations Manager, Pipeline &amp; Ecosystem at Webflow</title>
@@ -1880,12 +2944,44 @@
       <description>Reddit · Remote - United States · USD 190,800–267,100 per year · Software</description>
     </item>
     <item>
+      <title>Risk &amp; Fraud Analyst - Toronto at OpenAI</title>
+      <link>https://jobs.ashbyhq.com/openai/08ee6514-216d-48f6-bbcc-71952ed783b6</link>
+      <guid isPermaLink="false">ashby:openai:08ee6514-216d-48f6-bbcc-71952ed783b6</guid>
+      <pubDate>Thu, 03 Dec 2026 17:33:25 GMT</pubDate>
+      <category>Operations</category>
+      <description>OpenAI · Ontario - Remote · CAD 170,000–188,000 per year · Operations</description>
+    </item>
+    <item>
+      <title>Lead Strategic Engagement Manager, Mexico at Duolingo</title>
+      <link>https://careers.duolingo.com/jobs/8969846002?gh_jid=8969846002</link>
+      <guid isPermaLink="false">greenhouse:duolingo:8969846002</guid>
+      <pubDate>Thu, 03 Dec 2026 17:32:57 GMT</pubDate>
+      <category>Software</category>
+      <description>Duolingo · Remote - Mexico · Software</description>
+    </item>
+    <item>
       <title>VP, North American Higher Education at Instructure</title>
       <link>https://jobs.ashbyhq.com/instructure/231aa82d-6162-450a-bf2d-4f89798c7554</link>
       <guid isPermaLink="false">ashby:instructure:231aa82d-6162-450a-bf2d-4f89798c7554</guid>
       <pubDate>Thu, 03 Dec 2026 17:31:50 GMT</pubDate>
       <category>Education</category>
       <description>Instructure · US-REMOTE · Education</description>
+    </item>
+    <item>
+      <title>Member of Technical Staff (Software Engineer, Privacy) at Perplexity</title>
+      <link>https://jobs.ashbyhq.com/Perplexity/b36dddf5-83e6-465a-8009-01c32e284c44</link>
+      <guid isPermaLink="false">ashby:perplexity:b36dddf5-83e6-465a-8009-01c32e284c44</guid>
+      <pubDate>Thu, 03 Dec 2026 17:29:32 GMT</pubDate>
+      <category>Software</category>
+      <description>Perplexity · Remote (United States) · USD 220,000–405,000 per year · Software</description>
+    </item>
+    <item>
+      <title>Financial Operations: Senior Collections Specialist at Loadsmart</title>
+      <link>https://jobs.lever.co/loadsmart/16576538-8c95-4658-ab65-ebfaf5aacae6</link>
+      <guid isPermaLink="false">lever:loadsmart:16576538-8c95-4658-ab65-ebfaf5aacae6</guid>
+      <pubDate>Thu, 03 Dec 2026 17:29:18 GMT</pubDate>
+      <category>Finance</category>
+      <description>Loadsmart · São Paulo / Remote · Finance</description>
     </item>
     <item>
       <title>Director of Consultant Strategy &amp; Relations at Included Health</title>
@@ -1896,12 +2992,44 @@
       <description>Included Health · Remote · Operations</description>
     </item>
     <item>
+      <title>Business Development Representative - Malaysia (Remote) at Percona</title>
+      <link>https://jobs.ashbyhq.com/percona/33ed34ca-629c-434c-8bc1-d8108b88a923</link>
+      <guid isPermaLink="false">ashby:percona:33ed34ca-629c-434c-8bc1-d8108b88a923</guid>
+      <pubDate>Thu, 03 Dec 2026 17:28:11 GMT</pubDate>
+      <category>Sales</category>
+      <description>Percona · Remote (Malaysia) · Sales</description>
+    </item>
+    <item>
+      <title>Group Account Director, Client Strategy (Remote US) at Directive</title>
+      <link>https://jobs.ashbyhq.com/directive/372dc8f1-ce26-443f-a7a5-60e481ea5049</link>
+      <guid isPermaLink="false">ashby:directive:372dc8f1-ce26-443f-a7a5-60e481ea5049</guid>
+      <pubDate>Thu, 03 Dec 2026 17:21:47 GMT</pubDate>
+      <category>Operations</category>
+      <description>Directive · Remote - United States · Operations</description>
+    </item>
+    <item>
+      <title>Group Account Director, Client Strategy (Remote Canada) at Directive</title>
+      <link>https://jobs.ashbyhq.com/directive/35cf9ccf-d4c5-4967-80be-b59304991bd7</link>
+      <guid isPermaLink="false">ashby:directive:35cf9ccf-d4c5-4967-80be-b59304991bd7</guid>
+      <pubDate>Thu, 03 Dec 2026 17:21:27 GMT</pubDate>
+      <category>Operations</category>
+      <description>Directive · Remote - Canada · Operations</description>
+    </item>
+    <item>
       <title>Staff Software Engineer, Security Platform at Coinbase</title>
       <link>https://www.coinbase.com/careers/positions/8431811?gh_jid=8431811</link>
       <guid isPermaLink="false">greenhouse:coinbase:8431811</guid>
       <pubDate>Thu, 03 Dec 2026 17:17:30 GMT</pubDate>
       <category>IT &amp; security</category>
       <description>Coinbase · Remote - USA · IT &amp; security</description>
+    </item>
+    <item>
+      <title>Sales Development Representative at Anaplan</title>
+      <link>https://job-boards.greenhouse.io/anaplan/jobs/8970138002</link>
+      <guid isPermaLink="false">greenhouse:anaplan:8970138002</guid>
+      <pubDate>Thu, 03 Dec 2026 17:17:20 GMT</pubDate>
+      <category>Sales</category>
+      <description>Anaplan · Remote-Austria, Remote · Sales</description>
     </item>
     <item>
       <title>Sr. Product Marketing Manager, Patient at Rula Health</title>
@@ -1920,6 +3048,30 @@
       <description>GitLab · Remote, Poland · Software</description>
     </item>
     <item>
+      <title>Strategic Customer Success Manager (West Coast) at n8n</title>
+      <link>https://jobs.ashbyhq.com/n8n/2d8d6a73-ac68-4b19-9fbe-1ae8e82cbd34</link>
+      <guid isPermaLink="false">ashby:n8n:2d8d6a73-ac68-4b19-9fbe-1ae8e82cbd34</guid>
+      <pubDate>Thu, 03 Dec 2026 17:10:41 GMT</pubDate>
+      <category>Customer success</category>
+      <description>n8n · Remote (California, United States) · Customer success</description>
+    </item>
+    <item>
+      <title>Email Deliverability Consultant at Braze</title>
+      <link>https://job-boards.greenhouse.io/braze/jobs/8442329</link>
+      <guid isPermaLink="false">greenhouse:braze:8442329</guid>
+      <pubDate>Thu, 03 Dec 2026 17:10:19 GMT</pubDate>
+      <category>Software</category>
+      <description>Braze · Remote - USA · Software</description>
+    </item>
+    <item>
+      <title>Email Deliverability Consultant at Braze</title>
+      <link>https://job-boards.greenhouse.io/braze/jobs/8442279</link>
+      <guid isPermaLink="false">greenhouse:braze:8442279</guid>
+      <pubDate>Thu, 03 Dec 2026 17:09:53 GMT</pubDate>
+      <category>Software</category>
+      <description>Braze · Remote - USA · Software</description>
+    </item>
+    <item>
       <title>Registered Nurse (RN) Medicare Quality Assurance Reviewer at Clover Health</title>
       <link>https://job-boards.greenhouse.io/cloverhealth/jobs/8438850</link>
       <guid isPermaLink="false">greenhouse:cloverhealth:8438850</guid>
@@ -1928,12 +3080,28 @@
       <description>Clover Health · Remote - USA · USD 92,300–120,000 per year · Healthcare</description>
     </item>
     <item>
+      <title>Program Manager, Critical Harm Operations - Toronto at OpenAI</title>
+      <link>https://jobs.ashbyhq.com/openai/3c273445-0166-4d79-9a09-355629b43cc5</link>
+      <guid isPermaLink="false">ashby:openai:3c273445-0166-4d79-9a09-355629b43cc5</guid>
+      <pubDate>Thu, 03 Dec 2026 16:59:02 GMT</pubDate>
+      <category>Operations</category>
+      <description>OpenAI · Ontario - Remote · CAD 170,000–188,000 per year · Operations</description>
+    </item>
+    <item>
       <title>Registered Nurse (RN), Home Health Utilization Management at Clover Health</title>
       <link>https://job-boards.greenhouse.io/cloverhealth/jobs/8438897</link>
       <guid isPermaLink="false">greenhouse:cloverhealth:8438897</guid>
       <pubDate>Thu, 03 Dec 2026 16:52:16 GMT</pubDate>
       <category>Healthcare</category>
       <description>Clover Health · Remote - USA · USD 92,300–120,000 per year · Healthcare</description>
+    </item>
+    <item>
+      <title>Device Safety &amp; Risk Operations Fraud Specialist - Toronto at OpenAI</title>
+      <link>https://jobs.ashbyhq.com/openai/e3f811af-474c-45dd-8563-ba9877e78046</link>
+      <guid isPermaLink="false">ashby:openai:e3f811af-474c-45dd-8563-ba9877e78046</guid>
+      <pubDate>Thu, 03 Dec 2026 16:51:36 GMT</pubDate>
+      <category>Operations</category>
+      <description>OpenAI · Ontario - Remote · CAD 170,000–188,000 per year · Operations</description>
     </item>
     <item>
       <title>SEO &amp; Website Executive at Monzo</title>
@@ -1950,6 +3118,30 @@
       <pubDate>Thu, 03 Dec 2026 16:42:03 GMT</pubDate>
       <category>Customer success</category>
       <description>CertifyOS · Remote US · Customer success</description>
+    </item>
+    <item>
+      <title>Staff Engineer, Tech Admin at LaunchDarkly</title>
+      <link>https://job-boards.greenhouse.io/launchdarkly/jobs/8222693003</link>
+      <guid isPermaLink="false">greenhouse:launchdarkly:8222693003</guid>
+      <pubDate>Thu, 03 Dec 2026 16:32:36 GMT</pubDate>
+      <category>Software</category>
+      <description>LaunchDarkly · Remote - US · Software</description>
+    </item>
+    <item>
+      <title>Payroll Analyst II, Americas at Pinterest</title>
+      <link>https://www.pinterestcareers.com/jobs/?gh_jid=8430190</link>
+      <guid isPermaLink="false">greenhouse:pinterest:8430190</guid>
+      <pubDate>Thu, 03 Dec 2026 16:29:46 GMT</pubDate>
+      <category>Finance</category>
+      <description>Pinterest · Chicago, IL, US; Remote, US · USD 81,921–143,362 per year · Finance</description>
+    </item>
+    <item>
+      <title>Enterprise Account Executive at Okta</title>
+      <link>https://www.okta.com/company/careers/opportunity/8439439?gh_jid=8439439</link>
+      <guid isPermaLink="false">greenhouse:okta:8439439</guid>
+      <pubDate>Thu, 03 Dec 2026 16:10:27 GMT</pubDate>
+      <category>Sales</category>
+      <description>Okta · Texas Remote · Sales</description>
     </item>
     <item>
       <title>Referral Support Advocate (Temp) at Included Health</title>
@@ -1982,6 +3174,14 @@
       <pubDate>Thu, 03 Dec 2026 15:43:06 GMT</pubDate>
       <category>Customer success</category>
       <description>Gainsight · USA - CA - Remote · Customer success</description>
+    </item>
+    <item>
+      <title>Senior Corporate Counsel at Smartsheet</title>
+      <link>https://job-boards.greenhouse.io/smartsheet/jobs/8442274</link>
+      <guid isPermaLink="false">greenhouse:smartsheet:8442274</guid>
+      <pubDate>Thu, 03 Dec 2026 15:40:02 GMT</pubDate>
+      <category>Legal</category>
+      <description>Smartsheet · -REMOTE, USA- · Legal</description>
     </item>
     <item>
       <title>Principal Software Engineer at Fivetran</title>
@@ -2032,6 +3232,14 @@
       <description>Dropbox · Remote - US: Select locations · USD 143,800–194,600 per year · Finance</description>
     </item>
     <item>
+      <title>Senior Sales Engineer - SoCal at Datadog</title>
+      <link>https://careers.datadoghq.com/detail/8417709/?gh_jid=8417709</link>
+      <guid isPermaLink="false">greenhouse:datadog:8417709</guid>
+      <pubDate>Thu, 03 Dec 2026 15:01:13 GMT</pubDate>
+      <category>Sales</category>
+      <description>Datadog · California, USA, Remote · Sales</description>
+    </item>
+    <item>
       <title>Sr. Software Engineer-1 (REMOTE) at Instructure</title>
       <link>https://jobs.ashbyhq.com/instructure/4c1d17ad-80cc-4f21-862b-002882f3558d</link>
       <guid isPermaLink="false">ashby:instructure:4c1d17ad-80cc-4f21-862b-002882f3558d</guid>
@@ -2056,6 +3264,22 @@
       <description>Supabase · Remote, Global · Software</description>
     </item>
     <item>
+      <title>Human Resources Specialist at G-P (Globalization Partners)</title>
+      <link>https://job-boards.greenhouse.io/globalizationpartners/jobs/8223246003</link>
+      <guid isPermaLink="false">greenhouse:globalizationpartners:8223246003</guid>
+      <pubDate>Thu, 03 Dec 2026 13:45:00 GMT</pubDate>
+      <category>People &amp; HR</category>
+      <description>G-P (Globalization Partners) · India (Remote-First) · People &amp; HR</description>
+    </item>
+    <item>
+      <title>Manager of Technical Services at Ashby</title>
+      <link>https://jobs.ashbyhq.com/Ashby/d7a70d6a-cd39-4595-9f4a-2c76f5d7c819</link>
+      <guid isPermaLink="false">ashby:ashby:d7a70d6a-cd39-4595-9f4a-2c76f5d7c819</guid>
+      <pubDate>Thu, 03 Dec 2026 13:44:01 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Ashby · Remote - US; Remote - Canada · USD 205,000–274,000 per year · Customer success</description>
+    </item>
+    <item>
       <title>Senior Risk Analyst at Paddle</title>
       <link>https://jobs.ashbyhq.com/paddle/eddfe4cf-6616-4595-b365-60f2215c0e1e</link>
       <guid isPermaLink="false">ashby:paddle:eddfe4cf-6616-4595-b365-60f2215c0e1e</guid>
@@ -2064,12 +3288,36 @@
       <description>Paddle · Remote (UK) · Operations</description>
     </item>
     <item>
+      <title>Senior Customer Engineer, Digital Natives at Cloudflare</title>
+      <link>https://boards.greenhouse.io/cloudflare/jobs/8441875?gh_jid=8441875</link>
+      <guid isPermaLink="false">greenhouse:cloudflare:8441875</guid>
+      <pubDate>Thu, 03 Dec 2026 13:29:25 GMT</pubDate>
+      <category>Software</category>
+      <description>Cloudflare · Distributed · Software</description>
+    </item>
+    <item>
       <title>Senior Full Stack Product Software Engineer, Application Platform at Dropbox</title>
       <link>https://jobs.dropbox.com/listing/8371077?gh_jid=8371077</link>
       <guid isPermaLink="false">greenhouse:dropbox:8371077</guid>
       <pubDate>Thu, 03 Dec 2026 12:44:13 GMT</pubDate>
       <category>Software</category>
       <description>Dropbox · Remote - Mexico · Software</description>
+    </item>
+    <item>
+      <title>Navan Pro Travel Consultant at Navan</title>
+      <link>https://navan.com/careers/openings?gh_jid=8417764</link>
+      <guid isPermaLink="false">greenhouse:tripactions:8417764</guid>
+      <pubDate>Thu, 03 Dec 2026 10:55:13 GMT</pubDate>
+      <category>Finance</category>
+      <description>Navan · Remote (Portugal) · Finance</description>
+    </item>
+    <item>
+      <title>Staff SecOps Security Engineer at Synthesia</title>
+      <link>https://jobs.ashbyhq.com/synthesia/c3c79cb1-3ead-46ac-abf2-04502e4655bd</link>
+      <guid isPermaLink="false">ashby:synthesia:c3c79cb1-3ead-46ac-abf2-04502e4655bd</guid>
+      <pubDate>Thu, 03 Dec 2026 10:52:29 GMT</pubDate>
+      <category>IT &amp; security</category>
+      <description>Synthesia · US Remote · USD 150,000–300,000 per year · IT &amp; security</description>
     </item>
     <item>
       <title>Enterprise Account Executive (Commodities) at Sylvera</title>
@@ -2088,12 +3336,44 @@
       <description>Paddle · Remote (Philippines) · People &amp; HR</description>
     </item>
     <item>
+      <title>Marketing Operations Manager at Wiz</title>
+      <link>https://www.wiz.io/careers/job/4733586006/:title?gh_jid=4733586006</link>
+      <guid isPermaLink="false">greenhouse:wizinc:4733586006</guid>
+      <pubDate>Thu, 03 Dec 2026 10:13:09 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Wiz · London, UK; Remote - United Kingdom · Marketing</description>
+    </item>
+    <item>
+      <title>Product Marketing Manager - PostgreSQL(Remote) at Percona</title>
+      <link>https://jobs.ashbyhq.com/percona/48302451-9369-4824-a6fa-70ce79b060d6</link>
+      <guid isPermaLink="false">ashby:percona:48302451-9369-4824-a6fa-70ce79b060d6</guid>
+      <pubDate>Thu, 03 Dec 2026 09:41:35 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Percona · Remote (EMEA) · Marketing</description>
+    </item>
+    <item>
+      <title>Director of Cloud Infrastructure at Synthesia</title>
+      <link>https://jobs.ashbyhq.com/synthesia/750a84e6-aeeb-417c-8757-8e5b8905d853</link>
+      <guid isPermaLink="false">ashby:synthesia:750a84e6-aeeb-417c-8757-8e5b8905d853</guid>
+      <pubDate>Thu, 03 Dec 2026 09:28:55 GMT</pubDate>
+      <category>Software</category>
+      <description>Synthesia · Remote (Europe) · Software</description>
+    </item>
+    <item>
       <title>Senior Executive Assistant - EPD Leadership at Atlan</title>
       <link>https://jobs.ashbyhq.com/atlan/266b2368-2e54-4968-984f-d654f53fb044</link>
       <guid isPermaLink="false">ashby:atlan:266b2368-2e54-4968-984f-d654f53fb044</guid>
       <pubDate>Thu, 03 Dec 2026 09:20:15 GMT</pubDate>
       <category>Operations</category>
       <description>Atlan · Remote (India) · Operations</description>
+    </item>
+    <item>
+      <title>Review Manager - India (Remote) at DISCO</title>
+      <link>https://www.csdisco.com/careers-listing?gh_jid=8970268002</link>
+      <guid isPermaLink="false">greenhouse:disco:8970268002</guid>
+      <pubDate>Thu, 03 Dec 2026 09:03:03 GMT</pubDate>
+      <category>Legal</category>
+      <description>DISCO · Remote , India · Legal</description>
     </item>
     <item>
       <title>Technical Support Engineer - Contract at CertifyOS</title>
@@ -2112,6 +3392,30 @@
       <description>Dropbox · Remote - US: All locations · USD 215,500–291,500 per year · Sales</description>
     </item>
     <item>
+      <title>Software Engineer, Data at StarTree</title>
+      <link>https://job-boards.greenhouse.io/startree/jobs/6182426004</link>
+      <guid isPermaLink="false">greenhouse:startree:6182426004</guid>
+      <pubDate>Thu, 03 Dec 2026 04:11:36 GMT</pubDate>
+      <category>Software</category>
+      <description>StarTree · India (Remote) · Software</description>
+    </item>
+    <item>
+      <title>Senior Software Engineer, Developer Platform at Chainguard</title>
+      <link>https://job-boards.greenhouse.io/chainguard/jobs/4733549006</link>
+      <guid isPermaLink="false">greenhouse:chainguard:4733549006</guid>
+      <pubDate>Thu, 03 Dec 2026 03:43:27 GMT</pubDate>
+      <category>Software</category>
+      <description>Chainguard · United States - Remote · USD 157,000–184,000 per year · Software</description>
+    </item>
+    <item>
+      <title>Sales Compensation Operations Analyst at OpenAI</title>
+      <link>https://jobs.ashbyhq.com/openai/51c0c25d-fa2b-409c-aca4-5589317d8b15</link>
+      <guid isPermaLink="false">ashby:openai:51c0c25d-fa2b-409c-aca4-5589317d8b15</guid>
+      <pubDate>Thu, 03 Dec 2026 03:04:15 GMT</pubDate>
+      <category>Sales</category>
+      <description>OpenAI · US - Remote · USD 113,000–125,000 per year · Sales</description>
+    </item>
+    <item>
       <title>Payor Contracting Lead at SonderMind</title>
       <link>https://jobs.ashbyhq.com/Sondermind/8a4ba07c-b779-45e0-81e9-df69dd3daa09</link>
       <guid isPermaLink="false">ashby:sondermind:8a4ba07c-b779-45e0-81e9-df69dd3daa09</guid>
@@ -2126,6 +3430,14 @@
       <pubDate>Thu, 03 Dec 2026 01:51:32 GMT</pubDate>
       <category>Software</category>
       <description>Reddit · Remote - United States · USD 279,200–390,900 per year · Software</description>
+    </item>
+    <item>
+      <title>Direct Tax Lead at ElevenLabs</title>
+      <link>https://jobs.ashbyhq.com/ElevenLabs/3acbcb5a-605b-4192-baeb-3999004233a6</link>
+      <guid isPermaLink="false">ashby:elevenlabs:3acbcb5a-605b-4192-baeb-3999004233a6</guid>
+      <pubDate>Thu, 03 Dec 2026 01:43:52 GMT</pubDate>
+      <category>Finance</category>
+      <description>ElevenLabs · Remote · Finance</description>
     </item>
     <item>
       <title>Engineering Manager - Data API at Supabase</title>
@@ -2232,6 +3544,38 @@
       <description>Center for Biological Diversity · Remote, California, United States · USD 75,000–95,000 per year · Legal</description>
     </item>
     <item>
+      <title>Principal Paid Social Marketing Manager at Ethos</title>
+      <link>https://job-boards.greenhouse.io/ethoslife/jobs/8967171002</link>
+      <guid isPermaLink="false">greenhouse:ethoslife:8967171002</guid>
+      <pubDate>Wed, 02 Dec 2026 23:59:32 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Ethos · Remote US · Marketing</description>
+    </item>
+    <item>
+      <title>Senior Account Executive, Growth - Australia at Temporal</title>
+      <link>https://jobs.ashbyhq.com/temporal/9f141e4a-ff92-4b3a-8cce-93520d2c4114</link>
+      <guid isPermaLink="false">ashby:temporal:9f141e4a-ff92-4b3a-8cce-93520d2c4114</guid>
+      <pubDate>Wed, 02 Dec 2026 23:35:02 GMT</pubDate>
+      <category>Sales</category>
+      <description>Temporal · Australia (Remote) · AUD 156,000–204,750 per year · Sales</description>
+    </item>
+    <item>
+      <title>Regulatory Counsel, Americas at Airwallex</title>
+      <link>https://jobs.ashbyhq.com/airwallex/c3d213c5-60f2-457e-83c2-10257ddbd81c</link>
+      <guid isPermaLink="false">ashby:airwallex:c3d213c5-60f2-457e-83c2-10257ddbd81c</guid>
+      <pubDate>Wed, 02 Dec 2026 23:29:35 GMT</pubDate>
+      <category>Legal</category>
+      <description>Airwallex · US - Remote · USD 95,000–155,000 per year · Legal</description>
+    </item>
+    <item>
+      <title>Marketing Operations Manager at Wiz</title>
+      <link>https://www.wiz.io/careers/job/4733538006/:title?gh_jid=4733538006</link>
+      <guid isPermaLink="false">greenhouse:wizinc:4733538006</guid>
+      <pubDate>Wed, 02 Dec 2026 23:18:31 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Wiz · Remote - Singapore · Marketing</description>
+    </item>
+    <item>
       <title>Sr. Backend Engineer at Zapier</title>
       <link>https://jobs.ashbyhq.com/zapier/b942f43e-6684-47f5-8caf-36af4cbfa7e8</link>
       <guid isPermaLink="false">ashby:zapier:b942f43e-6684-47f5-8caf-36af4cbfa7e8</guid>
@@ -2246,6 +3590,30 @@
       <pubDate>Wed, 02 Dec 2026 23:06:11 GMT</pubDate>
       <category>Sales</category>
       <description>Instructure · Remote (Colombia) · Sales</description>
+    </item>
+    <item>
+      <title>Partner Account Manager - Boise at Human Interest</title>
+      <link>https://job-boards.greenhouse.io/humaninterest/jobs/8439386</link>
+      <guid isPermaLink="false">greenhouse:humaninterest:8439386</guid>
+      <pubDate>Wed, 02 Dec 2026 23:00:06 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Human Interest · Boise, ID Remote · Customer success</description>
+    </item>
+    <item>
+      <title>GTM AI &amp; Technology Adoption Manager at Quantum Metric</title>
+      <link>https://jobs.lever.co/quantummetric/50636fad-313a-47d7-a9bf-7d07476b79ab</link>
+      <guid isPermaLink="false">lever:quantummetric:50636fad-313a-47d7-a9bf-7d07476b79ab</guid>
+      <pubDate>Wed, 02 Dec 2026 22:52:06 GMT</pubDate>
+      <category>Software</category>
+      <description>Quantum Metric · Remote (Boston, MA) · USD 140,000–160,000 per year · Software</description>
+    </item>
+    <item>
+      <title>Platform Partner Marketing Manager at Stripe</title>
+      <link>https://stripe.com/jobs/search?gh_jid=8404125</link>
+      <guid isPermaLink="false">greenhouse:stripe:8404125</guid>
+      <pubDate>Wed, 02 Dec 2026 22:49:20 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Stripe · US-Remote or San Francisco · Marketing</description>
     </item>
     <item>
       <title>HR Operations Manager &amp; Austria Trade Law Representative at Justworks</title>
@@ -2264,6 +3632,14 @@
       <description>Tailscale · Remote (United States) · USD 98,000–139,000 per year · People &amp; HR</description>
     </item>
     <item>
+      <title>Account Manager at Pylon</title>
+      <link>https://jobs.ashbyhq.com/pylon/9537f549-db29-4379-aa69-477808109df5</link>
+      <guid isPermaLink="false">ashby:pylon:9537f549-db29-4379-aa69-477808109df5</guid>
+      <pubDate>Wed, 02 Dec 2026 22:32:52 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Pylon · Remote · USD 130,000–175,000 per year · Customer success</description>
+    </item>
+    <item>
       <title>Lead Admissions Inquiry Representative at Equip Health</title>
       <link>https://jobs.ashbyhq.com/equip/1a67aa44-ecad-461d-84b6-2778ac183d60</link>
       <guid isPermaLink="false">ashby:equip:1a67aa44-ecad-461d-84b6-2778ac183d60</guid>
@@ -2278,6 +3654,30 @@
       <pubDate>Wed, 02 Dec 2026 22:31:07 GMT</pubDate>
       <category>People &amp; HR</category>
       <description>Allara Health · Remote (United States) · People &amp; HR</description>
+    </item>
+    <item>
+      <title>Senior Recruiter, APJ at Temporal</title>
+      <link>https://jobs.ashbyhq.com/temporal/44c87933-77b8-4f8b-af31-85fadd2bd611</link>
+      <guid isPermaLink="false">ashby:temporal:44c87933-77b8-4f8b-af31-85fadd2bd611</guid>
+      <pubDate>Wed, 02 Dec 2026 22:28:33 GMT</pubDate>
+      <category>People &amp; HR</category>
+      <description>Temporal · Remote (Singapore, Singapore) · SGD 144,000–189,000 per year · People &amp; HR</description>
+    </item>
+    <item>
+      <title>Staff Software Engineer, Benchmarking at Temporal</title>
+      <link>https://jobs.ashbyhq.com/temporal/ccdfac80-07eb-4796-8442-dd9639e3d415</link>
+      <guid isPermaLink="false">ashby:temporal:ccdfac80-07eb-4796-8442-dd9639e3d415</guid>
+      <pubDate>Wed, 02 Dec 2026 22:27:06 GMT</pubDate>
+      <category>Software</category>
+      <description>Temporal · Remote (San Francisco, California) · USD 169,600–278,250 per year · Software</description>
+    </item>
+    <item>
+      <title>Social Media and Content Lead at Paxos</title>
+      <link>https://jobs.ashbyhq.com/paxos/43177d8e-3103-44e3-bb09-a3e15202b08a</link>
+      <guid isPermaLink="false">ashby:paxos:43177d8e-3103-44e3-bb09-a3e15202b08a</guid>
+      <pubDate>Wed, 02 Dec 2026 22:22:52 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Paxos · Remote - United States · USD 155,000–177,450 per year · Marketing</description>
     </item>
     <item>
       <title>Transit &amp; Mobility Consulting Practice Leader at Via</title>
@@ -2318,6 +3718,30 @@
       <pubDate>Wed, 02 Dec 2026 22:13:24 GMT</pubDate>
       <category>Finance</category>
       <description>Virta Health · Remote · USD 129,000–166,500 per year · Finance</description>
+    </item>
+    <item>
+      <title>Manager, AI &amp; Automation Solutions at Five9</title>
+      <link>https://www.five9.com/about/careers/job-detail?gh_jid=6278555004</link>
+      <guid isPermaLink="false">greenhouse:five9:6278555004</guid>
+      <pubDate>Wed, 02 Dec 2026 22:12:27 GMT</pubDate>
+      <category>Software</category>
+      <description>Five9 · United States (Remote) · Software</description>
+    </item>
+    <item>
+      <title>Senior Platform Architect, US at Temporal</title>
+      <link>https://jobs.ashbyhq.com/temporal/524e7348-28bd-424e-910e-fa6bd2e6d34c</link>
+      <guid isPermaLink="false">ashby:temporal:524e7348-28bd-424e-910e-fa6bd2e6d34c</guid>
+      <pubDate>Wed, 02 Dec 2026 22:11:36 GMT</pubDate>
+      <category>Software</category>
+      <description>Temporal · United States (Remote) · USD 126,000–165,375 per year · Software</description>
+    </item>
+    <item>
+      <title>Freelance Writer at Wpromote</title>
+      <link>https://jobs.lever.co/wpromote/0dc7fabc-4587-4fc9-b743-a3949f2f649b</link>
+      <guid isPermaLink="false">lever:wpromote:0dc7fabc-4587-4fc9-b743-a3949f2f649b</guid>
+      <pubDate>Wed, 02 Dec 2026 22:10:46 GMT</pubDate>
+      <category>Writing &amp; content</category>
+      <description>Wpromote · Remote, United States · Writing &amp; content</description>
     </item>
     <item>
       <title>Sr. Machine Learning Systems Engineer at AKASA</title>
@@ -2376,6 +3800,14 @@
       <description>Grafana Labs · Sweden (Remote) · Data</description>
     </item>
     <item>
+      <title>Senior Accounting Manager at Polymarket</title>
+      <link>https://jobs.ashbyhq.com/polymarket/53a422c3-4d89-4ca2-94a1-02f6488adb2f</link>
+      <guid isPermaLink="false">ashby:polymarket:53a422c3-4d89-4ca2-94a1-02f6488adb2f</guid>
+      <pubDate>Wed, 02 Dec 2026 21:47:22 GMT</pubDate>
+      <category>Finance</category>
+      <description>Polymarket · Remote · USD 175,000–200,000 per year · Finance</description>
+    </item>
+    <item>
       <title>Developer Marketing Manager, Campaigns &amp; Ecosystem at Dropbox</title>
       <link>https://jobs.dropbox.com/listing/8427990?gh_jid=8427990</link>
       <guid isPermaLink="false">greenhouse:dropbox:8427990</guid>
@@ -2390,6 +3822,14 @@
       <pubDate>Wed, 02 Dec 2026 21:45:25 GMT</pubDate>
       <category>Software</category>
       <description>Dropbox · Remote - US: Select locations · USD 138,500–187,300 per year · Software</description>
+    </item>
+    <item>
+      <title>IT Operations Specialist at Alpaca</title>
+      <link>https://job-boards.greenhouse.io/alpaca/jobs/6278488004</link>
+      <guid isPermaLink="false">greenhouse:alpaca:6278488004</guid>
+      <pubDate>Wed, 02 Dec 2026 21:42:09 GMT</pubDate>
+      <category>IT &amp; security</category>
+      <description>Alpaca · Remote - North America, Remote - Europe · IT &amp; security</description>
     </item>
     <item>
       <title>Strategic Account Executive, Mexico at GitLab</title>
@@ -2568,12 +4008,68 @@
       <description>Clover Health · Remote - USA · USD 196,200–255,000 per year · Legal</description>
     </item>
     <item>
+      <title>Channel Partnerships Lead at Sprout Social</title>
+      <link>https://sproutsocial.com/careers/open-positions/8437980/?gh_jid=8437980</link>
+      <guid isPermaLink="false">greenhouse:sproutsocial:8437980</guid>
+      <pubDate>Wed, 02 Dec 2026 20:58:09 GMT</pubDate>
+      <category>Sales</category>
+      <description>Sprout Social · Remote US · Sales</description>
+    </item>
+    <item>
+      <title>Senior Staff Product Manager, Core Primitives at Temporal</title>
+      <link>https://jobs.ashbyhq.com/temporal/7592248c-719a-485c-a1a9-9285f99ed56b</link>
+      <guid isPermaLink="false">ashby:temporal:7592248c-719a-485c-a1a9-9285f99ed56b</guid>
+      <pubDate>Wed, 02 Dec 2026 20:51:03 GMT</pubDate>
+      <category>Product</category>
+      <description>Temporal · United States (Remote) · USD 208,000–341,000 per year · Product</description>
+    </item>
+    <item>
+      <title>Staff Software Engineer, Developer Platform at Chainguard</title>
+      <link>https://job-boards.greenhouse.io/chainguard/jobs/4733191006</link>
+      <guid isPermaLink="false">greenhouse:chainguard:4733191006</guid>
+      <pubDate>Wed, 02 Dec 2026 20:50:01 GMT</pubDate>
+      <category>Software</category>
+      <description>Chainguard · United States - Remote · USD 205,000–231,000 per year · Software</description>
+    </item>
+    <item>
       <title>Agent Manager at Infinitus</title>
       <link>https://jobs.ashbyhq.com/infinitus/e3807b10-03dc-4186-96d3-1fa0c849a0da</link>
       <guid isPermaLink="false">ashby:infinitus:e3807b10-03dc-4186-96d3-1fa0c849a0da</guid>
       <pubDate>Wed, 02 Dec 2026 20:49:36 GMT</pubDate>
       <category>Customer success</category>
       <description>Infinitus · Remote · Customer success</description>
+    </item>
+    <item>
+      <title>Sales Recruiter (Contractor) at Sprout Social</title>
+      <link>https://sproutsocial.com/careers/open-positions/8438996/?gh_jid=8438996</link>
+      <guid isPermaLink="false">greenhouse:sproutsocial:8438996</guid>
+      <pubDate>Wed, 02 Dec 2026 20:36:25 GMT</pubDate>
+      <category>People &amp; HR</category>
+      <description>Sprout Social · Remote US · People &amp; HR</description>
+    </item>
+    <item>
+      <title>Manager, Sales Development - EMEA at Chainguard</title>
+      <link>https://job-boards.greenhouse.io/chainguard/jobs/4733284006</link>
+      <guid isPermaLink="false">greenhouse:chainguard:4733284006</guid>
+      <pubDate>Wed, 02 Dec 2026 20:29:52 GMT</pubDate>
+      <category>Sales</category>
+      <description>Chainguard · United Kingdom - Remote · Sales</description>
+    </item>
+    <item>
+      <title>Staff Applied Scientist, Property Analytics at Figure</title>
+      <link>https://job-boards.greenhouse.io/figure/jobs/8961599002</link>
+      <guid isPermaLink="false">greenhouse:figure:8961599002</guid>
+      <pubDate>Wed, 02 Dec 2026 20:28:25 GMT</pubDate>
+      <category>Data</category>
+      <description>Figure · Remote · Data</description>
+    </item>
+    <item>
+      <title>Senior Manager, Enterprise Developer Advocacy at Temporal</title>
+      <link>https://jobs.ashbyhq.com/temporal/ac5ef34f-98d9-4135-b1fd-697f8563a777</link>
+      <guid isPermaLink="false">ashby:temporal:ac5ef34f-98d9-4135-b1fd-697f8563a777</guid>
+      <pubDate>Wed, 02 Dec 2026 20:28:10 GMT</pubDate>
+      <category>Software</category>
+      <description>Temporal · United States (Remote) · USD 198,400–325,500 per year · Software</description>
     </item>
     <item>
       <title>Customer Success Business Operations Manager at Dropbox</title>
@@ -2590,6 +4086,22 @@
       <pubDate>Wed, 02 Dec 2026 20:23:43 GMT</pubDate>
       <category>Design</category>
       <description>Blueland · Remote · Design</description>
+    </item>
+    <item>
+      <title>RVP, Mid-Market at Impact.com</title>
+      <link>https://job-boards.greenhouse.io/impact/jobs/8969466002</link>
+      <guid isPermaLink="false">greenhouse:impact:8969466002</guid>
+      <pubDate>Wed, 02 Dec 2026 20:21:47 GMT</pubDate>
+      <category>Sales</category>
+      <description>Impact.com · Remote · Sales</description>
+    </item>
+    <item>
+      <title>Senior Software Engineer (Onchain Architect) - Multimodal Clearing at Alpaca</title>
+      <link>https://job-boards.greenhouse.io/alpaca/jobs/6269283004</link>
+      <guid isPermaLink="false">greenhouse:alpaca:6269283004</guid>
+      <pubDate>Wed, 02 Dec 2026 20:19:16 GMT</pubDate>
+      <category>Software</category>
+      <description>Alpaca · Remote - Europe or Remote America · Software</description>
     </item>
     <item>
       <title>Sr. Packaging Designer at Blueland</title>
@@ -2624,6 +4136,14 @@
       <description>Grove Collaborative · Remote · Writing &amp; content</description>
     </item>
     <item>
+      <title>Manager, Accounts Payable at Datadog</title>
+      <link>https://careers.datadoghq.com/detail/8434351/?gh_jid=8434351</link>
+      <guid isPermaLink="false">greenhouse:datadog:8434351</guid>
+      <pubDate>Wed, 02 Dec 2026 20:08:50 GMT</pubDate>
+      <category>Finance</category>
+      <description>Datadog · California, USA, Remote; Colorado, USA, Remote; Massachusetts, USA, Remote · USD 94,000–125,000 per year · Finance</description>
+    </item>
+    <item>
       <title>Medical Assistant - Hawaii at Cadence</title>
       <link>https://job-boards.greenhouse.io/cadencehealth/jobs/4733475006</link>
       <guid isPermaLink="false">greenhouse:cadencehealth:4733475006</guid>
@@ -2640,12 +4160,28 @@
       <description>Arcadia · Boston, DC, Remote · USD 160,000–190,000 per year · Finance</description>
     </item>
     <item>
+      <title>Vacation Rental Advisor at Evolve</title>
+      <link>https://job-boards.greenhouse.io/evolvevacationrental/jobs/8222611003</link>
+      <guid isPermaLink="false">greenhouse:evolvevacationrental:8222611003</guid>
+      <pubDate>Wed, 02 Dec 2026 19:58:41 GMT</pubDate>
+      <category>Operations</category>
+      <description>Evolve · Remote - US · Operations</description>
+    </item>
+    <item>
       <title>Solutions Architect at GitLab</title>
       <link>https://job-boards.greenhouse.io/gitlab/jobs/8943104002</link>
       <guid isPermaLink="false">greenhouse:gitlab:8943104002</guid>
       <pubDate>Wed, 02 Dec 2026 19:47:51 GMT</pubDate>
       <category>Sales</category>
       <description>GitLab · Remote · USD 113,000–191,000 per year · Sales</description>
+    </item>
+    <item>
+      <title>Senior Technical Support Specialist at Iterable</title>
+      <link>https://jobs.ashbyhq.com/iterable/2f0b36a5-b3a6-42d2-a5b5-dc11d76fb0c7</link>
+      <guid isPermaLink="false">ashby:iterable:2f0b36a5-b3a6-42d2-a5b5-dc11d76fb0c7</guid>
+      <pubDate>Wed, 02 Dec 2026 19:39:51 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Iterable · REMOTE - US · USD 80,000–110,000 per year · Customer success</description>
     </item>
     <item>
       <title>Customer Experience Lead at Nourish</title>
@@ -2704,6 +4240,22 @@
       <description>Supabase · Remote, AMER · Marketing</description>
     </item>
     <item>
+      <title>Project Manager - India at Alpaca</title>
+      <link>https://job-boards.greenhouse.io/alpaca/jobs/6277380004</link>
+      <guid isPermaLink="false">greenhouse:alpaca:6277380004</guid>
+      <pubDate>Wed, 02 Dec 2026 18:39:47 GMT</pubDate>
+      <category>Operations</category>
+      <description>Alpaca · Remote - India · Operations</description>
+    </item>
+    <item>
+      <title>Senior Full Stack Engineer at Alpaca</title>
+      <link>https://job-boards.greenhouse.io/alpaca/jobs/6277564004</link>
+      <guid isPermaLink="false">greenhouse:alpaca:6277564004</guid>
+      <pubDate>Wed, 02 Dec 2026 18:29:52 GMT</pubDate>
+      <category>Software</category>
+      <description>Alpaca · Remote - EMEA · Software</description>
+    </item>
+    <item>
       <title>Senior Product Manager, Khan Kids (12 month contract, 40 hours/week, $69/hour) at Khan Academy</title>
       <link>https://job-boards.greenhouse.io/khanacademy/jobs/8438519</link>
       <guid isPermaLink="false">greenhouse:khanacademy:8438519</guid>
@@ -2718,6 +4270,14 @@
       <pubDate>Wed, 02 Dec 2026 18:25:48 GMT</pubDate>
       <category>Education</category>
       <description>Great Minds · Remote · USD 154,000–178,000 per year · Education</description>
+    </item>
+    <item>
+      <title>FP&amp;A Automation Analyst (Remote - Brazil) at Loadsmart</title>
+      <link>https://jobs.lever.co/loadsmart/72497bd9-34c4-4414-a64c-60d7658ffa4b</link>
+      <guid isPermaLink="false">lever:loadsmart:72497bd9-34c4-4414-a64c-60d7658ffa4b</guid>
+      <pubDate>Wed, 02 Dec 2026 18:17:46 GMT</pubDate>
+      <category>Finance</category>
+      <description>Loadsmart · São Paulo / Remote · Finance</description>
     </item>
     <item>
       <title>Care Manager, Remote in Maryland at Aledade</title>
@@ -2736,12 +4296,36 @@
       <description>Wikimedia Foundation · Remote · IT &amp; security</description>
     </item>
     <item>
+      <title>Senior Named Account Executive, Austin/San Antonio at Cloudflare</title>
+      <link>https://boards.greenhouse.io/cloudflare/jobs/8419904?gh_jid=8419904</link>
+      <guid isPermaLink="false">greenhouse:cloudflare:8419904</guid>
+      <pubDate>Wed, 02 Dec 2026 17:55:42 GMT</pubDate>
+      <category>Sales</category>
+      <description>Cloudflare · Distributed · Sales</description>
+    </item>
+    <item>
+      <title>Business Recruiter - Contract at Alpaca</title>
+      <link>https://job-boards.greenhouse.io/alpaca/jobs/6278092004</link>
+      <guid isPermaLink="false">greenhouse:alpaca:6278092004</guid>
+      <pubDate>Wed, 02 Dec 2026 17:54:39 GMT</pubDate>
+      <category>People &amp; HR</category>
+      <description>Alpaca · Remote - EU - UK · People &amp; HR</description>
+    </item>
+    <item>
       <title>People Operations Partner at Paddle</title>
       <link>https://jobs.ashbyhq.com/paddle/135f1fd2-e008-41b8-a3af-085400619b3a</link>
       <guid isPermaLink="false">ashby:paddle:135f1fd2-e008-41b8-a3af-085400619b3a</guid>
       <pubDate>Wed, 02 Dec 2026 17:46:59 GMT</pubDate>
       <category>People &amp; HR</category>
       <description>Paddle · Remote (UK) · People &amp; HR</description>
+    </item>
+    <item>
+      <title>Head of Developer GTM at Cloudflare</title>
+      <link>https://boards.greenhouse.io/cloudflare/jobs/8415925?gh_jid=8415925</link>
+      <guid isPermaLink="false">greenhouse:cloudflare:8415925</guid>
+      <pubDate>Wed, 02 Dec 2026 17:27:04 GMT</pubDate>
+      <category>Software</category>
+      <description>Cloudflare · Distributed · Software</description>
     </item>
     <item>
       <title>Commercial Counsel at Supabase</title>
@@ -2968,6 +4552,14 @@
       <description>Mozilla · Remote · IT &amp; security</description>
     </item>
     <item>
+      <title>Software Engineer at Carrot</title>
+      <link>https://job-boards.greenhouse.io/carrotfertility/jobs/6270410004</link>
+      <guid isPermaLink="false">greenhouse:carrotfertility:6270410004</guid>
+      <pubDate>Wed, 02 Dec 2026 17:03:14 GMT</pubDate>
+      <category>Software</category>
+      <description>Carrot · Remote · Software</description>
+    </item>
+    <item>
       <title>Software Engineer, Modeling and Simulation at Kairos Power</title>
       <link>https://job-boards.greenhouse.io/kairospower/jobs/6240950004</link>
       <guid isPermaLink="false">greenhouse:kairospower:6240950004</guid>
@@ -2976,12 +4568,44 @@
       <description>Kairos Power · Alameda, CA or Remote · Software</description>
     </item>
     <item>
+      <title>Technical Recruiter at Render</title>
+      <link>https://jobs.ashbyhq.com/render/59234af4-4139-443d-9924-f39a7e39210d</link>
+      <guid isPermaLink="false">ashby:render:59234af4-4139-443d-9924-f39a7e39210d</guid>
+      <pubDate>Wed, 02 Dec 2026 16:45:20 GMT</pubDate>
+      <category>People &amp; HR</category>
+      <description>Render · Remote: United States · USD 155,000–205,000 per year · People &amp; HR</description>
+    </item>
+    <item>
       <title>Staff Software Engineer, Identity &amp; AI Platform- India at JumpCloud</title>
       <link>https://jobs.lever.co/jumpcloud/b8ed1bf7-4a73-4a10-9e4f-a9d95bf520f2</link>
       <guid isPermaLink="false">lever:jumpcloud:b8ed1bf7-4a73-4a10-9e4f-a9d95bf520f2</guid>
       <pubDate>Wed, 02 Dec 2026 16:37:47 GMT</pubDate>
       <category>Software</category>
       <description>JumpCloud · Bangalore, India - Remote · Software</description>
+    </item>
+    <item>
+      <title>Manager of Technical Writing at Cohere</title>
+      <link>https://jobs.ashbyhq.com/cohere/bad49011-f77b-4aa7-860f-0a988a86b55f</link>
+      <guid isPermaLink="false">ashby:cohere:bad49011-f77b-4aa7-860f-0a988a86b55f</guid>
+      <pubDate>Wed, 02 Dec 2026 16:20:16 GMT</pubDate>
+      <category>Writing &amp; content</category>
+      <description>Cohere · Remote (Canada) · USD 155,000–365,000 per year · Writing &amp; content</description>
+    </item>
+    <item>
+      <title>Sales Director, CEMEA at Temporal</title>
+      <link>https://jobs.ashbyhq.com/temporal/797b2b7c-a7f6-4a9a-a092-232ed6dacc53</link>
+      <guid isPermaLink="false">ashby:temporal:797b2b7c-a7f6-4a9a-a092-232ed6dacc53</guid>
+      <pubDate>Wed, 02 Dec 2026 16:16:52 GMT</pubDate>
+      <category>Sales</category>
+      <description>Temporal · Germany (Remote) · EUR 150,000–180,000 per year · Sales</description>
+    </item>
+    <item>
+      <title>Senior Manager, Sales, SME &amp; Growth, US at Airwallex</title>
+      <link>https://jobs.ashbyhq.com/airwallex/3d3674e2-3139-4728-ba1a-ee340ba066b0</link>
+      <guid isPermaLink="false">ashby:airwallex:3d3674e2-3139-4728-ba1a-ee340ba066b0</guid>
+      <pubDate>Wed, 02 Dec 2026 16:12:35 GMT</pubDate>
+      <category>Sales</category>
+      <description>Airwallex · US - Remote · USD 300,000–420,000 per year · Sales</description>
     </item>
     <item>
       <title>Senior Program Manager, Talent Acquisition Strategy at Dropbox</title>
@@ -2998,6 +4622,22 @@
       <pubDate>Wed, 02 Dec 2026 16:12:10 GMT</pubDate>
       <category>People &amp; HR</category>
       <description>Dropbox · Remote - US: Select locations · USD 173,300–234,500 per year · People &amp; HR</description>
+    </item>
+    <item>
+      <title>Manager, Enterprise Sales - Germany at Zip</title>
+      <link>https://jobs.ashbyhq.com/zip/54dc691e-507b-4a0a-9dd0-2c749815c64b</link>
+      <guid isPermaLink="false">ashby:zip:54dc691e-507b-4a0a-9dd0-2c749815c64b</guid>
+      <pubDate>Wed, 02 Dec 2026 16:10:44 GMT</pubDate>
+      <category>Sales</category>
+      <description>Zip · Remote - Germany · Sales</description>
+    </item>
+    <item>
+      <title>Senior Field Marketing Manager at Redis</title>
+      <link>https://jobs.ashbyhq.com/Redis/6fbfae6c-6fb2-455d-b85f-c853100d3cec</link>
+      <guid isPermaLink="false">ashby:redis:6fbfae6c-6fb2-455d-b85f-c853100d3cec</guid>
+      <pubDate>Wed, 02 Dec 2026 15:57:41 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Redis · Remote (Singapore) · Marketing</description>
     </item>
     <item>
       <title>Senior Account Based Marketing Manager at GitLab</title>
@@ -3022,6 +4662,14 @@
       <pubDate>Wed, 02 Dec 2026 15:28:25 GMT</pubDate>
       <category>Marketing</category>
       <description>Vanta · Remote U.S. · USD 201,000–237,000 per year · Marketing</description>
+    </item>
+    <item>
+      <title>Partner Success Manager at Five9</title>
+      <link>https://www.five9.com/about/careers/job-detail?gh_jid=6277456004</link>
+      <guid isPermaLink="false">greenhouse:five9:6277456004</guid>
+      <pubDate>Wed, 02 Dec 2026 15:23:06 GMT</pubDate>
+      <category>Software</category>
+      <description>Five9 · Remote, United Kingdom · Software</description>
     </item>
     <item>
       <title>Senior Business Development Manager at Dropbox</title>
@@ -3056,12 +4704,44 @@
       <description>Affirm · Remote Canada · Software</description>
     </item>
     <item>
+      <title>Channel Solutions Engineer at Snyk</title>
+      <link>https://jobs.ashbyhq.com/Snyk/8d6ce438-04c4-4628-b049-a4cfbc2e7c96</link>
+      <guid isPermaLink="false">ashby:snyk:8d6ce438-04c4-4628-b049-a4cfbc2e7c96</guid>
+      <pubDate>Wed, 02 Dec 2026 14:32:22 GMT</pubDate>
+      <category>Sales</category>
+      <description>Snyk · United States - TX Remote · USD 188,000–235,000 per year · Sales</description>
+    </item>
+    <item>
+      <title>Senior Talent Acquisition Partner at Payscale</title>
+      <link>https://jobs.ashbyhq.com/Payscale/ba433f5f-2218-4caa-a6a8-4406c0ad881b</link>
+      <guid isPermaLink="false">ashby:payscale:ba433f5f-2218-4caa-a6a8-4406c0ad881b</guid>
+      <pubDate>Wed, 02 Dec 2026 14:28:57 GMT</pubDate>
+      <category>People &amp; HR</category>
+      <description>Payscale · Remote-United States · USD 89,100–111,400 per year · People &amp; HR</description>
+    </item>
+    <item>
       <title>Internal Controls Specialist II at Affirm</title>
       <link>https://job-boards.greenhouse.io/affirm/jobs/8220089003</link>
       <guid isPermaLink="false">greenhouse:affirm:8220089003</guid>
       <pubDate>Wed, 02 Dec 2026 14:27:07 GMT</pubDate>
       <category>Finance</category>
       <description>Affirm · Remote Poland · Finance</description>
+    </item>
+    <item>
+      <title>Influencer Marketing Account Lead at Later</title>
+      <link>https://job-boards.greenhouse.io/later/jobs/8966841002</link>
+      <guid isPermaLink="false">greenhouse:later:8966841002</guid>
+      <pubDate>Wed, 02 Dec 2026 14:25:09 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Later · Remote · Marketing</description>
+    </item>
+    <item>
+      <title>Sales Compliance Analyst I at Motive</title>
+      <link>https://job-boards.greenhouse.io/gomotive/jobs/8964041002</link>
+      <guid isPermaLink="false">greenhouse:gomotive:8964041002</guid>
+      <pubDate>Wed, 02 Dec 2026 14:13:57 GMT</pubDate>
+      <category>Sales</category>
+      <description>Motive · Remote - Islamabad · Sales</description>
     </item>
     <item>
       <title>Director, Professional Services at Collibra</title>
@@ -3072,6 +4752,14 @@
       <description>Collibra · Remote, Australia · Data</description>
     </item>
     <item>
+      <title>Account Executive (Enterprise), DACH at Redis</title>
+      <link>https://jobs.ashbyhq.com/Redis/b45d7df2-556c-4ac0-b4c3-1a4901baf659</link>
+      <guid isPermaLink="false">ashby:redis:b45d7df2-556c-4ac0-b4c3-1a4901baf659</guid>
+      <pubDate>Wed, 02 Dec 2026 13:23:40 GMT</pubDate>
+      <category>Sales</category>
+      <description>Redis · Remote (Germany) · EUR 200,000–253,000 per year · Sales</description>
+    </item>
+    <item>
       <title>Senior Technical Success Manager - DACH &amp; North at Amplitude</title>
       <link>https://jobs.ashbyhq.com/amplitude/6959cf25-c9f0-4d35-abf7-8fdaedf92695</link>
       <guid isPermaLink="false">ashby:amplitude:6959cf25-c9f0-4d35-abf7-8fdaedf92695</guid>
@@ -3080,12 +4768,28 @@
       <description>Amplitude · Remote-Germany · Customer success</description>
     </item>
     <item>
+      <title>Head of Field &amp; Partner Marketing (Remote East Coast / Central) at n8n</title>
+      <link>https://jobs.ashbyhq.com/n8n/421bf1be-60d2-4ba5-bff7-0fa48a3d9161</link>
+      <guid isPermaLink="false">ashby:n8n:421bf1be-60d2-4ba5-bff7-0fa48a3d9161</guid>
+      <pubDate>Wed, 02 Dec 2026 12:56:15 GMT</pubDate>
+      <category>Marketing</category>
+      <description>n8n · Remote (Germany) · Marketing</description>
+    </item>
+    <item>
       <title>Senior Legal Counsel, Privacy at DuckDuckGo</title>
       <link>https://jobs.ashbyhq.com/duck-duck-go/e55784bf-25e8-46fc-9d71-22bf9608d5ad</link>
       <guid isPermaLink="false">ashby:duck-duck-go:e55784bf-25e8-46fc-9d71-22bf9608d5ad</guid>
       <pubDate>Wed, 02 Dec 2026 12:44:23 GMT</pubDate>
       <category>Legal</category>
       <description>DuckDuckGo · United States (Remote) · USD 190,500 per year · Legal</description>
+    </item>
+    <item>
+      <title>Account Executive - India at Chainguard</title>
+      <link>https://job-boards.greenhouse.io/chainguard/jobs/4732963006</link>
+      <guid isPermaLink="false">greenhouse:chainguard:4732963006</guid>
+      <pubDate>Wed, 02 Dec 2026 12:16:17 GMT</pubDate>
+      <category>Sales</category>
+      <description>Chainguard · India - Remote · Sales</description>
     </item>
     <item>
       <title>Professional Services Technical Architect, EMEA at GitLab</title>
@@ -3102,6 +4806,14 @@
       <pubDate>Wed, 02 Dec 2026 10:35:59 GMT</pubDate>
       <category>Sales</category>
       <description>Kraken · Remote, USA · USD 165,000–200,000 per year · Sales</description>
+    </item>
+    <item>
+      <title>Head of Product Marketing (East Coast US) at n8n</title>
+      <link>https://jobs.ashbyhq.com/n8n/4ff9131b-5a83-4590-8231-022a17d211f6</link>
+      <guid isPermaLink="false">ashby:n8n:4ff9131b-5a83-4590-8231-022a17d211f6</guid>
+      <pubDate>Wed, 02 Dec 2026 10:29:29 GMT</pubDate>
+      <category>Product</category>
+      <description>n8n · Remote (New York, United States) · Product</description>
     </item>
     <item>
       <title>Senior Software Engineer - Databases SRE | Sweden | Remote at Grafana Labs</title>
@@ -3144,6 +4856,14 @@
       <description>Grafana Labs · United Kingdom (Remote) · Software</description>
     </item>
     <item>
+      <title>Account Executive at Chainguard</title>
+      <link>https://job-boards.greenhouse.io/chainguard/jobs/4732971006</link>
+      <guid isPermaLink="false">greenhouse:chainguard:4732971006</guid>
+      <pubDate>Wed, 02 Dec 2026 07:48:12 GMT</pubDate>
+      <category>Sales</category>
+      <description>Chainguard · India - Remote · Sales</description>
+    </item>
+    <item>
       <title>Technical Recruiter - Specialized Eng at Plaid</title>
       <link>https://jobs.ashbyhq.com/plaid/aede5b88-a25a-4d43-b867-4e7d50f5a7e2</link>
       <guid isPermaLink="false">ashby:plaid:aede5b88-a25a-4d43-b867-4e7d50f5a7e2</guid>
@@ -3174,6 +4894,14 @@
       <pubDate>Wed, 02 Dec 2026 01:33:37 GMT</pubDate>
       <category>Software</category>
       <description>Coinbase · Remote - USA · USD 253,895–298,700 per year · Software</description>
+    </item>
+    <item>
+      <title>Growth Marketing Manager (Lifecycle) at Phantom</title>
+      <link>https://jobs.ashbyhq.com/phantom/7d8ded79-dc7c-4129-8f46-42f0405713ed</link>
+      <guid isPermaLink="false">ashby:phantom:7d8ded79-dc7c-4129-8f46-42f0405713ed</guid>
+      <pubDate>Wed, 02 Dec 2026 01:25:12 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Phantom · Remote-US · Marketing</description>
     </item>
     <item>
       <title>Talent Acquisition Partner, GTM &amp; Corporate at Fleetio</title>
@@ -3208,6 +4936,14 @@
       <description>Omada Health · Remote, USA · Marketing</description>
     </item>
     <item>
+      <title>Onboarding Consultant at Evolve</title>
+      <link>https://job-boards.greenhouse.io/evolvevacationrental/jobs/8221823003</link>
+      <guid isPermaLink="false">greenhouse:evolvevacationrental:8221823003</guid>
+      <pubDate>Tue, 01 Dec 2026 23:55:17 GMT</pubDate>
+      <category>Operations</category>
+      <description>Evolve · Remote - US · Operations</description>
+    </item>
+    <item>
       <title>Product Marketing Manager, Dropbox Platform at Dropbox</title>
       <link>https://jobs.dropbox.com/listing/8412492?gh_jid=8412492</link>
       <guid isPermaLink="false">greenhouse:dropbox:8412492</guid>
@@ -3232,6 +4968,14 @@
       <description>Plaid · Remote (London Office) · GBP 55,355–65,524 per year · Customer success</description>
     </item>
     <item>
+      <title>Strategic Account Executive at Motive</title>
+      <link>https://job-boards.greenhouse.io/gomotive/jobs/8646205002</link>
+      <guid isPermaLink="false">greenhouse:gomotive:8646205002</guid>
+      <pubDate>Tue, 01 Dec 2026 23:08:56 GMT</pubDate>
+      <category>Sales</category>
+      <description>Motive · Canada - Remote · CAD 372,000 per year · Sales</description>
+    </item>
+    <item>
       <title>Senior Health Economics and Outcomes Scientist at Virta Health</title>
       <link>https://jobs.ashbyhq.com/virtahealth/a343d597-6f41-4ac3-811d-52c4dfe98b26</link>
       <guid isPermaLink="false">ashby:virtahealth:a343d597-6f41-4ac3-811d-52c4dfe98b26</guid>
@@ -3246,6 +4990,38 @@
       <pubDate>Tue, 01 Dec 2026 23:02:12 GMT</pubDate>
       <category>Customer success</category>
       <description>JumpCloud · Mexico City, Mexico - Remote · Customer success</description>
+    </item>
+    <item>
+      <title>Community Engagement Manager, Data Centers (Ohio) at Anthropic</title>
+      <link>https://job-boards.greenhouse.io/anthropic/jobs/5498412008</link>
+      <guid isPermaLink="false">greenhouse:anthropic:5498412008</guid>
+      <pubDate>Tue, 01 Dec 2026 22:48:43 GMT</pubDate>
+      <category>Data</category>
+      <description>Anthropic · Remote-Friendly (Travel Required), United States · Data</description>
+    </item>
+    <item>
+      <title>Senior Employment Counsel at Dataiku</title>
+      <link>https://job-boards.greenhouse.io/dataiku/jobs/6274163004</link>
+      <guid isPermaLink="false">greenhouse:dataiku:6274163004</guid>
+      <pubDate>Tue, 01 Dec 2026 22:41:53 GMT</pubDate>
+      <category>Legal</category>
+      <description>Dataiku · United States, Remote · Legal</description>
+    </item>
+    <item>
+      <title>VP, Product Management - Data at 6sense</title>
+      <link>https://boards.greenhouse.io/6sense/jobs/8403276?gh_jid=8403276</link>
+      <guid isPermaLink="false">greenhouse:6sense:8403276</guid>
+      <pubDate>Tue, 01 Dec 2026 22:28:27 GMT</pubDate>
+      <category>Data</category>
+      <description>6sense · United States, Remote · Data</description>
+    </item>
+    <item>
+      <title>Senior Regulatory Counsel, Americas at Airwallex</title>
+      <link>https://jobs.ashbyhq.com/airwallex/0045fa10-c1a6-4e00-84c5-80e762ffb380</link>
+      <guid isPermaLink="false">ashby:airwallex:0045fa10-c1a6-4e00-84c5-80e762ffb380</guid>
+      <pubDate>Tue, 01 Dec 2026 22:27:32 GMT</pubDate>
+      <category>Legal</category>
+      <description>Airwallex · US - Remote · USD 114,000–185,000 per year · Legal</description>
     </item>
     <item>
       <title>Manager, Provider Partnerships - Austin, TX at Talkiatry</title>
@@ -3288,6 +5064,22 @@
       <description>Headway · Remote · USD 169,600–265,000 per year · Operations</description>
     </item>
     <item>
+      <title>Junior Brand Designer at Phantom</title>
+      <link>https://jobs.ashbyhq.com/phantom/e9b7f265-ea29-40f9-91df-f38950d64526</link>
+      <guid isPermaLink="false">ashby:phantom:e9b7f265-ea29-40f9-91df-f38950d64526</guid>
+      <pubDate>Tue, 01 Dec 2026 22:16:30 GMT</pubDate>
+      <category>Design</category>
+      <description>Phantom · Remote-US · Design</description>
+    </item>
+    <item>
+      <title>Financial Systems Senior Manager (NetSuite) at Wellhub</title>
+      <link>https://job-boards.greenhouse.io/gympass/jobs/8952849002</link>
+      <guid isPermaLink="false">greenhouse:gympass:8952849002</guid>
+      <pubDate>Tue, 01 Dec 2026 22:14:44 GMT</pubDate>
+      <category>Finance</category>
+      <description>Wellhub · Brazil (Remote) · Finance</description>
+    </item>
+    <item>
       <title>Manager, Provider Partnerships - Houston, TX at Talkiatry</title>
       <link>https://jobs.ashbyhq.com/talkiatry/df351fde-b71a-4089-ad30-99b200aa6601</link>
       <guid isPermaLink="false">ashby:talkiatry:df351fde-b71a-4089-ad30-99b200aa6601</guid>
@@ -3320,6 +5112,38 @@
       <description>Linear · Remote (North America) · Sales</description>
     </item>
     <item>
+      <title>Senior Site Reliability Engineer, Konnect at Kong</title>
+      <link>https://jobs.ashbyhq.com/kong/a6bde61a-e506-47ea-9626-76bf97a69b88</link>
+      <guid isPermaLink="false">ashby:kong:a6bde61a-e506-47ea-9626-76bf97a69b88</guid>
+      <pubDate>Tue, 01 Dec 2026 21:45:22 GMT</pubDate>
+      <category>Software</category>
+      <description>Kong · Remote (Washington, United States) · USD 130,000–180,000 per year · Software</description>
+    </item>
+    <item>
+      <title>Senior Software Engineer, Fullstack at Dave</title>
+      <link>https://jobs.ashbyhq.com/dave/857794a6-81c9-42eb-bd68-6c2bae88d45d</link>
+      <guid isPermaLink="false">ashby:dave:857794a6-81c9-42eb-bd68-6c2bae88d45d</guid>
+      <pubDate>Tue, 01 Dec 2026 21:41:54 GMT</pubDate>
+      <category>Software</category>
+      <description>Dave · Remote (United States) · USD 150,000–224,000 per year · Software</description>
+    </item>
+    <item>
+      <title>Director,  Solutions Architecture at Temporal</title>
+      <link>https://jobs.ashbyhq.com/temporal/fe3c3ac8-fa60-421c-a58f-97337480605b</link>
+      <guid isPermaLink="false">ashby:temporal:fe3c3ac8-fa60-421c-a58f-97337480605b</guid>
+      <pubDate>Tue, 01 Dec 2026 21:31:48 GMT</pubDate>
+      <category>Sales</category>
+      <description>Temporal · United States (Remote) · USD 215,000–282,975 per year · Sales</description>
+    </item>
+    <item>
+      <title>Manager, Solutions Architecture at Temporal</title>
+      <link>https://jobs.ashbyhq.com/temporal/6b4e4186-d480-4e8d-8897-c068b7240d82</link>
+      <guid isPermaLink="false">ashby:temporal:6b4e4186-d480-4e8d-8897-c068b7240d82</guid>
+      <pubDate>Tue, 01 Dec 2026 21:31:30 GMT</pubDate>
+      <category>Sales</category>
+      <description>Temporal · United States (Remote) · USD 168,000–220,000 per year · Sales</description>
+    </item>
+    <item>
       <title>Complaints Analyst III at Coinbase</title>
       <link>https://www.coinbase.com/careers/positions/8434534?gh_jid=8434534</link>
       <guid isPermaLink="false">greenhouse:coinbase:8434534</guid>
@@ -3342,6 +5166,14 @@
       <pubDate>Tue, 01 Dec 2026 21:22:02 GMT</pubDate>
       <category>Sales</category>
       <description>Astronomer · Remote (Chicago) · Sales</description>
+    </item>
+    <item>
+      <title>Creative Operations Manager at Phantom</title>
+      <link>https://jobs.ashbyhq.com/phantom/d64dd80a-8745-482e-9da3-797cf51b003b</link>
+      <guid isPermaLink="false">ashby:phantom:d64dd80a-8745-482e-9da3-797cf51b003b</guid>
+      <pubDate>Tue, 01 Dec 2026 21:19:15 GMT</pubDate>
+      <category>Operations</category>
+      <description>Phantom · Remote-US · Operations</description>
     </item>
     <item>
       <title>Engagement Manager, Medicaid Analytics at Arcadia</title>
@@ -3392,12 +5224,52 @@
       <description>Mercury · San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States · USD 207,000–250,900 per year · Data</description>
     </item>
     <item>
+      <title>EMEA Partner &amp; Alliances Lead at LaunchDarkly</title>
+      <link>https://job-boards.greenhouse.io/launchdarkly/jobs/8221527003</link>
+      <guid isPermaLink="false">greenhouse:launchdarkly:8221527003</guid>
+      <pubDate>Tue, 01 Dec 2026 20:43:14 GMT</pubDate>
+      <category>Software</category>
+      <description>LaunchDarkly · London, England, United Kingdom; Remote - EMEA · Software</description>
+    </item>
+    <item>
       <title>Senior Business Development Manager - robotics startup at Glacier</title>
       <link>https://jobs.ashbyhq.com/glacier/0d8170c8-062b-460c-8531-ca2dd434fb06</link>
       <guid isPermaLink="false">ashby:glacier:0d8170c8-062b-460c-8531-ca2dd434fb06</guid>
       <pubDate>Tue, 01 Dec 2026 20:38:48 GMT</pubDate>
       <category>Sales</category>
       <description>Glacier · Remote MT or CT times · Sales</description>
+    </item>
+    <item>
+      <title>Manager, FCC Monitoring &amp; Testing, Americas at Airwallex</title>
+      <link>https://jobs.ashbyhq.com/airwallex/b29a724e-3c44-4c4b-a4d5-e9869fd315a7</link>
+      <guid isPermaLink="false">ashby:airwallex:b29a724e-3c44-4c4b-a4d5-e9869fd315a7</guid>
+      <pubDate>Tue, 01 Dec 2026 20:33:00 GMT</pubDate>
+      <category>Legal</category>
+      <description>Airwallex · US - Remote · USD 120,000–150,000 per year · Legal</description>
+    </item>
+    <item>
+      <title>Bilingual Account Executive, SME &amp; Growth, Ottawa at Airwallex</title>
+      <link>https://jobs.ashbyhq.com/airwallex/5d0d003e-6ce3-4735-afd8-4d9f8c7e0612</link>
+      <guid isPermaLink="false">ashby:airwallex:5d0d003e-6ce3-4735-afd8-4d9f8c7e0612</guid>
+      <pubDate>Tue, 01 Dec 2026 20:32:11 GMT</pubDate>
+      <category>Sales</category>
+      <description>Airwallex · Remote (CA - Ottawa) · CAD 200,000–300,000 per year · Sales</description>
+    </item>
+    <item>
+      <title>Head of Global Partners &amp; Alliances at G-P (Globalization Partners)</title>
+      <link>https://job-boards.greenhouse.io/globalizationpartners/jobs/8220972003</link>
+      <guid isPermaLink="false">greenhouse:globalizationpartners:8220972003</guid>
+      <pubDate>Tue, 01 Dec 2026 20:31:59 GMT</pubDate>
+      <category>Sales</category>
+      <description>G-P (Globalization Partners) · United States (Remote-First) · Sales</description>
+    </item>
+    <item>
+      <title>Account Executive, Commercial at Airwallex</title>
+      <link>https://jobs.ashbyhq.com/airwallex/f9cf2cf8-6c3b-4376-a3c8-c5510bc6ded2</link>
+      <guid isPermaLink="false">ashby:airwallex:f9cf2cf8-6c3b-4376-a3c8-c5510bc6ded2</guid>
+      <pubDate>Tue, 01 Dec 2026 20:29:51 GMT</pubDate>
+      <category>Sales</category>
+      <description>Airwallex · Remote (CA - Ottawa) · CAD 200,000–250,000 per year · Sales</description>
     </item>
     <item>
       <title>Commercial Account Executive - France at ClickHouse</title>
@@ -3416,12 +5288,52 @@
       <description>ClickHouse · Remote (France) · Sales</description>
     </item>
     <item>
+      <title>Enterprise Sales Engineer - SLED at Datadog</title>
+      <link>https://careers.datadoghq.com/detail/8413903/?gh_jid=8413903</link>
+      <guid isPermaLink="false">greenhouse:datadog:8413903</guid>
+      <pubDate>Tue, 01 Dec 2026 20:23:44 GMT</pubDate>
+      <category>Sales</category>
+      <description>Datadog · California, USA, Remote; Colorado, USA, Remote; Oregon, USA, Remote; Texas, USA, Remote; Washington, USA, Remote · USD 118,000–157,000 per year · Sales</description>
+    </item>
+    <item>
+      <title>Security Engineering Manager - Enterprise Security at Spotify</title>
+      <link>https://jobs.lever.co/spotify/57ef7cdf-f2de-4d23-94cb-d2693b690040</link>
+      <guid isPermaLink="false">lever:spotify:57ef7cdf-f2de-4d23-94cb-d2693b690040</guid>
+      <pubDate>Tue, 01 Dec 2026 20:22:46 GMT</pubDate>
+      <category>IT &amp; security</category>
+      <description>Spotify · Remote (Stockholm) · IT &amp; security</description>
+    </item>
+    <item>
       <title>HRIS Manager at Apex Companies</title>
       <link>https://job-boards.greenhouse.io/apexcompanies/jobs/5498056008</link>
       <guid isPermaLink="false">greenhouse:apexcompanies:5498056008</guid>
       <pubDate>Tue, 01 Dec 2026 20:14:01 GMT</pubDate>
       <category>People &amp; HR</category>
       <description>Apex Companies · Remote · USD 100,000–130,000 per year · People &amp; HR</description>
+    </item>
+    <item>
+      <title>Security Engineer - Incident Management at Spotify</title>
+      <link>https://jobs.lever.co/spotify/7a7d9689-6e59-4d5b-890d-38a6b95a3ee0</link>
+      <guid isPermaLink="false">lever:spotify:7a7d9689-6e59-4d5b-890d-38a6b95a3ee0</guid>
+      <pubDate>Tue, 01 Dec 2026 20:13:22 GMT</pubDate>
+      <category>IT &amp; security</category>
+      <description>Spotify · Remote (London) · IT &amp; security</description>
+    </item>
+    <item>
+      <title>Enterprise Account Executive - Germany at Kong</title>
+      <link>https://jobs.ashbyhq.com/kong/eea494f4-4383-4191-b661-ec60e6100c38</link>
+      <guid isPermaLink="false">ashby:kong:eea494f4-4383-4191-b661-ec60e6100c38</guid>
+      <pubDate>Tue, 01 Dec 2026 20:08:04 GMT</pubDate>
+      <category>Sales</category>
+      <description>Kong · Remote (Germany) · Sales</description>
+    </item>
+    <item>
+      <title>Enterprise Account Executive at 6sense</title>
+      <link>https://boards.greenhouse.io/6sense/jobs/8413785?gh_jid=8413785</link>
+      <guid isPermaLink="false">greenhouse:6sense:8413785</guid>
+      <pubDate>Tue, 01 Dec 2026 20:05:49 GMT</pubDate>
+      <category>Sales</category>
+      <description>6sense · United States, Remote · Sales</description>
     </item>
     <item>
       <title>Sr. Partnerships Development Representative at Lyra Health</title>
@@ -3440,6 +5352,30 @@
       <description>Virta Health · Remote · USD 141,000–182,000 per year · Sales</description>
     </item>
     <item>
+      <title>Pricing &amp; Risk Analyst at Kin Insurance</title>
+      <link>https://jobs.ashbyhq.com/kin/99967c4f-e3cc-42b3-90d0-0f4499140c22</link>
+      <guid isPermaLink="false">ashby:kin:99967c4f-e3cc-42b3-90d0-0f4499140c22</guid>
+      <pubDate>Tue, 01 Dec 2026 19:49:32 GMT</pubDate>
+      <category>Operations</category>
+      <description>Kin Insurance · Remote · USD 80,000–115,000 per year · Operations</description>
+    </item>
+    <item>
+      <title>Senior Business Systems Analyst, GTM at PandaDoc</title>
+      <link>https://job-boards.greenhouse.io/pandadoc/jobs/8431233</link>
+      <guid isPermaLink="false">greenhouse:pandadoc:8431233</guid>
+      <pubDate>Tue, 01 Dec 2026 19:37:57 GMT</pubDate>
+      <category>Operations</category>
+      <description>PandaDoc · Remote (USA) · Operations</description>
+    </item>
+    <item>
+      <title>Product Support Engineer - APAC at Ashby</title>
+      <link>https://jobs.ashbyhq.com/Ashby/cf34cf62-5348-4bd5-bd8c-22a77467162d</link>
+      <guid isPermaLink="false">ashby:ashby:cf34cf62-5348-4bd5-bd8c-22a77467162d</guid>
+      <pubDate>Tue, 01 Dec 2026 19:28:14 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Ashby · Remote (Australia) · JPY 11,950,000–13,750,000 per year · Customer success</description>
+    </item>
+    <item>
       <title>Senior Software Engineer - Cloud Operator at ClickHouse</title>
       <link>https://jobs.ashbyhq.com/clickhouse/4df87952-8400-439f-82e2-4a31b99b6232</link>
       <guid isPermaLink="false">ashby:clickhouse:4df87952-8400-439f-82e2-4a31b99b6232</guid>
@@ -3448,12 +5384,60 @@
       <description>ClickHouse · Remote (United Kingdom) · Software</description>
     </item>
     <item>
+      <title>Business Development Representative (UK) at Cortex</title>
+      <link>https://job-boards.greenhouse.io/cortex/jobs/5498028008</link>
+      <guid isPermaLink="false">greenhouse:cortex:5498028008</guid>
+      <pubDate>Tue, 01 Dec 2026 19:20:38 GMT</pubDate>
+      <category>Sales</category>
+      <description>Cortex · Remote · Sales</description>
+    </item>
+    <item>
+      <title>Security Engineer - Incident Management at Spotify</title>
+      <link>https://jobs.lever.co/spotify/b6214bce-71f6-4368-b4eb-055ff3742e86</link>
+      <guid isPermaLink="false">lever:spotify:b6214bce-71f6-4368-b4eb-055ff3742e86</guid>
+      <pubDate>Tue, 01 Dec 2026 19:13:21 GMT</pubDate>
+      <category>IT &amp; security</category>
+      <description>Spotify · Remote (New York, NY) · IT &amp; security</description>
+    </item>
+    <item>
+      <title>Sr. Software Engineer II, AI Experience (Remote Eligible) at Smartsheet</title>
+      <link>https://job-boards.greenhouse.io/smartsheet/jobs/8434679</link>
+      <guid isPermaLink="false">greenhouse:smartsheet:8434679</guid>
+      <pubDate>Tue, 01 Dec 2026 19:12:53 GMT</pubDate>
+      <category>Software</category>
+      <description>Smartsheet · -REMOTE, USA- · Software</description>
+    </item>
+    <item>
       <title>Senior Software Engineer - Cloud Operator at ClickHouse</title>
       <link>https://jobs.ashbyhq.com/clickhouse/ae1fb5e8-3557-40c1-b850-681a679601c6</link>
       <guid isPermaLink="false">ashby:clickhouse:ae1fb5e8-3557-40c1-b850-681a679601c6</guid>
       <pubDate>Tue, 01 Dec 2026 19:04:18 GMT</pubDate>
       <category>Software</category>
       <description>ClickHouse · Remote (United States) · USD 155,000–260,000 per year · Software</description>
+    </item>
+    <item>
+      <title>Sr. Field Marketing Manager - West at Tines</title>
+      <link>https://job-boards.greenhouse.io/tines/jobs/6275922004</link>
+      <guid isPermaLink="false">greenhouse:tines:6275922004</guid>
+      <pubDate>Tue, 01 Dec 2026 18:55:09 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Tines · United States - West (Remote) · Marketing</description>
+    </item>
+    <item>
+      <title>Senior Solutions Engineer | West Coast - Remote at n8n</title>
+      <link>https://jobs.ashbyhq.com/n8n/124a2198-cd7f-4df8-8a55-b648a8601d85</link>
+      <guid isPermaLink="false">ashby:n8n:124a2198-cd7f-4df8-8a55-b648a8601d85</guid>
+      <pubDate>Tue, 01 Dec 2026 18:42:53 GMT</pubDate>
+      <category>Sales</category>
+      <description>n8n · Remote (California, United States) · USD 275,000–295,000 per year · Sales</description>
+    </item>
+    <item>
+      <title>Senior Solutions Engineer | East Coast/Central - Remote at n8n</title>
+      <link>https://jobs.ashbyhq.com/n8n/53da0231-00c9-4aae-80e3-16d3a93c3381</link>
+      <guid isPermaLink="false">ashby:n8n:53da0231-00c9-4aae-80e3-16d3a93c3381</guid>
+      <pubDate>Tue, 01 Dec 2026 18:32:50 GMT</pubDate>
+      <category>Sales</category>
+      <description>n8n · Remote (Massachusetts, United States) · USD 275,000–295,000 per year · Sales</description>
     </item>
     <item>
       <title>Software Engineer II, Fullstack (Zero to One Labs) at Affirm</title>
@@ -3496,6 +5480,14 @@
       <description>Vitally · Remote · Software</description>
     </item>
     <item>
+      <title>Head of Product Marketing (Remote Europe) at n8n</title>
+      <link>https://jobs.ashbyhq.com/n8n/bc280555-bb85-4fee-836c-3a93bf58beff</link>
+      <guid isPermaLink="false">ashby:n8n:bc280555-bb85-4fee-836c-3a93bf58beff</guid>
+      <pubDate>Tue, 01 Dec 2026 18:19:01 GMT</pubDate>
+      <category>Product</category>
+      <description>n8n · Remote (Germany) · Product</description>
+    </item>
+    <item>
       <title>Head of Product Marketing at CertifyOS</title>
       <link>https://jobs.ashbyhq.com/certifyos/64e4e5e8-fd5a-43b5-b7e4-9b66fa00c6e0</link>
       <guid isPermaLink="false">ashby:certifyos:64e4e5e8-fd5a-43b5-b7e4-9b66fa00c6e0</guid>
@@ -3520,6 +5512,22 @@
       <description>Two Chairs · Remote, United States · Healthcare</description>
     </item>
     <item>
+      <title>Staff Product Manager, Model Routing &amp; Inference at Temporal</title>
+      <link>https://jobs.ashbyhq.com/temporal/58be355a-2a80-427f-9e70-e9233cabdc80</link>
+      <guid isPermaLink="false">ashby:temporal:58be355a-2a80-427f-9e70-e9233cabdc80</guid>
+      <pubDate>Tue, 01 Dec 2026 17:19:58 GMT</pubDate>
+      <category>Product</category>
+      <description>Temporal · Remote (San Francisco, California) · USD 160,000–262,500 per year · Product</description>
+    </item>
+    <item>
+      <title>Staff Security Engineer, Application Security at Polymarket</title>
+      <link>https://jobs.ashbyhq.com/polymarket/4c39c946-27cd-474b-bbc3-a6b21571a1f4</link>
+      <guid isPermaLink="false">ashby:polymarket:4c39c946-27cd-474b-bbc3-a6b21571a1f4</guid>
+      <pubDate>Tue, 01 Dec 2026 17:17:33 GMT</pubDate>
+      <category>IT &amp; security</category>
+      <description>Polymarket · Remote · USD 220,000–300,000 per year · IT &amp; security</description>
+    </item>
+    <item>
       <title>Program Manager, Strategy &amp; Operations (Remote) at Aledade</title>
       <link>https://jobs.lever.co/aledade/430e3661-5722-42dc-857a-2f5a2a48ac3a</link>
       <guid isPermaLink="false">lever:aledade:430e3661-5722-42dc-857a-2f5a2a48ac3a</guid>
@@ -3528,12 +5536,28 @@
       <description>Aledade · Remote, United States · Operations</description>
     </item>
     <item>
+      <title>Senior Solution Consultant - US (remote) at Contentsquare</title>
+      <link>https://jobs.lever.co/contentsquare/c830e91d-ac91-404b-970d-c1625801adca</link>
+      <guid isPermaLink="false">lever:contentsquare:c830e91d-ac91-404b-970d-c1625801adca</guid>
+      <pubDate>Tue, 01 Dec 2026 17:04:03 GMT</pubDate>
+      <category>Sales</category>
+      <description>Contentsquare · Remote (Los Angeles, California) · USD 142,000–204,000 per year · Sales</description>
+    </item>
+    <item>
       <title>Senior Applied AI Engineer, Voice Agents at CertifyOS</title>
       <link>https://jobs.ashbyhq.com/certifyos/93ce352f-d177-4574-81c8-dfdfcacca3d1</link>
       <guid isPermaLink="false">ashby:certifyos:93ce352f-d177-4574-81c8-dfdfcacca3d1</guid>
       <pubDate>Tue, 01 Dec 2026 16:58:42 GMT</pubDate>
       <category>Software</category>
       <description>CertifyOS · Remote US · Software</description>
+    </item>
+    <item>
+      <title>Software Engineer, AI/ML Infrastructure at Thumbtack</title>
+      <link>https://jobs.ashbyhq.com/thumbtack/eceb74c3-a09c-4d08-b8fe-303b28b85ceb</link>
+      <guid isPermaLink="false">ashby:thumbtack:eceb74c3-a09c-4d08-b8fe-303b28b85ceb</guid>
+      <pubDate>Tue, 01 Dec 2026 16:57:43 GMT</pubDate>
+      <category>Software</category>
+      <description>Thumbtack · Remote, Ontario; Remote, British Columbia · Software</description>
     </item>
     <item>
       <title>Analytics Manager, Full Stack at Affirm</title>
@@ -3560,6 +5584,14 @@
       <description>GitLab · Remote, United States · USD 104,800–176,400 per year · People &amp; HR</description>
     </item>
     <item>
+      <title>Senior Digital Native Named Account Executive (SoCal) at Cloudflare</title>
+      <link>https://boards.greenhouse.io/cloudflare/jobs/8430174?gh_jid=8430174</link>
+      <guid isPermaLink="false">greenhouse:cloudflare:8430174</guid>
+      <pubDate>Tue, 01 Dec 2026 16:36:07 GMT</pubDate>
+      <category>Sales</category>
+      <description>Cloudflare · Distributed · Sales</description>
+    </item>
+    <item>
       <title>SMB Account Executive, Growth at GitLab</title>
       <link>https://job-boards.greenhouse.io/gitlab/jobs/8962940002</link>
       <guid isPermaLink="false">greenhouse:gitlab:8962940002</guid>
@@ -3574,6 +5606,14 @@
       <pubDate>Tue, 01 Dec 2026 16:34:06 GMT</pubDate>
       <category>Sales</category>
       <description>Fivetran · Remote, California, United States, AMER · USD 218,492–303,462 per year · Sales</description>
+    </item>
+    <item>
+      <title>Fraud Analyst at Pleo</title>
+      <link>https://jobs.ashbyhq.com/pleo/19b7ebc6-18ca-4340-9346-c9cd4746c03f</link>
+      <guid isPermaLink="false">ashby:pleo:19b7ebc6-18ca-4340-9346-c9cd4746c03f</guid>
+      <pubDate>Tue, 01 Dec 2026 16:28:19 GMT</pubDate>
+      <category>Operations</category>
+      <description>Pleo · Remote (United Kingdom) · Operations</description>
     </item>
     <item>
       <title>Senior Workforce Analyst at Bicycle Health</title>
@@ -3592,12 +5632,36 @@
       <description>Oscar Health · Remote · Healthcare</description>
     </item>
     <item>
+      <title>Talent Partner, G&amp;A at Cohere</title>
+      <link>https://jobs.ashbyhq.com/cohere/93897f8b-af7f-4814-ad72-1e3fb6751e14</link>
+      <guid isPermaLink="false">ashby:cohere:93897f8b-af7f-4814-ad72-1e3fb6751e14</guid>
+      <pubDate>Tue, 01 Dec 2026 15:53:10 GMT</pubDate>
+      <category>People &amp; HR</category>
+      <description>Cohere · Remote (United States) · USD 95,000–125,000 per year · People &amp; HR</description>
+    </item>
+    <item>
       <title>Certified Medical Assistant - Temp at Twin Health</title>
       <link>https://job-boards.greenhouse.io/twinhealth/jobs/6275146004</link>
       <guid isPermaLink="false">greenhouse:twinhealth:6275146004</guid>
       <pubDate>Tue, 01 Dec 2026 15:52:07 GMT</pubDate>
       <category>Healthcare</category>
       <description>Twin Health · Remote, USA · USD 21.63 per hour · Healthcare</description>
+    </item>
+    <item>
+      <title>Senior Data Engineer at Thumbtack</title>
+      <link>https://jobs.ashbyhq.com/thumbtack/600d023f-734a-4d2b-a1cf-a4f47f711570</link>
+      <guid isPermaLink="false">ashby:thumbtack:600d023f-734a-4d2b-a1cf-a4f47f711570</guid>
+      <pubDate>Tue, 01 Dec 2026 15:32:04 GMT</pubDate>
+      <category>Data</category>
+      <description>Thumbtack · Remote, Ontario; Remote, British Columbia · Data</description>
+    </item>
+    <item>
+      <title>Senior Data Engineer at Thumbtack</title>
+      <link>https://jobs.ashbyhq.com/thumbtack/16396e5f-deb7-4bdc-a9ce-08f6af1a74ed</link>
+      <guid isPermaLink="false">ashby:thumbtack:16396e5f-deb7-4bdc-a9ce-08f6af1a74ed</guid>
+      <pubDate>Tue, 01 Dec 2026 15:32:01 GMT</pubDate>
+      <category>Data</category>
+      <description>Thumbtack · Remote, United States · Data</description>
     </item>
     <item>
       <title>Licensed Behavioral Health Therapist-Telehealth at Lifestance</title>
@@ -3608,12 +5672,116 @@
       <description>Lifestance · Remote (Londonderry, NH) · Healthcare</description>
     </item>
     <item>
+      <title>Engineering Manager - Government Cloud at Tines</title>
+      <link>https://job-boards.greenhouse.io/tines/jobs/6275425004</link>
+      <guid isPermaLink="false">greenhouse:tines:6275425004</guid>
+      <pubDate>Tue, 01 Dec 2026 15:27:58 GMT</pubDate>
+      <category>Software</category>
+      <description>Tines · United States - Central (Remote); United States - East (Remote) · Software</description>
+    </item>
+    <item>
+      <title>Partner Manager - Public Sector Partnerships at ElevenLabs</title>
+      <link>https://jobs.ashbyhq.com/ElevenLabs/09936411-899b-466d-aae7-54f6873caea0</link>
+      <guid isPermaLink="false">ashby:elevenlabs:09936411-899b-466d-aae7-54f6873caea0</guid>
+      <pubDate>Tue, 01 Dec 2026 15:25:23 GMT</pubDate>
+      <category>Sales</category>
+      <description>ElevenLabs · Remote · Sales</description>
+    </item>
+    <item>
+      <title>Forward Deployed Engineer - EMEA at Honeycomb</title>
+      <link>https://job-boards.greenhouse.io/honeycomb/jobs/5497620008</link>
+      <guid isPermaLink="false">greenhouse:honeycomb:5497620008</guid>
+      <pubDate>Tue, 01 Dec 2026 15:17:59 GMT</pubDate>
+      <category>Software</category>
+      <description>Honeycomb · Remote - Ireland · Software</description>
+    </item>
+    <item>
+      <title>Product Marketing Manager at Kin Insurance</title>
+      <link>https://jobs.ashbyhq.com/kin/42943609-7d58-4619-a0de-30ff54a2ae02</link>
+      <guid isPermaLink="false">ashby:kin:42943609-7d58-4619-a0de-30ff54a2ae02</guid>
+      <pubDate>Tue, 01 Dec 2026 15:13:59 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Kin Insurance · Remote · USD 139,000–166,500 per year · Marketing</description>
+    </item>
+    <item>
       <title>Summer 2027: Finance Intern at Amplify</title>
       <link>https://jobs.ashbyhq.com/amplify/57fd7a69-c4d7-49c1-83e8-27414ab7f853</link>
       <guid isPermaLink="false">ashby:amplify:57fd7a69-c4d7-49c1-83e8-27414ab7f853</guid>
       <pubDate>Tue, 01 Dec 2026 15:10:58 GMT</pubDate>
       <category>Finance</category>
       <description>Amplify · Remote - United States · USD 25–35 per hour · Finance</description>
+    </item>
+    <item>
+      <title>Strategy &amp; Operations Manager, Global Operations &amp; Service at Navan</title>
+      <link>https://navan.com/careers/openings?gh_jid=8301939</link>
+      <guid isPermaLink="false">greenhouse:tripactions:8301939</guid>
+      <pubDate>Tue, 01 Dec 2026 15:02:03 GMT</pubDate>
+      <category>Operations</category>
+      <description>Navan · Remote (USA) · Operations</description>
+    </item>
+    <item>
+      <title>Staff Product Manager, Experimental Projects at Stripe</title>
+      <link>https://stripe.com/jobs/search?gh_jid=8422270</link>
+      <guid isPermaLink="false">greenhouse:stripe:8422270</guid>
+      <pubDate>Tue, 01 Dec 2026 14:58:01 GMT</pubDate>
+      <category>Product</category>
+      <description>Stripe · San Francisco, New York, Seattle, US - Remote · Product</description>
+    </item>
+    <item>
+      <title>Growth Marketing Specialist at Muck Rack</title>
+      <link>https://job-boards.greenhouse.io/muckrack/jobs/8966879002</link>
+      <guid isPermaLink="false">greenhouse:muckrack:8966879002</guid>
+      <pubDate>Tue, 01 Dec 2026 14:45:12 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Muck Rack · Remote (United States) · Marketing</description>
+    </item>
+    <item>
+      <title>Product Manager, Margin &amp; Risk (Prime) at Alpaca</title>
+      <link>https://job-boards.greenhouse.io/alpaca/jobs/6275358004</link>
+      <guid isPermaLink="false">greenhouse:alpaca:6275358004</guid>
+      <pubDate>Tue, 01 Dec 2026 14:41:12 GMT</pubDate>
+      <category>Product</category>
+      <description>Alpaca · Remote - Americas · Product</description>
+    </item>
+    <item>
+      <title>Product Manager, Dashboard &amp; Mobile (Prime) at Alpaca</title>
+      <link>https://job-boards.greenhouse.io/alpaca/jobs/6275357004</link>
+      <guid isPermaLink="false">greenhouse:alpaca:6275357004</guid>
+      <pubDate>Tue, 01 Dec 2026 14:33:53 GMT</pubDate>
+      <category>Product</category>
+      <description>Alpaca · Remote - Americas · Product</description>
+    </item>
+    <item>
+      <title>Technical Writer at Branch</title>
+      <link>https://job-boards.greenhouse.io/branch/jobs/8220887003</link>
+      <guid isPermaLink="false">greenhouse:branch:8220887003</guid>
+      <pubDate>Tue, 01 Dec 2026 14:18:11 GMT</pubDate>
+      <category>Writing &amp; content</category>
+      <description>Branch · Remote, US · Writing &amp; content</description>
+    </item>
+    <item>
+      <title>Lead Engineer, Member Growth at Circle</title>
+      <link>https://jobs.ashbyhq.com/circle/194a7b5d-df8d-4bb2-936d-7344d4501e11</link>
+      <guid isPermaLink="false">ashby:circle:194a7b5d-df8d-4bb2-936d-7344d4501e11</guid>
+      <pubDate>Tue, 01 Dec 2026 13:59:49 GMT</pubDate>
+      <category>Software</category>
+      <description>Circle · Anywhere · USD 162,000 per year · Software</description>
+    </item>
+    <item>
+      <title>Strategic Account Executive - Hedge Funds (NYC) at Redis</title>
+      <link>https://jobs.ashbyhq.com/Redis/5abb3d7f-cb29-47e2-b011-d01ae96ee714</link>
+      <guid isPermaLink="false">ashby:redis:5abb3d7f-cb29-47e2-b011-d01ae96ee714</guid>
+      <pubDate>Tue, 01 Dec 2026 13:42:59 GMT</pubDate>
+      <category>Sales</category>
+      <description>Redis · Remote (United States) · Sales</description>
+    </item>
+    <item>
+      <title>Senior Product Designer at Calm</title>
+      <link>https://job-boards.greenhouse.io/calm/jobs/8966813002</link>
+      <guid isPermaLink="false">greenhouse:calm:8966813002</guid>
+      <pubDate>Tue, 01 Dec 2026 13:32:05 GMT</pubDate>
+      <category>Design</category>
+      <description>Calm · Remote, United States · Design</description>
     </item>
     <item>
       <title>Customer Success Manager at 1Password</title>
@@ -3632,12 +5800,60 @@
       <description>Grafana Labs · Netherlands (Remote) · Sales</description>
     </item>
     <item>
+      <title>Solutions Delivery Manager - German Fluency at Zip</title>
+      <link>https://jobs.ashbyhq.com/zip/ed81825e-0d72-4381-860d-ce0a86d8eb1d</link>
+      <guid isPermaLink="false">ashby:zip:ed81825e-0d72-4381-860d-ce0a86d8eb1d</guid>
+      <pubDate>Tue, 01 Dec 2026 13:03:33 GMT</pubDate>
+      <category>Finance</category>
+      <description>Zip · Remote - Germany · Finance</description>
+    </item>
+    <item>
+      <title>Team Lead of FDE - US at n8n</title>
+      <link>https://jobs.ashbyhq.com/n8n/23fb29d9-3fbe-4a45-9782-2f409a4945ef</link>
+      <guid isPermaLink="false">ashby:n8n:23fb29d9-3fbe-4a45-9782-2f409a4945ef</guid>
+      <pubDate>Tue, 01 Dec 2026 11:01:59 GMT</pubDate>
+      <category>Sales</category>
+      <description>n8n · Remote (Massachusetts, United States) · Sales</description>
+    </item>
+    <item>
+      <title>Lead HR Business Partner - GTM at Impact.com</title>
+      <link>https://job-boards.greenhouse.io/impact/jobs/8917484002</link>
+      <guid isPermaLink="false">greenhouse:impact:8917484002</guid>
+      <pubDate>Tue, 01 Dec 2026 10:41:54 GMT</pubDate>
+      <category>People &amp; HR</category>
+      <description>Impact.com · Remote US · People &amp; HR</description>
+    </item>
+    <item>
       <title>Regulatory SME (Freelance) at CUBE</title>
       <link>https://jobs.ashbyhq.com/CUBE/b1985d5d-1a37-421d-911f-b94f81b2e81c</link>
       <guid isPermaLink="false">ashby:cube:b1985d5d-1a37-421d-911f-b94f81b2e81c</guid>
       <pubDate>Tue, 01 Dec 2026 10:29:28 GMT</pubDate>
       <category>Legal</category>
       <description>CUBE · Remote (London) · Legal</description>
+    </item>
+    <item>
+      <title>Head of Field &amp; Partner Marketing (Remote Europe) at n8n</title>
+      <link>https://jobs.ashbyhq.com/n8n/d17fc35f-9b66-412c-b2f1-a2e0c48eeccf</link>
+      <guid isPermaLink="false">ashby:n8n:d17fc35f-9b66-412c-b2f1-a2e0c48eeccf</guid>
+      <pubDate>Tue, 01 Dec 2026 10:26:04 GMT</pubDate>
+      <category>Marketing</category>
+      <description>n8n · Remote (Germany) · Marketing</description>
+    </item>
+    <item>
+      <title>Community Engagement Manager, Data Centres (Australia) at Anthropic</title>
+      <link>https://job-boards.greenhouse.io/anthropic/jobs/5493884008</link>
+      <guid isPermaLink="false">greenhouse:anthropic:5493884008</guid>
+      <pubDate>Tue, 01 Dec 2026 10:25:00 GMT</pubDate>
+      <category>Data</category>
+      <description>Anthropic · Victoria, Australia | Remote-Friendly, Australia · Data</description>
+    </item>
+    <item>
+      <title>Legal Engineer at Harvey</title>
+      <link>https://jobs.ashbyhq.com/harvey/f24fbeae-1e82-4f3b-9754-a1645c8973b0</link>
+      <guid isPermaLink="false">ashby:harvey:f24fbeae-1e82-4f3b-9754-a1645c8973b0</guid>
+      <pubDate>Tue, 01 Dec 2026 09:34:46 GMT</pubDate>
+      <category>Software</category>
+      <description>Harvey · Remote (Milan) · Software</description>
     </item>
     <item>
       <title>Backend Engineer (Go), Primitives: Workflow Engine at GitLab</title>
@@ -3662,6 +5878,30 @@
       <pubDate>Tue, 01 Dec 2026 09:25:16 GMT</pubDate>
       <category>Software</category>
       <description>ClickHouse · Remote (Canada) · Software</description>
+    </item>
+    <item>
+      <title>Marketing Operations Analyst at Anaplan</title>
+      <link>https://job-boards.greenhouse.io/anaplan/jobs/8932918002</link>
+      <guid isPermaLink="false">greenhouse:anaplan:8932918002</guid>
+      <pubDate>Tue, 01 Dec 2026 09:17:26 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Anaplan · India, Remote · Marketing</description>
+    </item>
+    <item>
+      <title>Senior Product Manager (B2B) at Sprout Social</title>
+      <link>https://sproutsocial.com/careers/open-positions/8398596/?gh_jid=8398596</link>
+      <guid isPermaLink="false">greenhouse:sproutsocial:8398596</guid>
+      <pubDate>Tue, 01 Dec 2026 08:04:58 GMT</pubDate>
+      <category>Product</category>
+      <description>Sprout Social · Remote Poland · Product</description>
+    </item>
+    <item>
+      <title>Enterprise Account Executive - Japan at ElevenLabs</title>
+      <link>https://jobs.ashbyhq.com/ElevenLabs/ea5ed1d0-332d-4777-ba7a-4662c6f0b4d2</link>
+      <guid isPermaLink="false">ashby:elevenlabs:ea5ed1d0-332d-4777-ba7a-4662c6f0b4d2</guid>
+      <pubDate>Tue, 01 Dec 2026 07:24:33 GMT</pubDate>
+      <category>Sales</category>
+      <description>ElevenLabs · Remote (Japan) · Sales</description>
     </item>
     <item>
       <title>Sr. Account Executive at Instructure</title>
@@ -3718,6 +5958,14 @@
       <pubDate>Tue, 01 Dec 2026 03:05:48 GMT</pubDate>
       <category>Design</category>
       <description>Dropbox · Remote - US: Select locations · USD 182,500–246,900 per year · Design</description>
+    </item>
+    <item>
+      <title>Staff Product Manager, Agent Actions &amp; Policy at Temporal</title>
+      <link>https://jobs.ashbyhq.com/temporal/0f368e95-bd64-45ab-b72d-2e77d469cc0e</link>
+      <guid isPermaLink="false">ashby:temporal:0f368e95-bd64-45ab-b72d-2e77d469cc0e</guid>
+      <pubDate>Tue, 01 Dec 2026 02:18:53 GMT</pubDate>
+      <category>Product</category>
+      <description>Temporal · Remote (San Francisco, California) · USD 160,000–262,500 per year · Product</description>
     </item>
     <item>
       <title>Sr. Payroll Analyst at Databricks</title>
