@@ -8,6 +8,9 @@ import {
   greenhouseIsRemote, normalizeGreenhouse,
   leverIsRemote, normalizeLever,
   ashbyIsRemote, normalizeAshby,
+  workableIsRemote, normalizeWorkable,
+  recruiteeIsRemote, normalizeRecruitee,
+  bamboohrIsRemote, normalizeBamboohr,
   decidePostedAt, isTooOld, sortJobs, buildFeed,
   classifyLevel, regionsFor, envInfo, normalizeUsaJob
 } from './lib.mjs';
@@ -92,6 +95,35 @@ export async function fetchCompany(company, { fetchImpl, state, budget }) {
     const data = await getJson(fetchImpl, `https://api.ashbyhq.com/posting-api/job-board/${slug}?includeCompensation=true`);
     if (!data || !Array.isArray(data.jobs)) throw new Error(`Unexpected Ashby response for ${company.slug}`);
     return data.jobs.filter(ashbyIsRemote).map((j) => normalizeAshby(j, company));
+  }
+
+  if (company.ats === 'workable') {
+    const data = await getJson(fetchImpl, `https://apply.workable.com/api/v1/widget/accounts/${slug}?details=true`);
+    if (!data || !Array.isArray(data.jobs)) throw new Error(`Unexpected Workable response for ${company.slug}`);
+    return data.jobs.filter(workableIsRemote).map((j) => normalizeWorkable(j, company));
+  }
+
+  if (company.ats === 'recruitee') {
+    const data = await getJson(fetchImpl, `https://${slug}.recruitee.com/api/offers/`);
+    if (!data || !Array.isArray(data.offers)) throw new Error(`Unexpected Recruitee response for ${company.slug}`);
+    return data.offers.filter(recruiteeIsRemote).map((o) => normalizeRecruitee(o, company));
+  }
+
+  if (company.ats === 'bamboohr') {
+    const base = `https://${slug}.bamboohr.com/careers`;
+    const data = await getJson(fetchImpl, `${base}/list`);
+    if (!data || !Array.isArray(data.result)) throw new Error(`Unexpected BambooHR response for ${company.slug}`);
+    // The list has no dates or pay, so each remote job's detail is read once and then cached.
+    return mapLimit(data.result.filter(bamboohrIsRemote), 4, async (job) => {
+      const cached = state.jobs[`bamboohr:${company.slug}:${job.id}`];
+      if (cached && cached.detailFetched) return normalizeBamboohr(job, company, null, cached);
+      if (budget.left <= 0) return normalizeBamboohr(job, company, null, null);
+      budget.left -= 1;
+      let detail = null;
+      try { detail = (await getJson(fetchImpl, `${base}/${encodeURIComponent(job.id)}/detail`))?.result?.jobOpening || null; } catch { detail = null; }
+      const n = normalizeBamboohr(job, company, detail, null);
+      return detail ? { ...n, _detailFetched: true } : n;
+    });
   }
 
   if (company.ats === 'usajobs') {

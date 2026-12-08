@@ -273,6 +273,99 @@ export function usaJobsAgencyField(org, dept) {
   return '';
 }
 
+// ---------- Workable ----------
+// GET apply.workable.com/api/v1/widget/accounts/{slug}?details=true  (public widget feed for careers pages)
+// jobs[]: telecommuting (true = remote), published_on 'YYYY-MM-DD', url, department, locations[]
+export function workableIsRemote(j) {
+  if (j?.telecommuting === true) return true;
+  return /\bremote\b/i.test(String(j?.title || '')) && !NOT_REMOTE.test(String(j?.title || ''));
+}
+
+function workablePlace(j) {
+  const l = Array.isArray(j?.locations) && j.locations.find((x) => x && !x.hidden);
+  const parts = l ? [l.city, l.region, l.country] : [j?.city, j?.state, j?.country];
+  return parts.map((x) => String(x || '').trim()).filter(Boolean).join(', ');
+}
+
+export function normalizeWorkable(j, company) {
+  const department = String(j.department || '').trim();
+  return {
+    id: `workable:${company.slug}:${j.shortcode}`,
+    title: String(j.title || '').trim(),
+    company: company.name,
+    location: remoteLabel(workablePlace(j)),
+    url: j.url || j.shortlink || `https://apply.workable.com/j/${j.shortcode}`,
+    department,
+    type: String(j.employment_type || ''),
+    field: classifyField(j.title, department, company.field),
+    salary: null,
+    atsPostedAt: toIso(j.published_on || j.created_at)
+  };
+}
+
+// ---------- Recruitee ----------
+// GET {slug}.recruitee.com/api/offers/  (public careers-site feed)
+// offers[]: remote (bool), hybrid (bool), on_site (bool), published_at, careers_url, salary {min,max,currency,period}
+export function recruiteeIsRemote(o) {
+  if (o?.status && o.status !== 'published') return false;
+  return o?.remote === true && o?.hybrid !== true;
+}
+
+export function normalizeRecruitee(o, company) {
+  const department = String(o.department || '').trim();
+  const s = o.salary || {};
+  const place = String(o.location || [o.city, o.country].filter(Boolean).join(', ')).trim();
+  return {
+    id: `recruitee:${company.slug}:${o.id}`,
+    title: String(o.title || '').trim(),
+    company: company.name,
+    location: remoteLabel(place),
+    url: o.careers_url,
+    department,
+    type: String(o.employment_type_code || '').replace(/_/g, ' '),
+    field: classifyField(o.title, department, company.field),
+    salary: cleanSalary(s.min, s.max, s.currency, periodFrom(s.period)),
+    atsPostedAt: toIso(String(o.published_at || o.created_at || '').replace(' UTC', 'Z').replace(' ', 'T'))
+  };
+}
+
+// ---------- BambooHR ----------
+// List: GET {slug}.bamboohr.com/careers/list  result[]: locationType "0" on-site, "1" remote, "2" hybrid; no dates
+// Detail: GET {slug}.bamboohr.com/careers/{id}/detail  result.jobOpening: datePosted, compensation (free text)
+export function bamboohrIsRemote(j) {
+  return String(j?.locationType) === '1' || j?.isRemote === true;
+}
+
+// "$65,000 - $80,000", "$30-35/hour", "$90k–$110k". Anything else stays unknown.
+export function bamboohrSalary(text) {
+  const t = String(text || '');
+  const m = t.match(/\$\s?(\d[\d,]*(?:\.\d+)?)\s*(k)?\s*(?:-|–|—|to)\s*\$?\s?(\d[\d,]*(?:\.\d+)?)\s*(k)?/i);
+  if (!m) return null;
+  const num = (v, k) => Number(v.replace(/,/g, '')) * (k ? 1000 : 1);
+  const lo = num(m[1], m[2] || m[4]), hi = num(m[3], m[4]);
+  const period = /hour|hr\b|hourly/i.test(t) || hi < 500 ? 'hour' : /month/i.test(t) ? 'month' : 'year';
+  return cleanSalary(lo, hi, 'USD', period);
+}
+
+export function normalizeBamboohr(j, company, detail, cached) {
+  const department = String(j.departmentLabel || '').trim();
+  const a = j.atsLocation || {}, l = j.location || {};
+  const place = [a.city && a.city !== 'Anywhere' ? a.city : l.city, a.state || a.province || l.state, a.country]
+    .map((x) => String(x || '').trim()).filter(Boolean).join(', ');
+  return {
+    id: `bamboohr:${company.slug}:${j.id}`,
+    title: String(j.jobOpeningName || '').trim(),
+    company: company.name,
+    location: remoteLabel(place),
+    url: `https://${company.slug}.bamboohr.com/careers/${j.id}`,
+    department,
+    type: String(j.employmentStatusLabel || ''),
+    field: classifyField(j.jobOpeningName, department, company.field),
+    salary: detail ? bamboohrSalary(detail.compensation) : cached?.salary || null,
+    atsPostedAt: (detail ? toIso(detail.datePosted) : null) || cached?.atsPostedAt || null
+  };
+}
+
 const USA_RATE = { PA: 'year', PH: 'hour', PM: 'month' };
 
 // Returns a normalized job, or null if the announcement has already closed.
