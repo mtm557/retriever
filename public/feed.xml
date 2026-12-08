@@ -6,7 +6,7 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:08:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:11:29 GMT</lastBuildDate>
     <item>
       <title>Manager, RevOps Business Automation (AI Workflows &amp; GTM Systems) at Twilio</title>
       <link>https://job-boards.greenhouse.io/twilio/jobs/8460569</link>
@@ -248,6 +248,14 @@
       <description>Synctera · Canada (Remote) · USD 100–155 per hour · Software</description>
     </item>
     <item>
+      <title>Principal Planner ( South Florida) at Apex Companies</title>
+      <link>https://job-boards.greenhouse.io/apexcompanies/jobs/5503927008</link>
+      <guid isPermaLink="false">greenhouse:apexcompanies:5503927008</guid>
+      <pubDate>Mon, 07 Dec 2026 18:44:20 GMT</pubDate>
+      <category>Environmental science</category>
+      <description>Apex Companies · Remote · USD 130,000–150,000 per year · Environmental science</description>
+    </item>
+    <item>
       <title>Architect, Software Engineering at Twilio</title>
       <link>https://job-boards.greenhouse.io/twilio/jobs/8448058</link>
       <guid isPermaLink="false">greenhouse:twilio:8448058</guid>
@@ -269,7 +277,7 @@
       <guid isPermaLink="false">greenhouse:greatminds:4538644009</guid>
       <pubDate>Mon, 07 Dec 2026 18:33:26 GMT</pubDate>
       <category>Finance</category>
-      <description>Great Minds · Remote · Finance</description>
+      <description>Great Minds · Remote · USD 102,000–112,000 per year · Finance</description>
     </item>
     <item>
       <title>Account Executive - Mid Market at Lattice</title>
@@ -598,6 +606,14 @@
       <pubDate>Sat, 05 Dec 2026 00:49:36 GMT</pubDate>
       <category>Design</category>
       <description>Linear · Remote (Europe) · Design</description>
+    </item>
+    <item>
+      <title>Brand designer at Watershed</title>
+      <link>https://jobs.ashbyhq.com/Watershed/90548e58-8a26-48c3-b7d1-ccf333d7ded3</link>
+      <guid isPermaLink="false">ashby:watershed:90548e58-8a26-48c3-b7d1-ccf333d7ded3</guid>
+      <pubDate>Fri, 04 Dec 2026 23:58:51 GMT</pubDate>
+      <category>Design</category>
+      <description>Watershed · Remote - US · USD 142,600–164,000 per year · Design</description>
     </item>
     <item>
       <title>Manager, Customer Experience Operations at Tailscale</title>
@@ -1013,7 +1029,7 @@
       <guid isPermaLink="false">greenhouse:zocdoc:8442157</guid>
       <pubDate>Fri, 04 Dec 2026 16:21:11 GMT</pubDate>
       <category>Sales</category>
-      <description>Zocdoc · New York, NY; USA Remote · Sales</description>
+      <description>Zocdoc · New York, NY; USA Remote · USD 153,000–200,000 per year · Sales</description>
     </item>
     <item>
       <title>People Technology Analyst | United Kingdom | Remote at Grafana Labs</title>
@@ -1030,6 +1046,14 @@
       <pubDate>Fri, 04 Dec 2026 16:10:45 GMT</pubDate>
       <category>Marketing</category>
       <description>Vanta · Remote U.S. · USD 201,000–237,000 per year · Marketing</description>
+    </item>
+    <item>
+      <title>Baubarkeitsanalyst:in (w/m/d) - 100% Home Office at Enpal</title>
+      <link>https://jobs.ashbyhq.com/enpal/94921cd7-6ea1-4ff2-928e-abf0f9740c59</link>
+      <guid isPermaLink="false">ashby:enpal:94921cd7-6ea1-4ff2-928e-abf0f9740c59</guid>
+      <pubDate>Fri, 04 Dec 2026 16:03:32 GMT</pubDate>
+      <category>Environmental science</category>
+      <description>Enpal · Remote · Environmental science</description>
     </item>
     <item>
       <title>Senior Electrical Design Engineer at Muon Space</title>
@@ -1206,6 +1230,14 @@
       <pubDate>Fri, 04 Dec 2026 14:09:31 GMT</pubDate>
       <category>Sales</category>
       <description>Dropbox · Remote - US: All locations · USD 306,000–414,000 per year · Sales</description>
+    </item>
+    <item>
+      <title>Sr. Manager, International Government Programs at Tomorrow.io</title>
+      <link>https://boards.greenhouse.io/tomorrow/jobs/8225415003?gh_jid=8225415003</link>
+      <guid isPermaLink="false">greenhouse:tomorrow:8225415003</guid>
+      <pubDate>Fri, 04 Dec 2026 14:02:27 GMT</pubDate>
+      <category>Data</category>
+      <description>Tomorrow.io · Remote US · Data</description>
     </item>
     <item>
       <title>Regional Sales Director, Growth (Germany) at Grafana Labs</title>
@@ -2533,7 +2565,7 @@
       <guid isPermaLink="false">greenhouse:zocdoc:8397026</guid>
       <pubDate>Wed, 02 Dec 2026 19:07:40 GMT</pubDate>
       <category>Software</category>
-      <description>Zocdoc · USA Remote · Software</description>
+      <description>Zocdoc · USA Remote · USD 210,000–270,000 per year · Software</description>
     </item>
     <item>
       <title>Clinical Success Director at Abridge</title>
@@ -2589,7 +2621,7 @@
       <guid isPermaLink="false">greenhouse:greatminds:4530972009</guid>
       <pubDate>Wed, 02 Dec 2026 18:25:48 GMT</pubDate>
       <category>Education</category>
-      <description>Great Minds · Remote · Education</description>
+      <description>Great Minds · Remote · USD 154,000–178,000 per year · Education</description>
     </item>
     <item>
       <title>Care Manager, Remote in Maryland at Aledade</title>
@@ -2901,7 +2933,7 @@
       <guid isPermaLink="false">greenhouse:zocdoc:8434998</guid>
       <pubDate>Wed, 02 Dec 2026 15:18:31 GMT</pubDate>
       <category>Customer success</category>
-      <description>Zocdoc · USA Remote · Customer success</description>
+      <description>Zocdoc · USA Remote · USD 23.65–28.89 per hour · Customer success</description>
     </item>
     <item>
       <title>Staff Software Engineer, Frontend (Marketing and Privacy Engineering) at Affirm</title>
@@ -2950,6 +2982,14 @@
       <pubDate>Wed, 02 Dec 2026 10:45:56 GMT</pubDate>
       <category>Software</category>
       <description>GitLab · Remote, France; Remote, Spain · Software</description>
+    </item>
+    <item>
+      <title>Partnerships Director, North America at Kraken</title>
+      <link>https://jobs.ashbyhq.com/krakentech/9e04d989-2025-4fe2-bbed-d78e1ca4dbf1</link>
+      <guid isPermaLink="false">ashby:krakentech:9e04d989-2025-4fe2-bbed-d78e1ca4dbf1</guid>
+      <pubDate>Wed, 02 Dec 2026 10:35:59 GMT</pubDate>
+      <category>Sales</category>
+      <description>Kraken · Remote, USA · USD 165,000–200,000 per year · Sales</description>
     </item>
     <item>
       <title>Senior Software Engineer - Databases SRE | Sweden | Remote at Grafana Labs</title>
@@ -3256,6 +3296,14 @@
       <description>ClickHouse · Remote (France) · Sales</description>
     </item>
     <item>
+      <title>HRIS Manager at Apex Companies</title>
+      <link>https://job-boards.greenhouse.io/apexcompanies/jobs/5498056008</link>
+      <guid isPermaLink="false">greenhouse:apexcompanies:5498056008</guid>
+      <pubDate>Tue, 01 Dec 2026 20:14:01 GMT</pubDate>
+      <category>People &amp; HR</category>
+      <description>Apex Companies · Remote · USD 100,000–130,000 per year · People &amp; HR</description>
+    </item>
+    <item>
       <title>Sr. Partnerships Development Representative at Lyra Health</title>
       <link>https://jobs.lever.co/lyrahealth/75e0237c-8974-47ae-940f-a10a0ccba9c6</link>
       <guid isPermaLink="false">lever:lyrahealth:75e0237c-8974-47ae-940f-a10a0ccba9c6</guid>
@@ -3429,7 +3477,7 @@
       <guid isPermaLink="false">greenhouse:twinhealth:6275146004</guid>
       <pubDate>Tue, 01 Dec 2026 15:52:07 GMT</pubDate>
       <category>Healthcare</category>
-      <description>Twin Health · Remote, USA · Healthcare</description>
+      <description>Twin Health · Remote, USA · USD 21.63 per hour · Healthcare</description>
     </item>
     <item>
       <title>Licensed Behavioral Health Therapist-Telehealth at Lifestance</title>
