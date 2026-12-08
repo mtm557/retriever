@@ -6,7 +6,15 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:44:53 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:01:10 GMT</lastBuildDate>
+    <item>
+      <title>Sr. Financial Analyst at Lyra Health</title>
+      <link>https://jobs.lever.co/lyrahealth/acba3c7f-8ffd-4cfe-88e2-239d09eddaa9</link>
+      <guid isPermaLink="false">lever:lyrahealth:acba3c7f-8ffd-4cfe-88e2-239d09eddaa9</guid>
+      <pubDate>Mon, 07 Dec 2026 23:56:30 GMT</pubDate>
+      <category>Finance</category>
+      <description>Lyra Health · Remote (United States) · USD 95,000–131,000 per year · Finance</description>
+    </item>
     <item>
       <title>GTM Engineer at Tailscale</title>
       <link>https://job-boards.greenhouse.io/tailscale/jobs/4761528005</link>
@@ -389,7 +397,7 @@
       <guid isPermaLink="false">greenhouse:coinbase:8445083</guid>
       <pubDate>Mon, 07 Dec 2026 15:03:14 GMT</pubDate>
       <category>Operations</category>
-      <description>Coinbase · Remote - Singapore · Operations</description>
+      <description>Coinbase · Remote - Singapore · SGD 86,165–90,700 per year · Operations</description>
     </item>
     <item>
       <title>Senior Software Engineer - Platform InfraSec | Canada | Remote at Grafana Labs</title>
@@ -477,7 +485,7 @@
       <guid isPermaLink="false">greenhouse:coinbase:8437953</guid>
       <pubDate>Mon, 07 Dec 2026 10:42:38 GMT</pubDate>
       <category>Product</category>
-      <description>Coinbase · Remote - India · Product</description>
+      <description>Coinbase · Remote - India · INR 9,424,500 per year · Product</description>
     </item>
     <item>
       <title>Tax Senior Associate at Canonical</title>
@@ -693,7 +701,7 @@
       <guid isPermaLink="false">greenhouse:coinbase:8432022</guid>
       <pubDate>Fri, 04 Dec 2026 21:06:14 GMT</pubDate>
       <category>Legal</category>
-      <description>Coinbase · Remote - USA · Legal</description>
+      <description>Coinbase · Remote - USA · USD 205,485–216,300 per year · Legal</description>
     </item>
     <item>
       <title>Creative Strategy Manager at Found</title>
@@ -949,7 +957,7 @@
       <guid isPermaLink="false">greenhouse:coinbase:8443733</guid>
       <pubDate>Fri, 04 Dec 2026 16:46:04 GMT</pubDate>
       <category>Software</category>
-      <description>Coinbase · Remote - USA · Software</description>
+      <description>Coinbase · Remote - USA · USD 128,775–151,500 per year · Software</description>
     </item>
     <item>
       <title>Senior Developer Support Engineer, Object Storage at Dropbox</title>
@@ -1293,7 +1301,7 @@
       <guid isPermaLink="false">greenhouse:coinbase:8439452</guid>
       <pubDate>Fri, 04 Dec 2026 03:55:06 GMT</pubDate>
       <category>Operations</category>
-      <description>Coinbase · Remote - Singapore · Operations</description>
+      <description>Coinbase · Remote - Singapore · SGD 86,165–90,700 per year · Operations</description>
     </item>
     <item>
       <title>Complaints Analyst III at Coinbase</title>
@@ -1301,7 +1309,7 @@
       <guid isPermaLink="false">greenhouse:coinbase:8439450</guid>
       <pubDate>Fri, 04 Dec 2026 03:52:44 GMT</pubDate>
       <category>Operations</category>
-      <description>Coinbase · Remote - Singapore · Operations</description>
+      <description>Coinbase · Remote - Singapore · SGD 86,165–90,700 per year · Operations</description>
     </item>
     <item>
       <title>Complaints Analyst III at Coinbase</title>
@@ -1309,7 +1317,7 @@
       <guid isPermaLink="false">greenhouse:coinbase:8439428</guid>
       <pubDate>Fri, 04 Dec 2026 03:48:36 GMT</pubDate>
       <category>Operations</category>
-      <description>Coinbase · Remote - Singapore · Operations</description>
+      <description>Coinbase · Remote - Singapore · SGD 86,165–90,700 per year · Operations</description>
     </item>
     <item>
       <title>Complaints Analyst III at Coinbase</title>
@@ -1317,7 +1325,7 @@
       <guid isPermaLink="false">greenhouse:coinbase:8439396</guid>
       <pubDate>Fri, 04 Dec 2026 03:43:01 GMT</pubDate>
       <category>Operations</category>
-      <description>Coinbase · Remote - Singapore · Operations</description>
+      <description>Coinbase · Remote - Singapore · SGD 86,165–90,700 per year · Operations</description>
     </item>
     <item>
       <title>Senior Platform Security Specialist APJ at ClickHouse</title>
@@ -1389,7 +1397,7 @@
       <guid isPermaLink="false">greenhouse:dropbox:8411607</guid>
       <pubDate>Thu, 03 Dec 2026 23:46:15 GMT</pubDate>
       <category>Customer success</category>
-      <description>Dropbox · Remote - US: All locations · Customer success</description>
+      <description>Dropbox · Remote - US: All locations · USD 201,900–273,100 per year · Customer success</description>
     </item>
     <item>
       <title>Customer Success Business Operations Manager at Dropbox</title>
@@ -1413,7 +1421,7 @@
       <guid isPermaLink="false">greenhouse:coinbase:7964406</guid>
       <pubDate>Thu, 03 Dec 2026 22:53:34 GMT</pubDate>
       <category>Software</category>
-      <description>Coinbase · Remote - USA · Software</description>
+      <description>Coinbase · Remote - USA · USD 186,065–218,900 per year · Software</description>
     </item>
     <item>
       <title>Medicare Medical Doctor (1099) at Pair Team</title>
@@ -1581,7 +1589,7 @@
       <guid isPermaLink="false">greenhouse:coinbase:8338184</guid>
       <pubDate>Thu, 03 Dec 2026 21:01:52 GMT</pubDate>
       <category>Data</category>
-      <description>Coinbase · Remote - USA · Data</description>
+      <description>Coinbase · Remote - USA · USD 180,370–212,200 per year · Data</description>
     </item>
     <item>
       <title>Engineering Manager, Reddit Perspectives at Reddit</title>
@@ -1629,7 +1637,7 @@
       <guid isPermaLink="false">greenhouse:coinbase:8439388</guid>
       <pubDate>Thu, 03 Dec 2026 20:18:07 GMT</pubDate>
       <category>Software</category>
-      <description>Coinbase · Remote - USA · Software</description>
+      <description>Coinbase · Remote - USA · USD 144,500–170,000 per year · Software</description>
     </item>
     <item>
       <title>Director, Customer Success at CertifyOS</title>
@@ -2061,7 +2069,7 @@
       <guid isPermaLink="false">greenhouse:coinbase:8360494</guid>
       <pubDate>Thu, 03 Dec 2026 01:14:17 GMT</pubDate>
       <category>Finance</category>
-      <description>Coinbase · Remote - USA · Finance</description>
+      <description>Coinbase · Remote - USA · USD 39.15–46.06 per hour · Finance</description>
     </item>
     <item>
       <title>Metro Field Engineer at ChargePoint</title>
@@ -3005,7 +3013,7 @@
       <guid isPermaLink="false">greenhouse:coinbase:8431808</guid>
       <pubDate>Wed, 02 Dec 2026 01:33:37 GMT</pubDate>
       <category>Software</category>
-      <description>Coinbase · Remote - USA · Software</description>
+      <description>Coinbase · Remote - USA · USD 253,895–298,700 per year · Software</description>
     </item>
     <item>
       <title>Talent Acquisition Partner, GTM &amp; Corporate at Fleetio</title>
@@ -3157,7 +3165,7 @@
       <guid isPermaLink="false">greenhouse:coinbase:8434534</guid>
       <pubDate>Tue, 01 Dec 2026 21:27:05 GMT</pubDate>
       <category>Operations</category>
-      <description>Coinbase · Remote - Ireland · Operations</description>
+      <description>Coinbase · Remote - Ireland · EUR 53,865–56,700 per year · Operations</description>
     </item>
     <item>
       <title>Director of SEC Reporting at Talkiatry</title>
@@ -3189,7 +3197,7 @@
       <guid isPermaLink="false">greenhouse:coinbase:8434913</guid>
       <pubDate>Tue, 01 Dec 2026 21:05:13 GMT</pubDate>
       <category>Data</category>
-      <description>Coinbase · Remote - USA · Data</description>
+      <description>Coinbase · Remote - USA · USD 130,900–154,000 per year · Data</description>
     </item>
     <item>
       <title>Software Development Engineer 3 at Twilio</title>
