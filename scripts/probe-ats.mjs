@@ -22,9 +22,12 @@ const SYSTEMS = {
   workable: async (s) => { const d = await get(`https://apply.workable.com/api/v1/widget/accounts/${s}?details=true`); return d && Array.isArray(d.jobs) ? { jobs: d.jobs, org: d.name } : null; },
   recruitee: async (s) => { const d = await get(`https://${s}.recruitee.com/api/offers/`); return d && Array.isArray(d.offers) ? { jobs: d.offers, org: d.offers[0]?.company_name } : null; },
   bamboohr: async (s) => { const d = await get(`https://${s}.bamboohr.com/careers/list`); return d && Array.isArray(d.result) ? { jobs: d.result } : null; },
-  breezy: async (s) => { const d = await get(`https://${s}.breezy.hr/json`); return Array.isArray(d) ? { jobs: d, org: d[0]?.company?.name } : null; }
+  workable3: async (s) => {
+    const d = await get(`https://apply.workable.com/api/v3/accounts/${s}/jobs`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ query: '', location: [], department: [], worktype: [], remote: [] }) });
+    return d && Array.isArray(d.results) ? { jobs: d.results, org: String(d.total ?? '') } : null;
+  }
 };
-const NEW = new Set(['workable', 'recruitee', 'bamboohr', 'breezy']);
+const NEW = new Set(['workable', 'recruitee', 'bamboohr', 'workable3']);
 
 function trim(obj) {
   const out = {};

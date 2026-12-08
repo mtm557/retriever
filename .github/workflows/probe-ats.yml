@@ -4,6 +4,9 @@ name: Probe hiring systems
 # on seven hiring systems and prints which boards exist plus raw sample jobs.
 on:
   workflow_dispatch:
+    inputs:
+      file:
+        default: data/env-candidates.json
 
 permissions:
   contents: read
@@ -16,7 +19,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node scripts/probe-ats.mjs data/env-candidates.json
+      - run: node scripts/probe-ats.mjs ${{ inputs.file }}
       - uses: actions/upload-artifact@v4
         with:
           name: probe-report
