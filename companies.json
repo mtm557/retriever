@@ -220,5 +220,6 @@
   {"name": "Wallbox", "ats": "bamboohr", "slug": "wallbox", "field": "Environmental science"},
   {"name": "GHGSat", "ats": "bamboohr", "slug": "ghgsat", "field": "Environmental science"},
   {"name": "Yellowstone to Yukon", "ats": "bamboohr", "slug": "y2y", "field": "Environmental science"},
-  {"name": "Reflective", "ats": "greenhouse", "slug": "reflective", "field": "Environmental science"}
+  {"name": "Reflective", "ats": "greenhouse", "slug": "reflective", "field": "Environmental science"},
+  {"name": "Ai2 (Allen Institute for AI)", "ats": "greenhouse", "slug": "thealleninstitute", "field": "Software"}
 ]
