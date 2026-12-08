@@ -303,7 +303,7 @@
     <h2 id="how-title">How Retriever works</h2>
     <ol class="steps">
       <li><span class="num" aria-hidden="true">1</span><h3>We watch the source</h3><p>Every hour we check the career pages of the companies we follow, using the same public feeds their own sites use.</p></li>
-      <li><span class="num" aria-hidden="true">2</span><h3>Only remote, only fresh</h3><p>We keep fully remote roles and date each one. You see the past week; older jobs are one switch away until they're removed at 30 days.</p></li>
+      <li><span class="num" aria-hidden="true">2</span><h3>Only remote, only fresh</h3><p>We keep fully remote roles and date each one. You see the past week; older jobs are one switch away until they're removed at 30 days (60 for environmental roles, which stay open longer).</p></li>
       <li><span class="num" aria-hidden="true">3</span><h3>You apply early</h3><p>Every "Fetch it" button goes straight to the company's own application. Save jobs or mark them applied to keep them, even after they leave the board.</p></li>
     </ol>
   </section>
@@ -312,7 +312,7 @@
 <footer class="foot">
   <div class="wrap foot-inner">
     <span>© <span id="year">2026</span> Retriever. Every job links to the employer's own posting. Federal jobs come from USAJOBS public data; Retriever is not affiliated with or endorsed by OPM or any agency.</span>
-    <span>Remote only · Listings older than 30 days are removed · Saved and applied jobs stay on this device</span>
+    <span>Remote only · Listings older than 30 days are removed (60 for environmental roles) · Saved and applied jobs stay on this device</span>
   </div>
 </footer>
 
@@ -331,8 +331,8 @@
   const WHERE = ['Anywhere', 'US', 'Canada', 'UK', 'Europe', 'Latin America', 'Asia-Pacific'];
   const ENV = 'Environmental science';
   const ENV_TOPICS = ['Environmental science & compliance', 'Climate & energy', 'Conservation & ecology', 'Water, soil & air', 'Sustainability & ESG',
-    'Environmental health & safety', 'Earth data & GIS', 'Policy & advocacy', 'Other roles at green orgs'];
-  // The board shows the past week. Older jobs (up to the fetcher's 30-day cutoff) are behind the "older" switch.
+    'Environmental health & safety', 'Earth data & GIS', 'Food & agriculture', 'Policy & advocacy', 'Other roles at green orgs'];
+  // The board shows the past week. Older jobs (up to the fetcher's 30-day cutoff, 60 for green jobs) are behind the "older" switch.
   const FRESH = [
     { id: '6h', label: 'Just dropped', hours: 6, phrase: 'in the last 6 hours' },
     { id: '24h', label: '24 hours', hours: 24, phrase: 'in the last 24 hours' },

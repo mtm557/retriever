@@ -3,7 +3,7 @@
 Fresh remote jobs, fetched every hour straight from companies' own career pages.
 
 - **The site** is one page: `public/index.html`. It reads `public/jobs.json`.
-- **The fetcher** (`scripts/fetch-jobs.mjs`) reads the public job feeds of the companies in `companies.json`, keeps only fully remote jobs, dates each one, drops anything older than 30 days, and rewrites `public/jobs.json` and the digest feed `public/feed.xml`.
+- **The fetcher** (`scripts/fetch-jobs.mjs`) reads the public job feeds of the companies in `companies.json`, keeps only fully remote jobs, dates each one, drops anything older than 30 days (60 for environmental jobs), and rewrites `public/jobs.json` and the digest feed `public/feed.xml`.
 - **GitHub Actions** runs the fetcher every hour and publishes the site on GitHub Pages. Hosting is free for a public repository, with no server to look after.
 
 The `public/jobs.json` in this folder is **sample data** (the site shows a "Preview data" banner). The first fetch replaces it with real jobs.
@@ -44,6 +44,11 @@ To find `ats` and `slug`, open the company's careers page and click into any job
 | `boards.greenhouse.io/talkspace/...` or `job-boards.greenhouse.io/talkspace/...` | `greenhouse` | `talkspace` |
 | `jobs.lever.co/lyrahealth/...` | `lever` | `lyrahealth` |
 | `jobs.ashbyhq.com/zapier/...` | `ashby` | `zapier` |
+| `apply.workable.com/climateworks-foundation-1/...` | `workable` | `climateworks-foundation-1` |
+| `ecochain.recruitee.com/...` | `recruitee` | `ecochain` |
+| `americanrivers.bamboohr.com/careers/...` | `bamboohr` | `americanrivers` |
+
+Workable, Recruitee and BambooHR boards live at names anyone can claim, so `americanrivers.bamboohr.com` could belong to a different company with the same name. The checker's "Board says" column shows the name each board reports; read it before adding. BambooHR boards often only say "Current Openings", so open the board and look at the job titles.
 
 Some companies embed these boards in their own site. If you don't see one of those addresses, click "Apply" on a job; it often opens on one of them.
 
@@ -54,6 +59,8 @@ Optional: add `"remoteFirst": true` for a Greenhouse company whose job locations
 A company that stops working (renamed board, switched systems) doesn't break anything: its last known jobs stay up, the run log shows a `!` line for it, and `jobs.json` lists it under `failedCompanies`.
 
 The first 50 companies were checked on December 4, 2026, and the 11 added on December 7 (including six environmental employers: Carbon Direct, Planet Labs, Spark Climate Solutions, Evergreen Action, Voltus and KoBold Metals) were checked between December 5 and 7. Environmental science needs the most growth: those employers are spread across many small organizations. Use `"field": "Environmental science"` for any environmental organization, so all its roles appear under Environmental science. The more companies you add, the more fresh jobs show up each day. A few hundred is a good target.
+
+On December 8, 2026, a search of about 520 environmental organizations across six hiring systems added 48 more environmental employers (Apex Companies, Woodard & Curran, Eastern Research Group, Watershed, Kraken, Center for Biological Diversity, American Rivers, ClimateWorks Foundation and others), plus Reflective. `scripts/probe-ats.mjs` and its "Probe hiring systems" workflow repeat that search for the lists in `data/env-candidates*.json`.
 
 ---
 
@@ -89,12 +96,12 @@ A job is dated, most trustworthy first, by:
 
 - **The board shows the past 7 days** by default, newest first, with quicker views for the last 6 hours, 24 hours and 3 days.
 - **"Include jobs older than a week"** shows everything still listed: jobs up to 30 days old, plus "Older listing" jobs whose date isn't known.
-- **At 30 days the fetcher removes a job** from `jobs.json`.
+- **At 30 days the fetcher removes a job** from `jobs.json`. Environmental jobs stay 60 days, because nonprofits, agencies and consultancies keep roles open longer.
 - **Saved and Applied.** Each job has *Save* and *Mark applied* buttons. Those jobs appear under the **Saved** and **Applied** tabs, and stay there after the job leaves the board (marked "No longer on the board"), until the visitor removes them. They're kept in the visitor's own browser (local storage), so there's no account to make, but they don't follow the visitor to another device or browser, and clearing site data erases them.
 - **Fields:** each job is sorted into one of 16 fields from its own title (the company's field is only the fallback).
 - **Experience:** Any, Entry level, Mid level, or Senior & lead, worked out from the title. Intern, junior, associate, assistant, graduate, apprentice or a "I" level means entry level; "II" is mid level; senior, staff, principal, lead, head, director, VP, chief or "III"+ means senior. Physician assistants are not treated as entry level. Entry-level jobs get a green badge.
 - **Where you can work:** US, Canada, UK, Europe, Latin America or Asia-Pacific, read from the job's location (US state names count as US). Jobs that say "anywhere," or only "Remote," show under every region so nothing is hidden by mistake.
-- **Environmental science** is a category like the others. It covers environmental roles at any company plus every role at organizations marked `Environmental science`. Selecting it shows a row of topic filters (Environmental science & compliance, Climate & energy, Conservation & ecology, Water, soil & air, Sustainability & ESG, Environmental health & safety, Earth data & GIS, Policy & advocacy, Other roles at green orgs); only topics with jobs appear. Link it as `?field=Environmental+science`. Old `?tab=env` links still open it.
+- **Environmental science** is a category like the others. It covers environmental roles at any company plus every role at organizations marked `Environmental science`. Selecting it shows a row of topic filters (Environmental science & compliance, Climate & energy, Conservation & ecology, Water, soil & air, Sustainability & ESG, Environmental health & safety, Earth data & GIS, Food & agriculture, Policy & advocacy, Other roles at green orgs); only topics with jobs appear. Link it as `?field=Environmental+science`. Old `?tab=env` links still open it.
 - **Dark mode** follows the visitor's system setting until they press the moon/sun button; their choice is remembered on that browser.
 
 ---

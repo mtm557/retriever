@@ -33,7 +33,7 @@ const RULES = [
   ['People & HR', /\b(recruit\w*|talent|people|hr|human resources|benefits|compensation)\b/i],
   ['Legal', /\b(legal|counsel|attorney|lawyer|paralegal|compliance|privacy|contracts? (manager|specialist|administrator|counsel|attorney)|regulatory)\b/i],
   ['Healthcare', /\b(clinical|medical|health|healthcare|patient|claims|prior auth\w*|pharmacy|therapy|behavioral)\b/i],
-  ['Environmental science', /\b(climate|sustainab\w*|carbon|emissions|esg|renewable|solar|clean energy|energy transition|nature|agricultur\w*|land use|earth observation)\b/i],
+  ['Environmental science', /\b(climate|sustainab\w*|carbon|emissions|esg|renewable|solar|clean energy|energy transition|nature|agricultur\w*|land use|earth observation|electrification|energy efficiency|energy storage|heat pumps?|geothermal|hydrogen|ev charging|offshore wind|wind (energy|power|farms?)|ghg|greenhouse gas|net[- ]zero|circular economy|recycling|reforestation|fisheries|regenerative|food systems?|water resources)\b/i],
   ['Operations', /\b(operations|ops|coordinator|project manager|program manager|admin\w*|assistant|logistics|analyst|chief of staff|procurement|supply chain|strategy|office manager|policy)\b/i]
 ];
 
@@ -50,19 +50,31 @@ export function classifyField(title, department, companyField) {
 // environmental organization (companies.json field "Environmental science").
 export const ENV_TOPICS = [
   'Environmental science & compliance', 'Climate & energy', 'Conservation & ecology', 'Water, soil & air', 'Sustainability & ESG',
-  'Environmental health & safety', 'Earth data & GIS', 'Policy & advocacy'
+  'Environmental health & safety', 'Earth data & GIS', 'Food & agriculture', 'Policy & advocacy'
 ];
 const ENV_TOPIC_RULES = [
   ['Environmental science & compliance', /\b(environmental (scien\w*|specialist|analyst|data|consult\w*|compliance|planner|planning|permitting|assessment|monitoring|engineer\w*|technician|manager|coordinator)|permit\w*|nepa|impact assessment)\b/i],
-  ['Climate & energy', /\b(climate|carbon|decarboni\w*|emissions?|energy|solar|wind|renewable\w*|electrification|grid|net[- ]zero|ghg)\b/i],
+  ['Climate & energy', /\b(climate|carbon|decarboni\w*|emissions?|energy|solar|wind|renewable\w*|electrification|grid|net[- ]zero|ghg|greenhouse gas|batter(y|ies)|ev charging|electric vehicles?|heat pumps?|geothermal|hydrogen|power systems?)\b/i],
   ['Conservation & ecology', /\b(conservation|ecolog\w*|wildlife|forestry|forester|forests?|biodiversity|habitat|restoration|nature|land (trust|steward\w*|management)|marine|fisheries|naturalist|park)\b/i],
   ['Water, soil & air', /\b(water|hydrolog\w*|hydrogeolog\w*|watershed|wetlands?|soil|air quality|remediation|geolog\w*|geoscien\w*|stormwater|wastewater|groundwater)\b/i],
-  ['Sustainability & ESG', /\b(sustainab\w*|esg|circular\w*|impact report\w*|csr|corporate responsibility)\b/i],
+  ['Sustainability & ESG', /\b(sustainab\w*|esg|circular\w*|impact report\w*|csr|corporate responsibility|life cycle assessment|recycl\w*|zero waste|waste (management|reduction))\b/i],
   ['Environmental health & safety', /\b(ehs|hse|environmental health|health and safety|health & safety|industrial hygien\w*|safety (specialist|manager|officer|coordinator))\b/i],
-  ['Earth data & GIS', /\b(gis|geospatial|remote sensing|earth observation|satellite|imagery|mapping|cartograph\w*)\b/i],
+  ['Earth data & GIS', /\b(gis|geospatial|remote sensing|earth observation|satellite|imagery|mapping|cartograph\w*|weather|meteorolog\w*|climate (data|risk|model\w*))\b/i],
+  ['Food & agriculture', /\b(agricultur\w*|agronom\w*|farm\w*|crops?|soil health|regenerative|food (systems?|waste|security)|ranch\w*|growers?|livestock)\b/i],
   ['Policy & advocacy', /\b(policy|policies|advocacy|advocate|legislative|organizer|organizing|public affairs|government relations)\b/i]
 ];
-const GREEN_WORDS = /\b(environmental|climate|carbon|sustainab\w*|conservation|ecolog\w*|biodiversity|wildlife|renewable\w*|clean energy|decarboni\w*|emissions|esg|watershed|hydrolog\w*)\b/i;
+// Words that make a job green on their own, even at a company that isn't. Each was checked
+// against the live board for false hits ("storage" alone, "marine", "lca", "grid" were not safe).
+const GREEN_WORDS = new RegExp('\\b(' + [
+  'environmental', 'climate', 'carbon', 'sustainab\\w*', 'conservation', 'ecolog\\w*', 'biodiversity', 'wildlife',
+  'renewable\\w*', 'clean ?energy', 'clean ?tech', 'decarboni\\w*', 'emissions', 'esg', 'watershed', 'hydrolog\\w*',
+  'solar', 'wind (energy|power|farms?|turbines?)', 'offshore wind', 'geothermal', 'green hydrogen', 'electrification',
+  'energy (efficiency|storage|transition)', 'battery (storage|recycling|materials)', 'bess', 'ev charging', 'heat pumps?',
+  'power grid', 'grid (modernization|integration|interconnection|planning)', 'net[- ]zero', 'ghg', 'greenhouse gas',
+  'gis', 'geospatial', 'remote sensing', 'earth observation', 'agronom\\w*', 'regenerative', 'food systems?', 'food waste',
+  'circular economy', 'recycling', 'zero waste', 'life cycle assessment', 'reforestation', 'forestry', 'fisheries',
+  'ehs', 'hse', 'environmental health', 'water (resources|quality)', 'wastewater', 'stormwater', 'nature[- ]based'
+].join('|') + ')\\b', 'i');
 
 export function envInfo(title, department, field, companyField) {
   const text = `${title || ''} | ${department || ''}`;
@@ -408,11 +420,15 @@ export function decidePostedAt({ atsPostedAt, firstSeen, companyKnownBefore, now
 }
 
 export const MAX_AGE_DAYS = 30;
+// Environmental hiring moves slower (nonprofits, agencies, consultancies keep roles open
+// for months), so green jobs stay listed twice as long.
+export const GREEN_MAX_AGE_DAYS = 60;
 
 export function isTooOld(job, nowMs) {
   const ref = job.postedAt || job.firstSeen;
   if (!ref) return false;
-  return nowMs - new Date(ref).getTime() > MAX_AGE_DAYS * 86400000;
+  const days = job.green === true ? GREEN_MAX_AGE_DAYS : MAX_AGE_DAYS;
+  return nowMs - new Date(ref).getTime() > days * 86400000;
 }
 
 export function sortJobs(jobs) {

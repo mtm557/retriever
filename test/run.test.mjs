@@ -154,7 +154,7 @@ test('marks environmental jobs and their topics', () => {
   assert.deepEqual(t('Hydrologist', 'Environmental science', 'Software'), { green: true, envTopics: ['Water, soil & air'] });
   assert.deepEqual(t('Junior Environmental Data Analyst', 'Environmental science', 'Software'), { green: true, envTopics: ['Environmental science & compliance'] });
   assert.deepEqual(t('Environmental Permitting Specialist', 'Environmental science', 'Software').envTopics, ['Environmental science & compliance']);
-  assert.deepEqual(t('Director of Agricultural Policy', 'Environmental science', 'Environmental science'), { green: true, envTopics: ['Policy & advocacy'] });
+  assert.deepEqual(t('Director of Agricultural Policy', 'Environmental science', 'Environmental science'), { green: true, envTopics: ['Food & agriculture', 'Policy & advocacy'] });
   assert.deepEqual(t('Carbon Removal Analyst', 'Environmental science', 'Environmental science'), { green: true, envTopics: ['Climate & energy'] });
   assert.deepEqual(t('Sustainability Program Manager', 'Environmental science', 'Finance'), { green: true, envTopics: ['Sustainability & ESG'] });
   assert.deepEqual(t('GIS Analyst, Wetland Restoration', 'Data', 'Environmental science'), { green: true, envTopics: ['Conservation & ecology', 'Water, soil & air', 'Earth data & GIS'] });
@@ -167,6 +167,17 @@ test('marks environmental jobs and their topics', () => {
   assert.deepEqual(t('Senior Software Engineer', 'Software', 'Software'), { green: false, envTopics: [] });
   assert.deepEqual(t('Organizational Development Lead', 'People & HR', 'Environmental science').envTopics, []);
   assert.deepEqual(t('Windows Systems Administrator', 'IT & security', 'Environmental science').envTopics, []);
+  // Wider green words: clean energy, EVs, grid, GIS, agriculture, recycling, EHS.
+  for (const title of ['Solar Project Developer', 'Grid Interconnection Engineer', 'Heat Pump Field Trainer', 'EV Charging Program Manager',
+    'Senior GIS Analyst', 'Agronomy Manager', 'Battery Recycling Engineer', 'EHS Specialist', 'Energy Efficiency Program Analyst']) {
+    assert.equal(t(title, 'Software', 'Software').green, true, title);
+  }
+  // ...but not words that mean something else at a software or health company.
+  for (const title of ['Storage Platform Engineer', 'Food Operations Manager', 'Marine Corps Liaison', 'Power BI Developer',
+    'Mental Health Therapist (LCSW)', 'Grid Layout Frontend Engineer']) {
+    assert.equal(t(title, 'Software', 'Software').green, false, title);
+  }
+  assert.deepEqual(t('Agronomy Manager', 'Environmental science', 'Environmental science').envTopics, ['Food & agriculture']);
 });
 
 test('detects regions, and leaves unclear ones open', () => {
@@ -215,6 +226,10 @@ test('freshness never trusts a new company backlog', () => {
   assert.equal(decidePostedAt({ atsPostedAt: '2027-01-01T00:00:00.000Z', firstSeen: now, companyKnownBefore: true, nowIso: now }), now);
   assert.equal(isTooOld({ postedAt: '2026-10-01T00:00:00Z' }, Date.parse(now)), true);
   assert.equal(isTooOld({ postedAt: '2026-11-20T00:00:00Z' }, Date.parse(now)), false);
+  // Environmental jobs stay up to 60 days.
+  assert.equal(isTooOld({ postedAt: '2026-10-15T00:00:00Z', green: true }, Date.parse(now)), false);
+  assert.equal(isTooOld({ postedAt: '2026-10-15T00:00:00Z', green: false }, Date.parse(now)), true);
+  assert.equal(isTooOld({ postedAt: '2026-09-01T00:00:00Z', green: true }, Date.parse(now)), true);
 });
 
 test('locations always say remote; Ashby prefers its remote location over the office', () => {
