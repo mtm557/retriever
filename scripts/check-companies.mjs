@@ -97,7 +97,7 @@ async function main() {
   let i = 0;
   // A few at a time, to be polite to the hiring systems.
   const queue = candidates.filter((c) => !have.has(String(c.slug).toLowerCase()));
-  await Promise.all(Array.from({ length: 4 }, async () => {
+  await Promise.all(Array.from({ length: Number(process.env.CHECK_CONCURRENCY) || 6 }, async () => {
     while (i < queue.length) {
       const c = queue[i++];
       let r = null;
