@@ -6,7 +6,7 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:29:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:32:01 GMT</lastBuildDate>
     <item>
       <title>Manager, RevOps Business Automation (AI Workflows &amp; GTM Systems) at Twilio</title>
       <link>https://job-boards.greenhouse.io/twilio/jobs/8460569</link>
@@ -248,6 +248,14 @@
       <description>Synctera · Canada (Remote) · USD 100–155 per hour · Software</description>
     </item>
     <item>
+      <title>Core Design Engineer II/III at Oklo</title>
+      <link>https://job-boards.greenhouse.io/oklo/jobs/6282373004</link>
+      <guid isPermaLink="false">greenhouse:oklo:6282373004</guid>
+      <pubDate>Mon, 07 Dec 2026 18:54:24 GMT</pubDate>
+      <category>Software</category>
+      <description>Oklo · Santa Clara, CA or Remote · Software</description>
+    </item>
+    <item>
       <title>Principal Planner ( South Florida) at Apex Companies</title>
       <link>https://job-boards.greenhouse.io/apexcompanies/jobs/5503927008</link>
       <guid isPermaLink="false">greenhouse:apexcompanies:5503927008</guid>
@@ -326,6 +334,14 @@
       <pubDate>Mon, 07 Dec 2026 17:22:40 GMT</pubDate>
       <category>Legal</category>
       <description>Twilio · Remote - Colombia · Legal</description>
+    </item>
+    <item>
+      <title>Senior Regulatory Engineer, Codes and Standards at Oklo</title>
+      <link>https://job-boards.greenhouse.io/oklo/jobs/6268823004</link>
+      <guid isPermaLink="false">greenhouse:oklo:6268823004</guid>
+      <pubDate>Mon, 07 Dec 2026 17:11:21 GMT</pubDate>
+      <category>Software</category>
+      <description>Oklo · Santa Clara, CA or Remote · Software</description>
     </item>
     <item>
       <title>Account Executive at Dropbox</title>
@@ -952,6 +968,14 @@
       <description>Two Chairs · Remote, United States · People &amp; HR</description>
     </item>
     <item>
+      <title>Director, AI Enablement at EnergyHub</title>
+      <link>https://job-boards.greenhouse.io/energyhub/jobs/8947969002</link>
+      <guid isPermaLink="false">greenhouse:energyhub:8947969002</guid>
+      <pubDate>Fri, 04 Dec 2026 16:57:50 GMT</pubDate>
+      <category>Software</category>
+      <description>EnergyHub · Remote - United States · USD 200,000–240,000 per year · Software</description>
+    </item>
+    <item>
       <title>Staff Software Engineer, Full Stack (App Experience) at Affirm</title>
       <link>https://job-boards.greenhouse.io/affirm/jobs/8216747003</link>
       <guid isPermaLink="false">greenhouse:affirm:8216747003</guid>
@@ -1310,6 +1334,14 @@
       <pubDate>Fri, 04 Dec 2026 10:32:40 GMT</pubDate>
       <category>People &amp; HR</category>
       <description>PostHog · Remote · People &amp; HR</description>
+    </item>
+    <item>
+      <title>VP Operations at ICEYE</title>
+      <link>https://jobs.ashbyhq.com/iceye/d70b37ae-2d50-429d-97d5-6e791659da90</link>
+      <guid isPermaLink="false">ashby:iceye:d70b37ae-2d50-429d-97d5-6e791659da90</guid>
+      <pubDate>Fri, 04 Dec 2026 09:52:30 GMT</pubDate>
+      <category>Operations</category>
+      <description>ICEYE · Remote (Munich) · Operations</description>
     </item>
     <item>
       <title>Technical Support Engineer 2 at Twilio</title>
@@ -2184,6 +2216,14 @@
       <description>Dropbox · Remote - US: Select locations · USD 143,800–194,600 per year · Operations</description>
     </item>
     <item>
+      <title>Director, Servicing AI &amp; Strategic Projects at GoodLeap</title>
+      <link>https://jobs.lever.co/goodleap/922fb9d5-9600-4457-837f-3f2b00fbecc4</link>
+      <guid isPermaLink="false">lever:goodleap:922fb9d5-9600-4457-837f-3f2b00fbecc4</guid>
+      <pubDate>Thu, 03 Dec 2026 00:15:24 GMT</pubDate>
+      <category>Software</category>
+      <description>GoodLeap · Remote, US · Software</description>
+    </item>
+    <item>
       <title>Urban Wildlands Staff Attorney at Center for Biological Diversity</title>
       <link>https://biologicaldiversity.bamboohr.com/careers/152</link>
       <guid isPermaLink="false">bamboohr:biologicaldiversity:152</guid>
@@ -2238,6 +2278,14 @@
       <pubDate>Wed, 02 Dec 2026 22:31:07 GMT</pubDate>
       <category>People &amp; HR</category>
       <description>Allara Health · Remote (United States) · People &amp; HR</description>
+    </item>
+    <item>
+      <title>Transit &amp; Mobility Consulting Practice Leader at Via</title>
+      <link>https://job-boards.greenhouse.io/via/jobs/8969878002</link>
+      <guid isPermaLink="false">greenhouse:via:8969878002</guid>
+      <pubDate>Wed, 02 Dec 2026 22:20:49 GMT</pubDate>
+      <category>Operations</category>
+      <description>Via · Remote, United States · Operations</description>
     </item>
     <item>
       <title>Director, Legal - Customer Contracting &amp; Business Development at Omada Health</title>
@@ -2536,12 +2584,44 @@
       <description>Dropbox · Remote - Canada: Select locations · CAD 128,800–174,200 per year · Customer success</description>
     </item>
     <item>
+      <title>Junior Designer at Blueland</title>
+      <link>https://job-boards.greenhouse.io/blueland/jobs/4531259009</link>
+      <guid isPermaLink="false">greenhouse:blueland:4531259009</guid>
+      <pubDate>Wed, 02 Dec 2026 20:23:43 GMT</pubDate>
+      <category>Design</category>
+      <description>Blueland · Remote · Design</description>
+    </item>
+    <item>
+      <title>Sr. Packaging Designer at Blueland</title>
+      <link>https://job-boards.greenhouse.io/blueland/jobs/4531236009</link>
+      <guid isPermaLink="false">greenhouse:blueland:4531236009</guid>
+      <pubDate>Wed, 02 Dec 2026 20:16:42 GMT</pubDate>
+      <category>Design</category>
+      <description>Blueland · Remote · Design</description>
+    </item>
+    <item>
       <title>Vice President, Corporate Controller at 2U</title>
       <link>https://job-boards.greenhouse.io/2u/jobs/8962996002</link>
       <guid isPermaLink="false">greenhouse:2u:8962996002</guid>
       <pubDate>Wed, 02 Dec 2026 20:12:28 GMT</pubDate>
       <category>Finance</category>
       <description>2U · US Remote · Finance</description>
+    </item>
+    <item>
+      <title>Creator and Community Manager at Grove Collaborative</title>
+      <link>https://job-boards.greenhouse.io/grovecollaborative/jobs/5499462008</link>
+      <guid isPermaLink="false">greenhouse:grovecollaborative:5499462008</guid>
+      <pubDate>Wed, 02 Dec 2026 20:10:17 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Grove Collaborative · Remote · Marketing</description>
+    </item>
+    <item>
+      <title>Organic Content Manager at Grove Collaborative</title>
+      <link>https://job-boards.greenhouse.io/grovecollaborative/jobs/5499389008</link>
+      <guid isPermaLink="false">greenhouse:grovecollaborative:5499389008</guid>
+      <pubDate>Wed, 02 Dec 2026 20:09:40 GMT</pubDate>
+      <category>Writing &amp; content</category>
+      <description>Grove Collaborative · Remote · Writing &amp; content</description>
     </item>
     <item>
       <title>Medical Assistant - Hawaii at Cadence</title>
@@ -2694,6 +2774,14 @@
       <pubDate>Wed, 02 Dec 2026 17:17:37 GMT</pubDate>
       <category>Legal</category>
       <description>Wikimedia Foundation · Remote · Legal</description>
+    </item>
+    <item>
+      <title>Platform Automation and Infrastructure Engineer at Kairos Power</title>
+      <link>https://job-boards.greenhouse.io/kairospower/jobs/6240939004</link>
+      <guid isPermaLink="false">greenhouse:kairospower:6240939004</guid>
+      <pubDate>Wed, 02 Dec 2026 17:13:38 GMT</pubDate>
+      <category>Software</category>
+      <description>Kairos Power · Alameda, CA or Remote · Software</description>
     </item>
     <item>
       <title>Staff Security Vulnerability Management Engineer at Mozilla</title>
@@ -2878,6 +2966,14 @@
       <pubDate>Wed, 02 Dec 2026 17:07:32 GMT</pubDate>
       <category>IT &amp; security</category>
       <description>Mozilla · Remote · IT &amp; security</description>
+    </item>
+    <item>
+      <title>Software Engineer, Modeling and Simulation at Kairos Power</title>
+      <link>https://job-boards.greenhouse.io/kairospower/jobs/6240950004</link>
+      <guid isPermaLink="false">greenhouse:kairospower:6240950004</guid>
+      <pubDate>Wed, 02 Dec 2026 16:51:46 GMT</pubDate>
+      <category>Software</category>
+      <description>Kairos Power · Alameda, CA or Remote · Software</description>
     </item>
     <item>
       <title>Staff Software Engineer, Identity &amp; AI Platform- India at JumpCloud</title>
@@ -3294,6 +3390,14 @@
       <pubDate>Tue, 01 Dec 2026 20:54:29 GMT</pubDate>
       <category>Data</category>
       <description>Mercury · San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States · USD 207,000–250,900 per year · Data</description>
+    </item>
+    <item>
+      <title>Senior Business Development Manager - robotics startup at Glacier</title>
+      <link>https://jobs.ashbyhq.com/glacier/0d8170c8-062b-460c-8531-ca2dd434fb06</link>
+      <guid isPermaLink="false">ashby:glacier:0d8170c8-062b-460c-8531-ca2dd434fb06</guid>
+      <pubDate>Tue, 01 Dec 2026 20:38:48 GMT</pubDate>
+      <category>Sales</category>
+      <description>Glacier · Remote MT or CT times · Sales</description>
     </item>
     <item>
       <title>Commercial Account Executive - France at ClickHouse</title>

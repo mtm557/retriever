@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T00:29:43.253Z",
+  "generatedAt": "2026-12-08T00:32:01.977Z",
   "sample": false,
-  "companyCount": 223,
+  "companyCount": 296,
   "failedCompanies": [],
   "jobs": [
     {
@@ -700,6 +700,26 @@
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
+      "id": "greenhouse:oklo:6282373004",
+      "title": "Core Design Engineer II/III",
+      "company": "Oklo",
+      "companyKey": "greenhouse:oklo",
+      "location": "Santa Clara, CA or Remote",
+      "url": "https://job-boards.greenhouse.io/oklo/jobs/6282373004",
+      "department": "Reactor Engineering",
+      "type": "",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-07T18:54:24.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "greenhouse:apexcompanies:5503927008",
       "title": "Principal Planner ( South Florida)",
       "company": "Apex Companies",
@@ -919,6 +939,26 @@
       "salary": null,
       "postedAt": "2026-12-07T17:22:40.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
+    },
+    {
+      "id": "greenhouse:oklo:6268823004",
+      "title": "Senior Regulatory Engineer, Codes and Standards",
+      "company": "Oklo",
+      "companyKey": "greenhouse:oklo",
+      "location": "Santa Clara, CA or Remote",
+      "url": "https://job-boards.greenhouse.io/oklo/jobs/6268823004",
+      "department": "Engineering",
+      "type": "",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-07T17:11:21.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "greenhouse:dropbox:8433783",
@@ -2631,6 +2671,31 @@
       "firstSeen": "2026-12-04T17:06:17.583Z"
     },
     {
+      "id": "greenhouse:energyhub:8947969002",
+      "title": "Director, AI Enablement",
+      "company": "EnergyHub",
+      "companyKey": "greenhouse:energyhub",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/energyhub/jobs/8947969002",
+      "department": "Software Engineering",
+      "type": "",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": {
+        "min": 200000,
+        "max": 240000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-04T16:57:50.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "greenhouse:affirm:8216747003",
       "title": "Staff Software Engineer, Full Stack (App Experience)",
       "company": "Affirm",
@@ -3571,6 +3636,24 @@
       "salary": null,
       "postedAt": "2026-12-04T10:32:40.100Z",
       "firstSeen": "2026-12-04T17:06:17.583Z"
+    },
+    {
+      "id": "ashby:iceye:d70b37ae-2d50-429d-97d5-6e791659da90",
+      "title": "VP Operations",
+      "company": "ICEYE",
+      "companyKey": "ashby:iceye",
+      "location": "Remote (Munich)",
+      "url": "https://jobs.ashbyhq.com/iceye/d70b37ae-2d50-429d-97d5-6e791659da90",
+      "department": "Missions",
+      "type": "Full-time",
+      "field": "Operations",
+      "level": "Senior & lead",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-04T09:52:30.518Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "greenhouse:twilio:8437972",
@@ -6003,6 +6086,26 @@
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
+      "id": "lever:goodleap:922fb9d5-9600-4457-837f-3f2b00fbecc4",
+      "title": "Director, Servicing AI & Strategic Projects",
+      "company": "GoodLeap",
+      "companyKey": "lever:goodleap",
+      "location": "Remote, US",
+      "url": "https://jobs.lever.co/goodleap/922fb9d5-9600-4457-837f-3f2b00fbecc4",
+      "department": "Loan Servicing",
+      "type": "Full Time",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-03T00:15:24.448Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "bamboohr:biologicaldiversity:152",
       "title": "Urban Wildlands Staff Attorney",
       "company": "Center for Biological Diversity",
@@ -6161,6 +6264,26 @@
       "salary": null,
       "postedAt": "2026-12-02T22:31:07.479Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
+    },
+    {
+      "id": "greenhouse:via:8969878002",
+      "title": "Transit & Mobility Consulting Practice Leader",
+      "company": "Via",
+      "companyKey": "greenhouse:via",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/via/jobs/8969878002",
+      "department": "Strategy",
+      "type": "",
+      "field": "Operations",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-02T22:20:49.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "greenhouse:omadahealth:8396279",
@@ -6973,6 +7096,42 @@
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
+      "id": "greenhouse:blueland:4531259009",
+      "title": "Junior Designer",
+      "company": "Blueland",
+      "companyKey": "greenhouse:blueland",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/blueland/jobs/4531259009",
+      "department": "Creative",
+      "type": "",
+      "field": "Design",
+      "level": "Entry level",
+      "regions": [],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-02T20:23:43.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
+      "id": "greenhouse:blueland:4531236009",
+      "title": "Sr. Packaging Designer",
+      "company": "Blueland",
+      "companyKey": "greenhouse:blueland",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/blueland/jobs/4531236009",
+      "department": "Creative",
+      "type": "",
+      "field": "Design",
+      "level": "Senior & lead",
+      "regions": [],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-02T20:16:42.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "greenhouse:2u:8962996002",
       "title": "Vice President, Corporate Controller",
       "company": "2U",
@@ -6991,6 +7150,42 @@
       "salary": null,
       "postedAt": "2026-12-02T20:12:28.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
+    },
+    {
+      "id": "greenhouse:grovecollaborative:5499462008",
+      "title": "Creator and Community Manager",
+      "company": "Grove Collaborative",
+      "companyKey": "greenhouse:grovecollaborative",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/grovecollaborative/jobs/5499462008",
+      "department": "Consumer Marketing",
+      "type": "",
+      "field": "Marketing",
+      "level": "Mid level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-02T20:10:17.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
+      "id": "greenhouse:grovecollaborative:5499389008",
+      "title": "Organic Content Manager",
+      "company": "Grove Collaborative",
+      "companyKey": "greenhouse:grovecollaborative",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/grovecollaborative/jobs/5499389008",
+      "department": "Consumer Marketing",
+      "type": "",
+      "field": "Writing & content",
+      "level": "Mid level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-02T20:09:40.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "greenhouse:cadencehealth:4733475006",
@@ -7409,6 +7604,26 @@
       "salary": null,
       "postedAt": "2026-12-02T17:17:37.000Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
+    },
+    {
+      "id": "greenhouse:kairospower:6240939004",
+      "title": "Platform Automation and Infrastructure Engineer",
+      "company": "Kairos Power",
+      "companyKey": "greenhouse:kairospower",
+      "location": "Alameda, CA or Remote",
+      "url": "https://job-boards.greenhouse.io/kairospower/jobs/6240939004",
+      "department": "Operation Technology",
+      "type": "",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-02T17:13:38.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "greenhouse:mozilla:8436311",
@@ -7981,6 +8196,26 @@
       "salary": null,
       "postedAt": "2026-12-02T17:07:32.000Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
+    },
+    {
+      "id": "greenhouse:kairospower:6240950004",
+      "title": "Software Engineer, Modeling and Simulation",
+      "company": "Kairos Power",
+      "companyKey": "greenhouse:kairospower",
+      "location": "Alameda, CA or Remote",
+      "url": "https://job-boards.greenhouse.io/kairospower/jobs/6240950004",
+      "department": "Operation Technology",
+      "type": "",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-02T16:51:46.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "lever:jumpcloud:b8ed1bf7-4a73-4a10-9e4f-a9d95bf520f2",
@@ -9141,6 +9376,24 @@
       },
       "postedAt": "2026-12-01T20:54:29.000Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
+    },
+    {
+      "id": "ashby:glacier:0d8170c8-062b-460c-8531-ca2dd434fb06",
+      "title": "Senior Business Development Manager - robotics startup",
+      "company": "Glacier",
+      "companyKey": "ashby:glacier",
+      "location": "Remote MT or CT times",
+      "url": "https://jobs.ashbyhq.com/glacier/0d8170c8-062b-460c-8531-ca2dd434fb06",
+      "department": "Sales",
+      "type": "Full-time",
+      "field": "Sales",
+      "level": "Senior & lead",
+      "regions": [],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-01T20:38:48.328Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "ashby:clickhouse:ea6fc34f-47de-4e78-9469-79d3c17fe032",
@@ -10849,6 +11102,24 @@
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
+      "id": "greenhouse:siliconranch:5494020008",
+      "title": "Director, Project Finance",
+      "company": "Silicon Ranch",
+      "companyKey": "greenhouse:siliconranch",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/siliconranch/jobs/5494020008",
+      "department": "Project Finance (40-4000)",
+      "type": "",
+      "field": "Finance",
+      "level": "Senior & lead",
+      "regions": [],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-30T17:09:31.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "ashby:webflow:143f7cf9-9065-473b-a4ed-c52fc33a08fe",
       "title": "Brand Strategist",
       "company": "Webflow",
@@ -11115,6 +11386,26 @@
       "salary": null,
       "postedAt": "2026-11-30T11:26:21.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
+    },
+    {
+      "id": "ashby:ceezer:4a1b3910-7dc0-4567-8e7b-c6b5a62d28d8",
+      "title": "(Senior) Enterprise Account Executive (f/d/m)",
+      "company": "Ceezer",
+      "companyKey": "ashby:ceezer",
+      "location": "Remote (Germany)",
+      "url": "https://jobs.ashbyhq.com/ceezer/4a1b3910-7dc0-4567-8e7b-c6b5a62d28d8",
+      "department": "Revenue",
+      "type": "Full-time",
+      "field": "Sales",
+      "level": "Senior & lead",
+      "regions": [
+        "Europe"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-30T10:29:29.826Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "greenhouse:databricks:8937336002",
@@ -11738,6 +12029,26 @@
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
+      "id": "ashby:iceye:1f5b0989-6718-412b-80d7-4201e83be233",
+      "title": "Data Sales Director, South Korea",
+      "company": "ICEYE",
+      "companyKey": "ashby:iceye",
+      "location": "Remote (South Korea)",
+      "url": "https://jobs.ashbyhq.com/iceye/1f5b0989-6718-412b-80d7-4201e83be233",
+      "department": "Data",
+      "type": "Full-time",
+      "field": "Sales",
+      "level": "Senior & lead",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-26T08:08:23.889Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "ashby:atlan:dbb8cec5-f9b8-46af-bbbe-9638c5646638",
       "title": "AI Native Builder - Frontend",
       "company": "Atlan",
@@ -11971,6 +12282,24 @@
       },
       "postedAt": "2026-11-25T23:05:01.258Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
+    },
+    {
+      "id": "greenhouse:oklo:6271554004",
+      "title": "People Operations Associate",
+      "company": "Oklo",
+      "companyKey": "greenhouse:oklo",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/oklo/jobs/6271554004",
+      "department": "People",
+      "type": "",
+      "field": "People & HR",
+      "level": "Entry level",
+      "regions": [],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-25T22:19:34.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "greenhouse:galileo:8957576002",
@@ -13129,6 +13458,26 @@
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
+      "id": "greenhouse:kairospower:6227553004",
+      "title": "Administrative Assistant",
+      "company": "Kairos Power",
+      "companyKey": "greenhouse:kairospower",
+      "location": "Albuquerque, NM or Oakridge, TN or Remote",
+      "url": "https://job-boards.greenhouse.io/kairospower/jobs/6227553004",
+      "department": "Government Affairs",
+      "type": "",
+      "field": "Operations",
+      "level": "Entry level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-24T22:53:57.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "greenhouse:omadahealth:8397950",
       "title": "Consultant Relations, Business Development Rep (BDR)",
       "company": "Omada Health",
@@ -13329,6 +13678,26 @@
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
+      "id": "greenhouse:oklo:6269324004",
+      "title": "Project Delivery Lead",
+      "company": "Oklo",
+      "companyKey": "greenhouse:oklo",
+      "location": "Santa Clara, CA or Remote",
+      "url": "https://job-boards.greenhouse.io/oklo/jobs/6269324004",
+      "department": "Product",
+      "type": "",
+      "field": "Environmental science",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-24T21:29:02.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "ashby:amplify:dba17275-296f-4dea-9a69-4697970c6e89",
       "title": "Director, Product Communications and Special Projects",
       "company": "Amplify",
@@ -13446,6 +13815,24 @@
       },
       "postedAt": "2026-11-24T21:14:34.652Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
+    },
+    {
+      "id": "greenhouse:kettle:8961259002",
+      "title": "Senior Product Designer",
+      "company": "Kettle",
+      "companyKey": "greenhouse:kettle",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/kettle/jobs/8961259002",
+      "department": "Experience Design",
+      "type": "",
+      "field": "Design",
+      "level": "Senior & lead",
+      "regions": [],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-24T20:36:39.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "greenhouse:khanacademy:8412438",
@@ -13868,6 +14255,27 @@
       "salary": null,
       "postedAt": "2026-11-24T17:55:48.000Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
+    },
+    {
+      "id": "greenhouse:kairospower:6248348004",
+      "title": "Principal Engineer, Balance of Plant Auxiliary Systems",
+      "company": "Kairos Power",
+      "companyKey": "greenhouse:kairospower",
+      "location": "Alameda, CA; Albuquerque, New Mexico; Remote",
+      "url": "https://job-boards.greenhouse.io/kairospower/jobs/6248348004",
+      "department": "Balance of Plant",
+      "type": "",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "US",
+        "Latin America"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-24T17:47:57.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "lever:aledade:8acb776f-b21c-45ae-a21e-e9f28c4d9cb5",
@@ -15617,6 +16025,31 @@
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
+      "id": "ashby:archive:377571db-c31e-4d94-bb52-2bb0468c653d",
+      "title": "Head of Marketing",
+      "company": "Archive",
+      "companyKey": "ashby:archive",
+      "location": "Remote - United States",
+      "url": "https://jobs.ashbyhq.com/archive/377571db-c31e-4d94-bb52-2bb0468c653d",
+      "department": "Sales and Marketing",
+      "type": "Full-time",
+      "field": "Marketing",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 200000,
+        "max": 250000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-11-23T20:36:08.901Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "greenhouse:twochairs:8953800002",
       "title": "Care Coordinator",
       "company": "Two Chairs",
@@ -16303,6 +16736,26 @@
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
+      "id": "greenhouse:blueland:4519055009",
+      "title": "Social Media Manager",
+      "company": "Blueland",
+      "companyKey": "greenhouse:blueland",
+      "location": "New York, NY, USA, Remote",
+      "url": "https://job-boards.greenhouse.io/blueland/jobs/4519055009",
+      "department": "Creative",
+      "type": "",
+      "field": "Marketing",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-23T19:46:08.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "greenhouse:dropbox:8380185",
       "title": "Region Head, Asia",
       "company": "Dropbox",
@@ -16486,6 +16939,26 @@
       },
       "postedAt": "2026-11-23T17:24:37.000Z",
       "firstSeen": "2026-12-07T23:08:48.903Z"
+    },
+    {
+      "id": "greenhouse:oklo:6233469004",
+      "title": "Senior Mechanical Design Engineer - Rapid Concept Engineering",
+      "company": "Oklo",
+      "companyKey": "greenhouse:oklo",
+      "location": "Santa Clara, CA or Remote",
+      "url": "https://job-boards.greenhouse.io/oklo/jobs/6233469004",
+      "department": "Product",
+      "type": "",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-23T17:20:11.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "ashby:helpscout:f1a634e9-da17-47cd-82c1-827712c19da6",
@@ -17185,6 +17658,26 @@
       "salary": null,
       "postedAt": "2026-11-21T01:09:09.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
+    },
+    {
+      "id": "greenhouse:kairospower:6236735004",
+      "title": "Senior Manager, Design Assurance",
+      "company": "Kairos Power",
+      "companyKey": "greenhouse:kairospower",
+      "location": "Alameda, CA; Albuquerque, NM; or Remote in the U.S.",
+      "url": "https://job-boards.greenhouse.io/kairospower/jobs/6236735004",
+      "department": "Engineering Integration",
+      "type": "",
+      "field": "Design",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-21T00:46:01.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "ashby:rula:bd921f8f-0e76-4590-a76d-477e9179e54b",
@@ -20091,6 +20584,26 @@
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
+      "id": "greenhouse:kairospower:6229837004",
+      "title": "Senior Manager, SEC Reporting & Technical Accounting",
+      "company": "Kairos Power",
+      "companyKey": "greenhouse:kairospower",
+      "location": "Alameda, CA , Albuquerque, NM or Remote",
+      "url": "https://job-boards.greenhouse.io/kairospower/jobs/6229837004",
+      "department": "Finance",
+      "type": "",
+      "field": "Finance",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-19T19:48:40.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "ashby:equip:09e15915-5f3b-4f7b-b2da-28f9c5a5553d",
       "title": "Director, Patient Engagement & Behavioral Insights",
       "company": "Equip Health",
@@ -20836,6 +21349,26 @@
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
+      "id": "greenhouse:onxmaps:4728465006",
+      "title": "Account Executive III (State & Federal Agency)",
+      "company": "onX",
+      "companyKey": "greenhouse:onxmaps",
+      "location": "Bozeman, Montana, United States; Missoula, Montana, United States; Open to Remote",
+      "url": "https://job-boards.greenhouse.io/onxmaps/jobs/4728465006",
+      "department": "Business Development",
+      "type": "",
+      "field": "Sales",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-19T15:10:56.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "greenhouse:affirm:8197543003",
       "title": "Software Engineer II, Full stack (Open Banking)",
       "company": "Affirm",
@@ -20855,6 +21388,26 @@
       "salary": null,
       "postedAt": "2026-11-19T15:10:50.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
+    },
+    {
+      "id": "greenhouse:onxmaps:4728460006",
+      "title": "Account Executive II (Emergency Response)",
+      "company": "onX",
+      "companyKey": "greenhouse:onxmaps",
+      "location": "Bozeman, Montana, United States; Missoula, Montana, United States; Open to Remote",
+      "url": "https://job-boards.greenhouse.io/onxmaps/jobs/4728460006",
+      "department": "Business Development",
+      "type": "",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-19T15:07:55.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "greenhouse:mavenclinic:8951510002",
@@ -21054,6 +21607,24 @@
       "salary": null,
       "postedAt": "2026-11-19T10:00:42.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
+    },
+    {
+      "id": "ashby:iceye:49c3a146-6898-4a20-ae58-5c6bf3cab38b",
+      "title": "SAR Image Annotation Consultant",
+      "company": "ICEYE",
+      "companyKey": "ashby:iceye",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/iceye/49c3a146-6898-4a20-ae58-5c6bf3cab38b",
+      "department": "Engineering",
+      "type": "Temporary",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-19T08:27:30.915Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "ashby:krakentech:df4cdbd0-b239-4eb8-9221-51c7532348b6",
@@ -21505,6 +22076,31 @@
       },
       "postedAt": "2026-11-19T00:55:09.000Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
+    },
+    {
+      "id": "lever:goodleap:65bb56a4-7e99-4e59-847d-b4b9240bbc4e",
+      "title": "Software Engineer, AI Transformation",
+      "company": "GoodLeap",
+      "companyKey": "lever:goodleap",
+      "location": "Remote (Austin, TX)",
+      "url": "https://jobs.lever.co/goodleap/65bb56a4-7e99-4e59-847d-b4b9240bbc4e",
+      "department": "Software Engineering",
+      "type": "Full Time",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 106100,
+        "max": 145100,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-11-19T00:30:39.058Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "ashby:vitally:f74c9f35-4d7a-4082-b0fc-3a679ef5ef2a",
@@ -22258,6 +22854,28 @@
       "salary": null,
       "postedAt": "2026-11-18T22:26:27.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
+    },
+    {
+      "id": "lever:charitywater:02c45d9e-ef55-461a-9fb4-dcb93db2deeb",
+      "title": "Associate Director of Program Finance (Remote, US)",
+      "company": "charity: water",
+      "companyKey": "lever:charitywater",
+      "location": "Remote (United States)",
+      "url": "https://jobs.lever.co/charitywater/02c45d9e-ef55-461a-9fb4-dcb93db2deeb",
+      "department": "Water Programs",
+      "type": "Full-Time",
+      "field": "Finance",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [
+        "Water, soil & air"
+      ],
+      "salary": null,
+      "postedAt": "2026-11-18T22:11:28.657Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "greenhouse:midihealth:4754621005",
@@ -23307,6 +23925,31 @@
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
+      "id": "greenhouse:energyhub:8947924002",
+      "title": "Senior Data Engineer, C&I",
+      "company": "EnergyHub",
+      "companyKey": "greenhouse:energyhub",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/energyhub/jobs/8947924002",
+      "department": "Software Engineering",
+      "type": "",
+      "field": "Data",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": {
+        "min": 130000,
+        "max": 170000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-11-18T15:56:01.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "greenhouse:dropbox:8328519",
       "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
       "company": "Dropbox",
@@ -23692,6 +24335,26 @@
       "salary": null,
       "postedAt": "2026-11-18T07:53:40.000Z",
       "firstSeen": "2026-12-08T00:12:51.379Z"
+    },
+    {
+      "id": "greenhouse:antora:6255039004",
+      "title": "Senior Power Procurement Manager",
+      "company": "Antora Energy",
+      "companyKey": "greenhouse:antora",
+      "location": "Remote, USA",
+      "url": "https://job-boards.greenhouse.io/antora/jobs/6255039004",
+      "department": "Commercial",
+      "type": "",
+      "field": "Operations",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-18T04:01:54.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "lever:lyrahealth:0848ecbb-21ad-4102-b09c-31ce528365c8",
@@ -26018,6 +26681,26 @@
       "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
+      "id": "greenhouse:onxmaps:4728315006",
+      "title": "Manager, Lifecycle Marketing (Retention & Revenue Growth)",
+      "company": "onX",
+      "companyKey": "greenhouse:onxmaps",
+      "location": "Bozeman, Montana, United States; Missoula, Montana, United States; Open to Remote",
+      "url": "https://job-boards.greenhouse.io/onxmaps/jobs/4728315006",
+      "department": "Marketing",
+      "type": "",
+      "field": "Marketing",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-16T22:01:40.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "greenhouse:coinbase:8393768",
       "title": "Chief of Staff, CTO",
       "company": "Coinbase",
@@ -26593,6 +27276,31 @@
       "salary": null,
       "postedAt": "2026-11-16T16:20:53.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
+    },
+    {
+      "id": "ashby:archive:8ef4825a-3205-449a-85b8-332a2203904e",
+      "title": "Business Development Representative",
+      "company": "Archive",
+      "companyKey": "ashby:archive",
+      "location": "Austin or Remote; Remote - United States",
+      "url": "https://jobs.ashbyhq.com/archive/8ef4825a-3205-449a-85b8-332a2203904e",
+      "department": "Sales and Marketing",
+      "type": "Full-time",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 60000,
+        "max": 80000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-11-16T15:53:02.308Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "greenhouse:customerio:8393058",
@@ -29350,6 +30058,27 @@
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
+      "id": "greenhouse:kairospower:6227398004",
+      "title": "Mechanical Designer III",
+      "company": "Kairos Power",
+      "companyKey": "greenhouse:kairospower",
+      "location": "Alameda, CA; Albuquerque, New Mexico; Remote United States",
+      "url": "https://job-boards.greenhouse.io/kairospower/jobs/6227398004",
+      "department": "Component Engineering",
+      "type": "",
+      "field": "Design",
+      "level": "Senior & lead",
+      "regions": [
+        "US",
+        "Latin America"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-12T18:29:59.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "ashby:webflow:65591716-6e82-4827-bfc4-9d83f7e06696",
       "title": "Senior Community Manager",
       "company": "Webflow",
@@ -29558,6 +30287,26 @@
       },
       "postedAt": "2026-11-12T17:30:34.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
+    },
+    {
+      "id": "greenhouse:kettle:8930177002",
+      "title": "Senior Recruiter, Creative and Design",
+      "company": "Kettle",
+      "companyKey": "greenhouse:kettle",
+      "location": "Remote US",
+      "url": "https://job-boards.greenhouse.io/kettle/jobs/8930177002",
+      "department": "Talent Acquisition",
+      "type": "",
+      "field": "People & HR",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-12T17:21:39.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "ashby:clickhouse:e3a58e95-0c50-4b3c-b9d1-bab1f84e3ec9",
@@ -29794,6 +30543,26 @@
       },
       "postedAt": "2026-11-12T15:35:13.962Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
+    },
+    {
+      "id": "greenhouse:energyhub:8928138002",
+      "title": "Launch Program Manager - Contract",
+      "company": "EnergyHub",
+      "companyKey": "greenhouse:energyhub",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/energyhub/jobs/8928138002",
+      "department": "Sales",
+      "type": "",
+      "field": "Operations",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-12T15:33:25.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "ashby:omni:e8f225fd-6e48-4693-acf3-f49594abc8a0",
@@ -30501,6 +31270,44 @@
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
+      "id": "greenhouse:blueland:4484148009",
+      "title": "Sr. Brand Marketing Manager",
+      "company": "Blueland",
+      "companyKey": "greenhouse:blueland",
+      "location": "New York, NY, USA, Remote",
+      "url": "https://job-boards.greenhouse.io/blueland/jobs/4484148009",
+      "department": "Brand Marketing",
+      "type": "",
+      "field": "Marketing",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-11T17:53:52.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
+      "id": "greenhouse:blueland:4484231009",
+      "title": "Supply Chain Manager",
+      "company": "Blueland",
+      "companyKey": "greenhouse:blueland",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/blueland/jobs/4484231009",
+      "department": "Supply Chain & Ops",
+      "type": "",
+      "field": "Operations",
+      "level": "Mid level",
+      "regions": [],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-11T17:53:21.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "greenhouse:twinhealth:6255369004",
       "title": "Senior Engineering Manager",
       "company": "Twin Health",
@@ -30524,6 +31331,44 @@
       },
       "postedAt": "2026-11-11T17:52:50.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
+    },
+    {
+      "id": "greenhouse:blueland:4484191009",
+      "title": "Executive Assistant & Office Manager",
+      "company": "Blueland",
+      "companyKey": "greenhouse:blueland",
+      "location": "New York, NY, USA, Remote",
+      "url": "https://job-boards.greenhouse.io/blueland/jobs/4484191009",
+      "department": "Executive",
+      "type": "",
+      "field": "Operations",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-11T17:52:38.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
+      "id": "greenhouse:blueland:4484212009",
+      "title": "Enterprise Systems Director",
+      "company": "Blueland",
+      "companyKey": "greenhouse:blueland",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/blueland/jobs/4484212009",
+      "department": "Finance",
+      "type": "",
+      "field": "Finance",
+      "level": "Senior & lead",
+      "regions": [],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-11T17:52:11.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "ashby:posthog:b0362f5c-ce12-42cd-9e8d-f2d3085b00a0",
@@ -31255,6 +32100,24 @@
       "salary": null,
       "postedAt": "2026-11-11T15:43:00.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
+    },
+    {
+      "id": "greenhouse:blueland:4484220009",
+      "title": "Director of Sales",
+      "company": "Blueland",
+      "companyKey": "greenhouse:blueland",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/blueland/jobs/4484220009",
+      "department": "Retail",
+      "type": "",
+      "field": "Sales",
+      "level": "Senior & lead",
+      "regions": [],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-11T15:28:35.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "greenhouse:gitlab:8936091002",
@@ -38241,6 +39104,24 @@
       "firstSeen": "2026-12-07T23:08:48.903Z"
     },
     {
+      "id": "ashby:prelude:e9e3ecc8-b9b3-4d0a-85ea-82124603e184",
+      "title": "Compliance Support Engineer - Freelance",
+      "company": "Prelude Ventures",
+      "companyKey": "ashby:prelude",
+      "location": "Remote (Serbia)",
+      "url": "https://jobs.ashbyhq.com/prelude/e9e3ecc8-b9b3-4d0a-85ea-82124603e184",
+      "department": "Customer Support",
+      "type": "Full-time",
+      "field": "Customer success",
+      "level": "Mid level",
+      "regions": [],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-05T13:26:13.408Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "workable:climateworks-foundation-1:341ECEB750",
       "title": "Applied Artificial Intelligence Manager",
       "company": "ClimateWorks Foundation",
@@ -38284,6 +39165,46 @@
       },
       "postedAt": "2026-11-04T22:11:28.658Z",
       "firstSeen": "2026-12-08T00:12:51.379Z"
+    },
+    {
+      "id": "greenhouse:energyhub:8883389002",
+      "title": "Sales Executive",
+      "company": "EnergyHub",
+      "companyKey": "greenhouse:energyhub",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/energyhub/jobs/8883389002",
+      "department": "Sales",
+      "type": "",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-04T20:54:23.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
+      "id": "greenhouse:kairospower:6236713004",
+      "title": "Director, Balance of Plant",
+      "company": "Kairos Power",
+      "companyKey": "greenhouse:kairospower",
+      "location": "Remote in the U.S",
+      "url": "https://job-boards.greenhouse.io/kairospower/jobs/6236713004",
+      "department": "Engineering Integration",
+      "type": "",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-04T19:13:43.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "ashby:enpal:637edfc6-ad6c-4569-b492-e58103ab1db4",
@@ -38389,6 +39310,99 @@
       "firstSeen": "2026-12-07T23:08:48.903Z"
     },
     {
+      "id": "greenhouse:energyhub:8925787002",
+      "title": "Senior Client Success Manager",
+      "company": "EnergyHub",
+      "companyKey": "greenhouse:energyhub",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/energyhub/jobs/8925787002",
+      "department": "Sales",
+      "type": "",
+      "field": "Customer success",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": {
+        "min": 110000,
+        "max": 135000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-11-02T13:16:24.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
+      "id": "greenhouse:energyhub:8925780002",
+      "title": "Client Success Manager",
+      "company": "EnergyHub",
+      "companyKey": "greenhouse:energyhub",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/energyhub/jobs/8925780002",
+      "department": "Sales",
+      "type": "",
+      "field": "Customer success",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": {
+        "min": 85000,
+        "max": 115000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-11-02T13:16:22.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
+      "id": "greenhouse:kettle:8924957002",
+      "title": "Director, Product Design",
+      "company": "Kettle",
+      "companyKey": "greenhouse:kettle",
+      "location": "Remote USA",
+      "url": "https://job-boards.greenhouse.io/kettle/jobs/8924957002",
+      "department": "Experience Design",
+      "type": "",
+      "field": "Design",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-10-30T12:18:52.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
+      "id": "ashby:commons:48fefa82-e2b7-4835-89e1-3ef91541ca51",
+      "title": "Full Stack Engineer (Backend Focus)",
+      "company": "Commons",
+      "companyKey": "ashby:commons",
+      "location": "Commons HQ & Remote",
+      "url": "https://jobs.ashbyhq.com/Commons/48fefa82-e2b7-4835-89e1-3ef91541ca51",
+      "department": "Development",
+      "type": "Full-time",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [],
+      "green": true,
+      "envTopics": [],
+      "salary": {
+        "min": 150000,
+        "max": 200000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-10-29T23:48:55.887Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "ashby:aurorasolar:cc3cf270-c536-4856-ae38-53a26fc0e3d8",
       "title": "Mid-Market Account Executive",
       "company": "Aurora Solar",
@@ -38478,6 +39492,26 @@
       "firstSeen": "2026-12-07T23:08:48.903Z"
     },
     {
+      "id": "greenhouse:kairospower:6200680004",
+      "title": "Distinguished Nuclear Engineer",
+      "company": "Kairos Power",
+      "companyKey": "greenhouse:kairospower",
+      "location": "Alameda, CA; Remote United States",
+      "url": "https://job-boards.greenhouse.io/kairospower/jobs/6200680004",
+      "department": "Nuclear Design & Methods",
+      "type": "",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-10-29T16:41:03.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "greenhouse:chargepoint:8923122002",
       "title": "Sales Manager – DACH",
       "company": "ChargePoint",
@@ -38538,6 +39572,26 @@
       "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
+      "id": "greenhouse:siliconranch:5465161008",
+      "title": "Traveling Field Training Manager - Solar Operations & Maintenance (O&M)",
+      "company": "Silicon Ranch",
+      "companyKey": "greenhouse:siliconranch",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/siliconranch/jobs/5465161008",
+      "department": "O&M (32-3202)",
+      "type": "",
+      "field": "Environmental science",
+      "level": "Mid level",
+      "regions": [],
+      "green": true,
+      "envTopics": [
+        "Climate & energy"
+      ],
+      "salary": null,
+      "postedAt": "2026-10-28T17:53:41.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "greenhouse:energysolutions:5265637007",
       "title": "Engineer I (Remote - US)",
       "company": "Energy Solutions",
@@ -38578,6 +39632,26 @@
       "salary": null,
       "postedAt": "2026-10-27T23:03:19.990Z",
       "firstSeen": "2026-12-08T00:12:51.379Z"
+    },
+    {
+      "id": "greenhouse:oklo:6235883004",
+      "title": "Director, Deployment Strategy and Integration",
+      "company": "Oklo",
+      "companyKey": "greenhouse:oklo",
+      "location": "Santa Clara, CA or Remote",
+      "url": "https://job-boards.greenhouse.io/oklo/jobs/6235883004",
+      "department": "Product",
+      "type": "",
+      "field": "Operations",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-10-27T21:21:28.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "bamboohr:amazonwatch:31",
@@ -38630,6 +39704,93 @@
       "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
+      "id": "greenhouse:oklo:6233014004",
+      "title": "Contract Manager",
+      "company": "Oklo",
+      "companyKey": "greenhouse:oklo",
+      "location": "Santa Clara, CA or Remote",
+      "url": "https://job-boards.greenhouse.io/oklo/jobs/6233014004",
+      "department": "Legal",
+      "type": "",
+      "field": "Legal",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-10-26T16:49:34.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
+      "id": "greenhouse:oklo:6222133004",
+      "title": "Plant Process Simulation Engineer II",
+      "company": "Oklo",
+      "companyKey": "greenhouse:oklo",
+      "location": "Santa Clara, CA or Remote",
+      "url": "https://job-boards.greenhouse.io/oklo/jobs/6222133004",
+      "department": "Power Engineering",
+      "type": "",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-10-26T16:16:03.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
+      "id": "greenhouse:oklo:6221942004",
+      "title": "EHS Specialist– Environment, Health & Safety",
+      "company": "Oklo",
+      "companyKey": "greenhouse:oklo",
+      "location": "Idaho Falls, ID or Remote",
+      "url": "https://job-boards.greenhouse.io/oklo/jobs/6221942004",
+      "department": "EHS",
+      "type": "",
+      "field": "Environmental science",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [
+        "Environmental health & safety"
+      ],
+      "salary": null,
+      "postedAt": "2026-10-26T16:15:31.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
+      "id": "ashby:skynrg:c697fdc2-f995-4580-836d-731685b00ac8",
+      "title": "Offtake Manager",
+      "company": "SkyNRG",
+      "companyKey": "ashby:skynrg",
+      "location": "Remote (Bend, Oregon)",
+      "url": "https://jobs.ashbyhq.com/skynrg/c697fdc2-f995-4580-836d-731685b00ac8",
+      "department": "Wigeon",
+      "type": "Full-time",
+      "field": "Environmental science",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": {
+        "min": 140000,
+        "max": 192000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-10-26T14:27:42.963Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "bamboohr:wallbox:292",
       "title": "Senior Account Executive - Mid-West Region",
       "company": "Wallbox",
@@ -38648,6 +39809,66 @@
       "salary": null,
       "postedAt": "2026-10-26T00:00:00.000Z",
       "firstSeen": "2026-12-08T00:12:51.379Z"
+    },
+    {
+      "id": "lever:bedrockenergy:137a87db-712a-4a72-9121-34bba8e3b349",
+      "title": "Founding GTM",
+      "company": "Bedrock Energy",
+      "companyKey": "lever:bedrockenergy",
+      "location": "Remote (New York, NY / Los Angeles, CA / Denver, CO)",
+      "url": "https://jobs.lever.co/bedrockenergy/137a87db-712a-4a72-9121-34bba8e3b349",
+      "department": "Business Operations",
+      "type": "Full-time",
+      "field": "Operations",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-10-23T23:17:13.110Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
+      "id": "greenhouse:arborenergy:4465535009",
+      "title": "Head of Policy and Public Affairs",
+      "company": "Arbor Energy",
+      "companyKey": "greenhouse:arborenergy",
+      "location": "Remote, USA",
+      "url": "https://job-boards.greenhouse.io/arborenergy/jobs/4465535009",
+      "department": "Commercial",
+      "type": "",
+      "field": "Operations",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [
+        "Policy & advocacy"
+      ],
+      "salary": null,
+      "postedAt": "2026-10-23T19:52:15.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
+      "id": "greenhouse:siliconranch:5461349008",
+      "title": "Director, Asset Management",
+      "company": "Silicon Ranch",
+      "companyKey": "greenhouse:siliconranch",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/siliconranch/jobs/5461349008",
+      "department": "Asset Management (32-3201)",
+      "type": "",
+      "field": "Environmental science",
+      "level": "Senior & lead",
+      "regions": [],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-10-22T18:45:22.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "greenhouse:apexcompanies:5461026008",
@@ -38673,6 +39894,66 @@
       "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
+      "id": "greenhouse:oklo:6223885004",
+      "title": "Fuel Fabrication Criticality Analysis & Nuclear Safety Engineer II",
+      "company": "Oklo",
+      "companyKey": "greenhouse:oklo",
+      "location": "Idaho Falls, ID or Remote",
+      "url": "https://job-boards.greenhouse.io/oklo/jobs/6223885004",
+      "department": "Fuel Fabrication",
+      "type": "",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-10-21T22:01:28.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
+      "id": "greenhouse:kettle:8907125002",
+      "title": "Product Design Lead, AI",
+      "company": "Kettle",
+      "companyKey": "greenhouse:kettle",
+      "location": "Remote USA",
+      "url": "https://job-boards.greenhouse.io/kettle/jobs/8907125002",
+      "department": "Experience Design",
+      "type": "",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-10-21T21:03:14.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
+      "id": "greenhouse:kairospower:6102019004",
+      "title": "IT Security Analyst",
+      "company": "Kairos Power",
+      "companyKey": "greenhouse:kairospower",
+      "location": "Alameda, CA, Albuquerque, NM, Oak Ridge, TN or Remote",
+      "url": "https://job-boards.greenhouse.io/kairospower/jobs/6102019004",
+      "department": "Information Technology",
+      "type": "",
+      "field": "IT & security",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-10-21T16:12:47.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "ashby:krakentech:2d129133-e020-40fd-9d0f-34a90a351cb1",
       "title": "Senior Client Delivery Lead - GenerationFlex (w/f/d)",
       "company": "Kraken",
@@ -38691,6 +39972,42 @@
       "salary": null,
       "postedAt": "2026-10-21T14:25:43.748Z",
       "firstSeen": "2026-12-08T00:12:51.379Z"
+    },
+    {
+      "id": "greenhouse:scoutmotors:5267570007",
+      "title": "Senior DataOps Engineer",
+      "company": "Scout Motors",
+      "companyKey": "greenhouse:scoutmotors",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/scoutmotors/jobs/5267570007",
+      "department": "Information Technology",
+      "type": "",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-10-21T13:33:09.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
+      "id": "lever:charitywater:02657637-77b7-4d82-ab15-bb6f144342b0",
+      "title": "Key Relationships Officer (Remote, Northeast)",
+      "company": "charity: water",
+      "companyKey": "lever:charitywater",
+      "location": "Remote (Northeast)",
+      "url": "https://jobs.lever.co/charitywater/02657637-77b7-4d82-ab15-bb6f144342b0",
+      "department": "Revenue",
+      "type": "Full-Time",
+      "field": "Environmental science",
+      "level": "Mid level",
+      "regions": [],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-10-20T16:47:24.242Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "bamboohr:biologicaldiversity:177",
@@ -38778,6 +40095,24 @@
       "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
+      "id": "greenhouse:siliconranch:5454461008",
+      "title": "Operations Engineer/Sr. Operations Engineer",
+      "company": "Silicon Ranch",
+      "companyKey": "greenhouse:siliconranch",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/siliconranch/jobs/5454461008",
+      "department": "Asset Operations (32-3200)",
+      "type": "",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-10-19T15:58:02.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "lever:sierraclub:cc553b58-f40e-4064-bd15-361bc277d5cd",
       "title": "Senior Campaign Advisor",
       "company": "Sierra Club",
@@ -38799,6 +40134,51 @@
       },
       "postedAt": "2026-10-19T14:56:14.309Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
+    },
+    {
+      "id": "greenhouse:oklo:6227574004",
+      "title": "Process Engineer III",
+      "company": "Oklo",
+      "companyKey": "greenhouse:oklo",
+      "location": "Santa Clara, CA or Remote",
+      "url": "https://job-boards.greenhouse.io/oklo/jobs/6227574004",
+      "department": "Power Engineering",
+      "type": "",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-10-16T21:46:32.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
+      "id": "ashby:twelve:9a16c857-0eb7-4979-808b-7e49a2391cb8",
+      "title": "Corporate Finance Manager, Fundraising and Investor Relations",
+      "company": "Twelve",
+      "companyKey": "ashby:twelve",
+      "location": "Remote - US",
+      "url": "https://jobs.ashbyhq.com/twelve/9a16c857-0eb7-4979-808b-7e49a2391cb8",
+      "department": "Finance",
+      "type": "Full-time",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": {
+        "min": 133000,
+        "max": 166250,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-10-16T19:17:12.322Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "lever:erg:9d0ccbbc-5a02-48d7-9893-5291309097c9",
@@ -38851,6 +40231,71 @@
       },
       "postedAt": "2026-10-16T15:38:28.000Z",
       "firstSeen": "2026-12-08T00:12:51.379Z"
+    },
+    {
+      "id": "greenhouse:oklo:6226315004",
+      "title": "Mechatronics Engineer",
+      "company": "Oklo",
+      "companyKey": "greenhouse:oklo",
+      "location": "Oak Ridge, TN or Remote",
+      "url": "https://job-boards.greenhouse.io/oklo/jobs/6226315004",
+      "department": "Fuel Recycling",
+      "type": "",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [
+        "Sustainability & ESG"
+      ],
+      "salary": null,
+      "postedAt": "2026-10-16T01:43:27.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
+      "id": "lever:chestnutcarbon:86d835e4-1dc3-450a-9def-b37ae50b743e",
+      "title": "Diligence Coordinator (Contract Position)",
+      "company": "Chestnut Carbon",
+      "companyKey": "lever:chestnutcarbon",
+      "location": "Remote",
+      "url": "https://jobs.lever.co/chestnutcarbon/86d835e4-1dc3-450a-9def-b37ae50b743e",
+      "department": "Chestnut Carbon",
+      "type": "Contractor",
+      "field": "Operations",
+      "level": "Mid level",
+      "regions": [],
+      "green": true,
+      "envTopics": [
+        "Climate & energy"
+      ],
+      "salary": {
+        "min": 35,
+        "max": 40,
+        "currency": "USD",
+        "period": "hour"
+      },
+      "postedAt": "2026-10-15T20:55:42.010Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
+      "id": "ashby:aclima:19555e6f-e091-40db-8b95-afce911116d7",
+      "title": "Vice President, Business Development",
+      "company": "Aclima",
+      "companyKey": "ashby:aclima",
+      "location": "Remote (San Francisco Bay Area)",
+      "url": "https://jobs.ashbyhq.com/aclima/19555e6f-e091-40db-8b95-afce911116d7",
+      "department": "Business Development",
+      "type": "Contract",
+      "field": "Sales",
+      "level": "Senior & lead",
+      "regions": [],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-10-15T17:47:53.392Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     },
     {
       "id": "ashby:enpal:fc113f71-fa57-424d-9173-e9c157c26f60",
@@ -38961,6 +40406,31 @@
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
+      "id": "lever:slate:3d68c914-13bf-4472-b137-676521cc1419",
+      "title": "Podcast Support Specialist",
+      "company": "Slate Auto",
+      "companyKey": "lever:slate",
+      "location": "Remote - US ONLY",
+      "url": "https://jobs.lever.co/slate/3d68c914-13bf-4472-b137-676521cc1419",
+      "department": "Supporting Cast",
+      "type": "Part-time",
+      "field": "Customer success",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": {
+        "min": 19,
+        "max": 22,
+        "currency": "USD",
+        "period": "hour"
+      },
+      "postedAt": "2026-10-14T02:21:17.203Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "greenhouse:reflective:5451463008",
       "title": "Technical Program Lead, Reference Scenarios",
       "company": "Reflective",
@@ -39024,6 +40494,66 @@
       "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
+      "id": "greenhouse:kairospower:6163801004",
+      "title": "Senior Engineer, Platform Security and Reliability",
+      "company": "Kairos Power",
+      "companyKey": "greenhouse:kairospower",
+      "location": "Remote or Alameda, CA",
+      "url": "https://job-boards.greenhouse.io/kairospower/jobs/6163801004",
+      "department": "Operation Technology",
+      "type": "",
+      "field": "IT & security",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-10-13T18:54:07.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
+      "id": "greenhouse:kairospower:6163824004",
+      "title": "Senior Engineer, Scientific Software and Developer Platform, Modeling and Simulation",
+      "company": "Kairos Power",
+      "companyKey": "greenhouse:kairospower",
+      "location": "Remote or Alameda, CA",
+      "url": "https://job-boards.greenhouse.io/kairospower/jobs/6163824004",
+      "department": "Operation Technology",
+      "type": "",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-10-13T18:53:45.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
+      "id": "greenhouse:kettle:8885210002",
+      "title": "Senior Creative Technologist",
+      "company": "Kettle",
+      "companyKey": "greenhouse:kettle",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/kettle/jobs/8885210002",
+      "department": "Product",
+      "type": "",
+      "field": "Environmental science",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-10-13T13:45:25.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
+    },
+    {
       "id": "bamboohr:y2y:41",
       "title": "Major Gifts Officer",
       "company": "Yellowstone to Yukon",
@@ -39047,6 +40577,31 @@
       },
       "postedAt": "2026-10-13T00:00:00.000Z",
       "firstSeen": "2026-12-08T00:12:51.379Z"
+    },
+    {
+      "id": "greenhouse:energyhub:8877373002",
+      "title": "Senior Software Engineer",
+      "company": "EnergyHub",
+      "companyKey": "greenhouse:energyhub",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/energyhub/jobs/8877373002",
+      "department": "Software Engineering",
+      "type": "",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": {
+        "min": 130000,
+        "max": 170000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-10-12T18:15:06.000Z",
+      "firstSeen": "2026-12-08T00:32:01.977Z"
     }
   ]
 }
