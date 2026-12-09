@@ -1,9 +1,824 @@
 {
-  "generatedAt": "2026-12-08T21:27:02.635Z",
+  "generatedAt": "2026-12-09T06:49:07.249Z",
   "sample": false,
   "companyCount": 508,
   "failedCompanies": [],
   "jobs": [
+    {
+      "id": "ashby:oyster:64ebe2e9-3a86-4efe-96af-b53f734907cb",
+      "title": "Vendor Operations Specialist",
+      "company": "Oyster",
+      "companyKey": "ashby:oyster",
+      "location": "Remote (Spain)",
+      "url": "https://jobs.ashbyhq.com/oyster/64ebe2e9-3a86-4efe-96af-b53f734907cb",
+      "department": "Operations",
+      "type": "Full-time",
+      "field": "Operations",
+      "level": "Mid level",
+      "regions": [
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 128000,
+        "max": 160000,
+        "currency": "PLN",
+        "period": "year"
+      },
+      "postedAt": "2026-12-09T06:39:29.016Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "greenhouse:oklo:6284913004",
+      "title": "Licensing Manager",
+      "company": "Oklo",
+      "companyKey": "greenhouse:oklo",
+      "location": "Santa Clara, CA or Remote",
+      "url": "https://job-boards.greenhouse.io/oklo/jobs/6284913004",
+      "department": "Regulatory",
+      "type": "",
+      "field": "Legal",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-09T06:11:08.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "greenhouse:cortex:5506198008",
+      "title": "General Interest – Future Opportunities",
+      "company": "Cortex",
+      "companyKey": "greenhouse:cortex",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/cortex/jobs/5506198008",
+      "department": "",
+      "type": "",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-09T06:05:25.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "greenhouse:oklo:6284912004",
+      "title": "Nuclear Operations Engineer",
+      "company": "Oklo",
+      "companyKey": "greenhouse:oklo",
+      "location": "Santa Clara, or Remote",
+      "url": "https://job-boards.greenhouse.io/oklo/jobs/6284912004",
+      "department": "Facility",
+      "type": "",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-09T06:02:16.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "greenhouse:oklo:6284911004",
+      "title": "Nuclear Commissioning and Startup Engineer",
+      "company": "Oklo",
+      "companyKey": "greenhouse:oklo",
+      "location": "Santa Clara, CA or Remote",
+      "url": "https://job-boards.greenhouse.io/oklo/jobs/6284911004",
+      "department": "Facility",
+      "type": "",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-09T06:00:07.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "ashby:cohere:675d8ff0-f43d-46b1-8494-4387f7fbe193",
+      "title": "Account Executive",
+      "company": "Cohere",
+      "companyKey": "ashby:cohere",
+      "location": "Remote (Singapore)",
+      "url": "https://jobs.ashbyhq.com/cohere/675d8ff0-f43d-46b1-8494-4387f7fbe193",
+      "department": "Revenue",
+      "type": "Full-time",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-09T05:30:00.013Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "greenhouse:cloverhealth:8466435",
+      "title": "Senior Software Developer, Interoperability",
+      "company": "Clover Health",
+      "companyKey": "greenhouse:cloverhealth",
+      "location": "Remote - Canada",
+      "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8466435",
+      "department": "Engineering",
+      "type": "",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "Canada"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-09T04:28:04.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "greenhouse:mixpanel:8466263",
+      "title": "Senior Customer Value Architect",
+      "company": "Mixpanel",
+      "companyKey": "greenhouse:mixpanel",
+      "location": "Remote, US (Remote)",
+      "url": "https://job-boards.greenhouse.io/mixpanel/jobs/8466263",
+      "department": "Revenue",
+      "type": "",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 155500,
+        "max": 183000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-09T03:01:38.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "lever:wpromote:93a24bf1-723a-4285-97f2-e6e8c9b4e4cc",
+      "title": "Senior Creative Digital Project Manager",
+      "company": "Wpromote",
+      "companyKey": "lever:wpromote",
+      "location": "Remote, United States",
+      "url": "https://jobs.lever.co/wpromote/93a24bf1-723a-4285-97f2-e6e8c9b4e4cc",
+      "department": "Project Management",
+      "type": "Full Time",
+      "field": "Operations",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-09T02:31:37.689Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "greenhouse:collibra:8465148",
+      "title": "Staff Customer Engineer",
+      "company": "Collibra",
+      "companyKey": "greenhouse:collibra",
+      "location": "Remote, Dubai UAE",
+      "url": "https://www.collibra.com/us/en/company/careers/job-listing/?gh_jid=8465148",
+      "department": "Customer Solutions and Services",
+      "type": "",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-09T00:57:04.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "greenhouse:collibra:8465146",
+      "title": "Staff Customer Engineer",
+      "company": "Collibra",
+      "companyKey": "greenhouse:collibra",
+      "location": "Remote, Singapore",
+      "url": "https://www.collibra.com/us/en/company/careers/job-listing/?gh_jid=8465146",
+      "department": "Customer Solutions and Services",
+      "type": "",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-09T00:54:53.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "greenhouse:smartsheet:8465823",
+      "title": "Technical Support Specialist II (12 month FTC)",
+      "company": "Smartsheet",
+      "companyKey": "greenhouse:smartsheet",
+      "location": "-REMOTE, AU-",
+      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8465823",
+      "department": "Technical Support",
+      "type": "",
+      "field": "Customer success",
+      "level": "Mid level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-09T00:35:01.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "ashby:commure:1471c8b0-390b-4467-8183-820c97f5081a",
+      "title": "Recruiting Coordinator",
+      "company": "Commure",
+      "companyKey": "ashby:commure",
+      "location": "Remote (Boston, MA)",
+      "url": "https://jobs.ashbyhq.com/Commure/1471c8b0-390b-4467-8183-820c97f5081a",
+      "department": "G&A",
+      "type": "Full-time",
+      "field": "People & HR",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 66300,
+        "max": 75000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-09T00:28:50.938Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "ashby:rula:7f644581-7871-4f30-b795-6f656d7f6192",
+      "title": "Staff Product Manager, Employer",
+      "company": "Rula Health",
+      "companyKey": "ashby:rula",
+      "location": "Remote - United States",
+      "url": "https://jobs.ashbyhq.com/rula/7f644581-7871-4f30-b795-6f656d7f6192",
+      "department": "Product and Design",
+      "type": "Full-time",
+      "field": "Product",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 218400,
+        "max": 273000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-09T00:14:36.030Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "greenhouse:zuora:8448636",
+      "title": "Manager, Customer Solutions Engineering",
+      "company": "Zuora",
+      "companyKey": "greenhouse:zuora",
+      "location": "Remote - United States",
+      "url": "https://boards.greenhouse.io/zuora/jobs/8448636?gh_jid=8448636",
+      "department": "Customer Success",
+      "type": "",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 109500,
+        "max": 193200,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-09T00:07:41.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "greenhouse:gitlab:8955474002",
+      "title": "Associate Backend Engineer",
+      "company": "GitLab",
+      "companyKey": "greenhouse:gitlab",
+      "location": "Remote, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955474002",
+      "department": "Engineering - Generalist",
+      "type": "",
+      "field": "Software",
+      "level": "Entry level",
+      "regions": [
+        "UK",
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-09T00:03:42.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "greenhouse:gitlab:8955478002",
+      "title": "Intermediate Backend Engineer",
+      "company": "GitLab",
+      "companyKey": "greenhouse:gitlab",
+      "location": "Remote, Poland",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955478002",
+      "department": "Engineering - Generalist",
+      "type": "",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-09T00:03:15.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "greenhouse:gitlab:8955470002",
+      "title": "Intermediate Backend Engineer",
+      "company": "GitLab",
+      "companyKey": "greenhouse:gitlab",
+      "location": "Remote, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955470002",
+      "department": "Engineering - Generalist",
+      "type": "",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "UK",
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-09T00:03:01.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "ashby:ashby:ebd055d2-aaa0-4ecc-ad6f-9d284d153db5",
+      "title": "HR Business Partner, EPD",
+      "company": "Ashby",
+      "companyKey": "ashby:ashby",
+      "location": "Remote - US",
+      "url": "https://jobs.ashbyhq.com/Ashby/ebd055d2-aaa0-4ecc-ad6f-9d284d153db5",
+      "department": "People & Talent",
+      "type": "Full-time",
+      "field": "People & HR",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 160000,
+        "max": 220000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-09T00:02:48.427Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "greenhouse:gitlab:8973111002",
+      "title": "Intermediate Backend Engineer",
+      "company": "GitLab",
+      "companyKey": "greenhouse:gitlab",
+      "location": "Remote, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973111002",
+      "department": "Engineering - Generalist",
+      "type": "",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "UK",
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-09T00:02:28.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "greenhouse:zuora:8460558",
+      "title": "Customer Solutions Engineer, Zuora + Workday Financial Management (FINS)",
+      "company": "Zuora",
+      "companyKey": "greenhouse:zuora",
+      "location": "Remote - United States",
+      "url": "https://boards.greenhouse.io/zuora/jobs/8460558?gh_jid=8460558",
+      "department": "Customer Success",
+      "type": "",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 109500,
+        "max": 193200,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-08T23:58:32.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "ashby:instructure:c0f0d662-e016-4e09-a95a-3942fc303b43",
+      "title": "Regional Director - Canvas - Southeast",
+      "company": "Instructure",
+      "companyKey": "ashby:instructure",
+      "location": "Remote (United States)",
+      "url": "https://jobs.ashbyhq.com/instructure/c0f0d662-e016-4e09-a95a-3942fc303b43",
+      "department": "Sales & Marketing",
+      "type": "Full-time",
+      "field": "Sales",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-08T23:47:55.679Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "ashby:ashby:ab716e84-25c6-4031-a958-30979dfcbb57",
+      "title": "Technical Support Engineer - APAC",
+      "company": "Ashby",
+      "companyKey": "ashby:ashby",
+      "location": "Remote (Australia)",
+      "url": "https://jobs.ashbyhq.com/Ashby/ab716e84-25c6-4031-a958-30979dfcbb57",
+      "department": "Customer Success",
+      "type": "Full-time",
+      "field": "Customer success",
+      "level": "Mid level",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 11950000,
+        "max": 13750000,
+        "currency": "JPY",
+        "period": "year"
+      },
+      "postedAt": "2026-12-08T23:25:13.592Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "ashby:ashby:c7ba0874-6528-4abe-9aa5-75389b994c91",
+      "title": "Technical Support Engineer - NAMER",
+      "company": "Ashby",
+      "companyKey": "ashby:ashby",
+      "location": "Remote - US; Remote - Canada",
+      "url": "https://jobs.ashbyhq.com/Ashby/c7ba0874-6528-4abe-9aa5-75389b994c91",
+      "department": "Customer Success",
+      "type": "Full-time",
+      "field": "Customer success",
+      "level": "Mid level",
+      "regions": [
+        "US",
+        "Canada"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 75000,
+        "max": 140000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-08T23:22:26.660Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "greenhouse:jamf:6281797004",
+      "title": "Channel Sales Executive",
+      "company": "Jamf",
+      "companyKey": "greenhouse:jamf",
+      "location": "US Remote",
+      "url": "https://www.jamf.com/about/careers/jobs/?gh_jid=6281797004&gh_jid=6281797004",
+      "department": "Sales",
+      "type": "",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 65200,
+        "max": 146360,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-08T23:05:45.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "ashby:amplify:2e15c7dc-1fd8-4448-91f1-0e275f543ec6",
+      "title": "Senior Production Designer (Contractor)",
+      "company": "Amplify",
+      "companyKey": "ashby:amplify",
+      "location": "Remote - United States",
+      "url": "https://jobs.ashbyhq.com/amplify/2e15c7dc-1fd8-4448-91f1-0e275f543ec6",
+      "department": "Product",
+      "type": "Contract",
+      "field": "Design",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 50,
+        "max": 55,
+        "currency": "USD",
+        "period": "hour"
+      },
+      "postedAt": "2026-12-08T22:55:38.156Z",
+      "firstSeen": "2026-12-07T22:59:21.702Z"
+    },
+    {
+      "id": "greenhouse:prenuvo:4761028005",
+      "title": "Strategic Partnerships Director",
+      "company": "Prenuvo",
+      "companyKey": "greenhouse:prenuvo",
+      "location": "Remote, USA",
+      "url": "https://app.careerpuck.com/job-board/prenuvo/job/4761028005?gh_jid=4761028005",
+      "department": "Business Development & Strategic Partnerships",
+      "type": "",
+      "field": "Sales",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-08T22:29:36.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "greenhouse:planetlabs:8410942",
+      "title": "Senior Structural Analyst",
+      "company": "Planet Labs",
+      "companyKey": "greenhouse:planetlabs",
+      "location": "United States, Remote",
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8410942",
+      "department": "Mechanical, Thermal & Qual",
+      "type": "",
+      "field": "Operations",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": {
+        "min": 136000,
+        "max": 170000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-08T22:27:46.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "greenhouse:chainguard:4733975006",
+      "title": "Software Engineer, Sustaining (Temp Employee)",
+      "company": "Chainguard",
+      "companyKey": "greenhouse:chainguard",
+      "location": "United States - Remote",
+      "url": "https://job-boards.greenhouse.io/chainguard/jobs/4733975006",
+      "department": "R&D Engineering",
+      "type": "",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-08T22:27:30.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "ashby:instructure:34e1232d-04ab-4be2-9b2e-e1cae196b636",
+      "title": "Director of Customer Success, Scaled",
+      "company": "Instructure",
+      "companyKey": "ashby:instructure",
+      "location": "US-REMOTE",
+      "url": "https://jobs.ashbyhq.com/instructure/34e1232d-04ab-4be2-9b2e-e1cae196b636",
+      "department": "Client Services",
+      "type": "Full-time",
+      "field": "Customer success",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 160000,
+        "max": 185000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-08T22:14:50.825Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "greenhouse:pinterest:8464429",
+      "title": "Sr. Staff Machine Learning Engineer, Growth Science",
+      "company": "Pinterest",
+      "companyKey": "greenhouse:pinterest",
+      "location": "San Francisco, CA, US; Remote, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8464429",
+      "department": "Consumer Engineering",
+      "type": "",
+      "field": "Data",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 268084,
+        "max": 469147,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-08T22:13:00.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "greenhouse:grafanalabs:6284180004",
+      "title": "Strategic Channel Manager, Southeast | Remote | US",
+      "company": "Grafana Labs",
+      "companyKey": "greenhouse:grafanalabs",
+      "location": "United States (Remote)",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6284180004",
+      "department": "Channel",
+      "type": "",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-08T22:09:37.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "lever:includedhealth:f626a733-aed6-4d46-8a46-1040df51120d",
+      "title": "Claims Support Advocate (Temp)",
+      "company": "Included Health",
+      "companyKey": "lever:includedhealth",
+      "location": "Remote",
+      "url": "https://jobs.lever.co/includedhealth/f626a733-aed6-4d46-8a46-1040df51120d",
+      "department": "Ops/Member Care",
+      "type": "Contractor",
+      "field": "Healthcare",
+      "level": "Mid level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-08T22:01:19.798Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "ashby:ramp:20e8c294-5cbb-45b4-ad1d-61adb804c516",
+      "title": "Program Manager, Fraud Operations",
+      "company": "Ramp",
+      "companyKey": "ashby:ramp",
+      "location": "Remote (US); Remote (US or Canada)",
+      "url": "https://jobs.ashbyhq.com/ramp/20e8c294-5cbb-45b4-ad1d-61adb804c516",
+      "department": "Risk",
+      "type": "Full-time",
+      "field": "Operations",
+      "level": "Mid level",
+      "regions": [
+        "US",
+        "Canada"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 155000,
+        "max": 236000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-08T21:59:39.354Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "greenhouse:parsleyhealth:8228835003",
+      "title": "1099 Functional Nutrition Coach (Part-Time)",
+      "company": "Parsley Health",
+      "companyKey": "greenhouse:parsleyhealth",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/parsleyhealth/jobs/8228835003",
+      "department": "Clinical ",
+      "type": "",
+      "field": "Education",
+      "level": "Mid level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-08T21:57:37.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "ashby:openly:d531f65a-83b6-43a4-8ee8-c28c19113d5a",
+      "title": "National Partnership Manager (Remote, US)",
+      "company": "Openly",
+      "companyKey": "ashby:openly",
+      "location": "Remote - United States",
+      "url": "https://jobs.ashbyhq.com/openly/d531f65a-83b6-43a4-8ee8-c28c19113d5a",
+      "department": "Business Development",
+      "type": "Full-time",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 94000,
+        "max": 112500,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-08T21:56:03.871Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "greenhouse:twilio:8464885",
+      "title": "Strategic Account Executive",
+      "company": "Twilio",
+      "companyKey": "greenhouse:twilio",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8464885",
+      "department": "Sales",
+      "type": "",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-08T21:55:11.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
     {
       "id": "greenhouse:gitlab:8952867002",
       "title": "Intermediate Backend Engineer",
@@ -333,31 +1148,6 @@
         "period": "year"
       },
       "postedAt": "2026-12-08T20:15:01.052Z",
-      "firstSeen": "2026-12-08T21:27:02.635Z"
-    },
-    {
-      "id": "greenhouse:coinbase:8448773",
-      "title": "IT Procurement Manager, BPO Hardware",
-      "company": "Coinbase",
-      "companyKey": "greenhouse:coinbase",
-      "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/8448773?gh_jid=8448773",
-      "department": "IT",
-      "type": "",
-      "field": "Operations",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 13900,
-        "max": 154000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-08T20:13:22.000Z",
       "firstSeen": "2026-12-08T21:27:02.635Z"
     },
     {
@@ -701,6 +1491,31 @@
       "salary": null,
       "postedAt": "2026-12-08T18:59:16.274Z",
       "firstSeen": "2026-12-08T21:27:02.635Z"
+    },
+    {
+      "id": "ashby:instructure:8e2a6ddf-eb2f-4cb5-8e6c-c0d807a24a48",
+      "title": "Senior Manager, Corporate Accounting",
+      "company": "Instructure",
+      "companyKey": "ashby:instructure",
+      "location": "US-REMOTE",
+      "url": "https://jobs.ashbyhq.com/instructure/8e2a6ddf-eb2f-4cb5-8e6c-c0d807a24a48",
+      "department": "General & Administration",
+      "type": "Full-time",
+      "field": "Finance",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 150000,
+        "max": 160000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-08T18:45:09.490Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
     },
     {
       "id": "greenhouse:anthropic:5499889008",
@@ -1656,31 +2471,6 @@
       },
       "postedAt": "2026-12-08T15:22:46.000Z",
       "firstSeen": "2026-12-08T21:27:02.635Z"
-    },
-    {
-      "id": "ashby:amplify:2e15c7dc-1fd8-4448-91f1-0e275f543ec6",
-      "title": "Senior Production Designer (Contractor)",
-      "company": "Amplify",
-      "companyKey": "ashby:amplify",
-      "location": "Remote - United States",
-      "url": "https://jobs.ashbyhq.com/amplify/2e15c7dc-1fd8-4448-91f1-0e275f543ec6",
-      "department": "Product",
-      "type": "Contract",
-      "field": "Design",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 55,
-        "max": 60,
-        "currency": "USD",
-        "period": "hour"
-      },
-      "postedAt": "2026-12-08T15:20:03.626Z",
-      "firstSeen": "2026-12-07T22:59:21.702Z"
     },
     {
       "id": "ashby:siegemedia:dddcfc3c-4de6-4e73-abf2-6bdbb6851175",
@@ -3168,31 +3958,6 @@
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
-      "id": "greenhouse:pinterest:8430338",
-      "title": "Director of Product Management, Safety",
-      "company": "Pinterest",
-      "companyKey": "greenhouse:pinterest",
-      "location": "San Francisco, CA, US; Seattle, WA, US; Remote, US",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430338",
-      "department": "Trust and Safety Ops",
-      "type": "",
-      "field": "Product",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 228911,
-        "max": 471286,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-07T20:42:00.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
       "id": "greenhouse:grafanalabs:6239641004",
       "title": "Senior Solutions Engineer, Acquisition | West Coast | Remote",
       "company": "Grafana Labs",
@@ -3404,26 +4169,6 @@
       },
       "postedAt": "2026-12-07T19:20:04.856Z",
       "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "lever:spotify:113a1ea3-ee8e-4df0-bee0-82f5f22969fe",
-      "title": "Senior Technical Product Marketing Manager, Developer Products",
-      "company": "Spotify",
-      "companyKey": "lever:spotify",
-      "location": "Remote (New York, NY)",
-      "url": "https://jobs.lever.co/spotify/113a1ea3-ee8e-4df0-bee0-82f5f22969fe",
-      "department": "Operations and Business Support",
-      "type": "Permanent",
-      "field": "Software",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-07T19:19:03.174Z",
-      "firstSeen": "2026-12-08T21:27:02.635Z"
     },
     {
       "id": "greenhouse:twilio:8456952",
@@ -4912,26 +5657,6 @@
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
-      "id": "ashby:amplitude:e2ba3428-c5d6-4366-8cb3-da53f9d52036",
-      "title": "Senior Customer Success Architect",
-      "company": "Amplitude",
-      "companyKey": "ashby:amplitude",
-      "location": "Remote-India (PEO)",
-      "url": "https://jobs.ashbyhq.com/amplitude/e2ba3428-c5d6-4366-8cb3-da53f9d52036",
-      "department": "Customer Success",
-      "type": "Full-time",
-      "field": "Customer success",
-      "level": "Senior & lead",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-07T04:43:39.788Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
       "id": "greenhouse:gitlab:8968064002",
       "title": "Incident & Escalation Lead- Enterprise Customers",
       "company": "GitLab",
@@ -5721,29 +6446,6 @@
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
-      "id": "ashby:headway:8b6c7f66-f58e-4e5b-946f-bcbef48090e4",
-      "title": "Compliance Lead",
-      "company": "Headway",
-      "companyKey": "ashby:headway",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/headway/8b6c7f66-f58e-4e5b-946f-bcbef48090e4",
-      "department": "All Cost Centers",
-      "type": "Full-time",
-      "field": "Legal",
-      "level": "Senior & lead",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 95200,
-        "max": 140000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-04T20:13:52.152Z",
-      "firstSeen": "2026-12-04T23:57:26.690Z"
-    },
-    {
       "id": "ashby:rula:6be20050-555c-465e-8c97-2e328bcf4e75",
       "title": "Staff Technical Program Manager (Remote)",
       "company": "Rula Health",
@@ -6223,31 +6925,6 @@
       },
       "postedAt": "2026-12-04T18:54:42.063Z",
       "firstSeen": "2026-12-07T23:08:48.903Z"
-    },
-    {
-      "id": "greenhouse:pinterest:8414366",
-      "title": "Compliance Lead",
-      "company": "Pinterest",
-      "companyKey": "greenhouse:pinterest",
-      "location": "San Francisco, CA, US; Remote, US",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8414366",
-      "department": "Legal",
-      "type": "",
-      "field": "Legal",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 120321,
-        "max": 247718,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-04T18:53:59.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
       "id": "ashby:wealthsimple:16932a79-ab82-4b86-9c81-84a5b7300568",
@@ -8072,26 +8749,6 @@
       "salary": null,
       "postedAt": "2026-12-04T06:50:11.000Z",
       "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:twilio:8437972",
-      "title": "Technical Support Engineer 2",
-      "company": "Twilio",
-      "companyKey": "greenhouse:twilio",
-      "location": "Remote - India",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8437972",
-      "department": "Customer Support",
-      "type": "",
-      "field": "Customer success",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-04T05:53:49.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
       "id": "ashby:astronomer:9f8188b1-b8f6-4110-86d4-998f9bebdc08",
@@ -11929,6 +12586,26 @@
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
+      "id": "greenhouse:humaninterest:8435048",
+      "title": "Manager, Retirement Sales Activation, CG/Conversions",
+      "company": "Human Interest",
+      "companyKey": "greenhouse:humaninterest",
+      "location": "United States, Remote",
+      "url": "https://job-boards.greenhouse.io/humaninterest/jobs/8435048",
+      "department": "Revenue",
+      "type": "",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-02T22:55:55.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
       "id": "lever:quantummetric:50636fad-313a-47d7-a9bf-7d07476b79ab",
       "title": "GTM AI & Technology Adoption Manager",
       "company": "Quantum Metric",
@@ -12818,205 +13495,22 @@
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
-      "id": "greenhouse:mozilla:8417025",
-      "title": "Staff Compensation Analyst",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote Germany",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8417025",
-      "department": "People",
-      "type": "",
-      "field": "People & HR",
+      "id": "ashby:wellth:62c652d8-8056-416c-a8ca-b8a25dcd6eb4",
+      "title": "Senior Cloud Security Engineer",
+      "company": "Wellth",
+      "companyKey": "ashby:wellth",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/wellth/62c652d8-8056-416c-a8ca-b8a25dcd6eb4",
+      "department": "Data Engineering & Analytics",
+      "type": "Full-time",
+      "field": "IT & security",
       "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
+      "regions": [],
       "green": false,
       "envTopics": [],
-      "salary": {
-        "min": 56850,
-        "max": 75800,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-02T21:10:40.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8417024",
-      "title": "Staff Compensation Analyst",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote Finland",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8417024",
-      "department": "People",
-      "type": "",
-      "field": "People & HR",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 34125,
-        "max": 45500,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "postedAt": "2026-12-02T21:10:38.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8417023",
-      "title": "Staff Compensation Analyst",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote Sweden",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8417023",
-      "department": "People",
-      "type": "",
-      "field": "People & HR",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 394725,
-        "max": 526300,
-        "currency": "SEK",
-        "period": "year"
-      },
-      "postedAt": "2026-12-02T21:10:34.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8417022",
-      "title": "Staff Compensation Analyst",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote Spain",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8417022",
-      "department": "People",
-      "type": "",
-      "field": "People & HR",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 42825,
-        "max": 57100,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "postedAt": "2026-12-02T21:10:31.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8417020",
-      "title": "Staff Compensation Analyst",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote Netherlands",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8417020",
-      "department": "People",
-      "type": "",
-      "field": "People & HR",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 51675,
-        "max": 68900,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "postedAt": "2026-12-02T21:10:28.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8417007",
-      "title": "Staff Compensation Analyst",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote Belgium",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8417007",
-      "department": "People",
-      "type": "",
-      "field": "People & HR",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 42675,
-        "max": 56900,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "postedAt": "2026-12-02T21:10:26.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8417006",
-      "title": "Staff Compensation Analyst",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote France",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8417006",
-      "department": "People",
-      "type": "",
-      "field": "People & HR",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 43725,
-        "max": 58300,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "postedAt": "2026-12-02T21:10:24.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8417002",
-      "title": "Staff Compensation Analyst",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote UK",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8417002",
-      "department": "People",
-      "type": "",
-      "field": "People & HR",
-      "level": "Senior & lead",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 51675,
-        "max": 68900,
-        "currency": "GBP",
-        "period": "year"
-      },
-      "postedAt": "2026-12-02T21:10:21.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
+      "salary": null,
+      "postedAt": "2026-12-02T21:03:20.454Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
     },
     {
       "id": "greenhouse:doximity:8396204",
@@ -13996,106 +14490,6 @@
       "firstSeen": "2026-12-08T00:33:10.395Z"
     },
     {
-      "id": "greenhouse:mozilla:8436311",
-      "title": "Staff Security Vulnerability Management Engineer",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote Canada",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8436311",
-      "department": "Core Services",
-      "type": "",
-      "field": "IT & security",
-      "level": "Senior & lead",
-      "regions": [
-        "Canada"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 128100,
-        "max": 170800,
-        "currency": "CAD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-02T17:12:44.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8436258",
-      "title": "Staff Security Vulnerability Management Engineer",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote Belgium",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8436258",
-      "department": "Core Services",
-      "type": "",
-      "field": "IT & security",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 72150,
-        "max": 96200,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-02T17:12:42.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8436253",
-      "title": "Staff Security Vulnerability Management Engineer",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote Finland",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8436253",
-      "department": "Core Services",
-      "type": "",
-      "field": "IT & security",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 55650,
-        "max": 74200,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "postedAt": "2026-12-02T17:12:39.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8436250",
-      "title": "Staff Security Vulnerability Management Engineer",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote Sweden",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8436250",
-      "department": "Core Services",
-      "type": "",
-      "field": "IT & security",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 613200,
-        "max": 817600,
-        "currency": "SEK",
-        "period": "year"
-      },
-      "postedAt": "2026-12-02T17:12:36.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
       "id": "greenhouse:dropbox:8430062",
       "title": "Senior Product Manager, Web Experience",
       "company": "Dropbox",
@@ -14196,132 +14590,6 @@
       },
       "postedAt": "2026-12-02T17:08:54.000Z",
       "firstSeen": "2026-12-07T23:08:48.903Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8436231",
-      "title": "Staff Security Vulnerability Management Engineer",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote Spain",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8436231",
-      "department": "Core Services",
-      "type": "",
-      "field": "IT & security",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 75600,
-        "max": 100800,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "postedAt": "2026-12-02T17:08:35.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8436229",
-      "title": "Staff Security Vulnerability Management Engineer",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote Netherlands",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8436229",
-      "department": "Core Services",
-      "type": "",
-      "field": "IT & security",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 78375,
-        "max": 104500,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "postedAt": "2026-12-02T17:08:33.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8436224",
-      "title": "Staff Security Vulnerability Management Engineer",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote Germany",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8436224",
-      "department": "Core Services",
-      "type": "",
-      "field": "IT & security",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 80700,
-        "max": 107600,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "postedAt": "2026-12-02T17:08:29.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8436219",
-      "title": "Staff Security Vulnerability Management Engineer",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote France",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8436219",
-      "department": "Core Services",
-      "type": "",
-      "field": "IT & security",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 65400,
-        "max": 87200,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "postedAt": "2026-12-02T17:08:27.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8436218",
-      "title": "Staff Security Vulnerability Management Engineer",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote UK",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8436218",
-      "department": "Core Services",
-      "type": "",
-      "field": "IT & security",
-      "level": "Senior & lead",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 81000,
-        "max": 108000,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "postedAt": "2026-12-02T17:08:25.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
       "id": "greenhouse:mozilla:8436191",
@@ -14547,24 +14815,6 @@
         "period": "year"
       },
       "postedAt": "2026-12-02T17:07:35.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8403452",
-      "title": "Principal Security Architect",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8403452",
-      "department": "Core Services",
-      "type": "",
-      "field": "IT & security",
-      "level": "Senior & lead",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-02T17:07:32.000Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
@@ -14855,31 +15105,6 @@
       "salary": null,
       "postedAt": "2026-12-02T15:32:45.784Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:vanta:f838a661-b40f-4830-b063-5b54c7a1061b",
-      "title": "Group Product Marketing Manager, Enterprise",
-      "company": "Vanta",
-      "companyKey": "ashby:vanta",
-      "location": "Remote U.S.",
-      "url": "https://jobs.ashbyhq.com/vanta/f838a661-b40f-4830-b063-5b54c7a1061b",
-      "department": "Marketing",
-      "type": "Full-time",
-      "field": "Marketing",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 201000,
-        "max": 237000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-02T15:28:25.564Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
       "id": "greenhouse:five9:6277456004",
@@ -16638,45 +16863,6 @@
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
-      "id": "lever:spotify:57ef7cdf-f2de-4d23-94cb-d2693b690040",
-      "title": "Security Engineering Manager - Enterprise Security",
-      "company": "Spotify",
-      "companyKey": "lever:spotify",
-      "location": "Remote (Stockholm)",
-      "url": "https://jobs.lever.co/spotify/57ef7cdf-f2de-4d23-94cb-d2693b690040",
-      "department": "Engineering",
-      "type": "Permanent",
-      "field": "IT & security",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-01T20:22:46.555Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "lever:spotify:7a7d9689-6e59-4d5b-890d-38a6b95a3ee0",
-      "title": "Security Engineer - Incident Management",
-      "company": "Spotify",
-      "companyKey": "lever:spotify",
-      "location": "Remote (London)",
-      "url": "https://jobs.lever.co/spotify/7a7d9689-6e59-4d5b-890d-38a6b95a3ee0",
-      "department": "Engineering",
-      "type": "Permanent",
-      "field": "IT & security",
-      "level": "Mid level",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-01T20:13:22.419Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
       "id": "ashby:kong:eea494f4-4383-4191-b661-ec60e6100c38",
       "title": "Enterprise Account Executive - Germany",
       "company": "Kong",
@@ -16872,26 +17058,6 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-12-01T19:20:38.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "lever:spotify:b6214bce-71f6-4368-b4eb-055ff3742e86",
-      "title": "Security Engineer - Incident Management",
-      "company": "Spotify",
-      "companyKey": "lever:spotify",
-      "location": "Remote (New York, NY)",
-      "url": "https://jobs.lever.co/spotify/b6214bce-71f6-4368-b4eb-055ff3742e86",
-      "department": "Engineering",
-      "type": "Permanent",
-      "field": "IT & security",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-01T19:13:21.718Z",
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
@@ -19112,26 +19278,6 @@
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
-      "id": "lever:spotify:e06c4730-59e6-42d0-997c-1c51d863d33b",
-      "title": "Senior Machine Learning Engineer, Personalization",
-      "company": "Spotify",
-      "companyKey": "lever:spotify",
-      "location": "Remote (New York, NY)",
-      "url": "https://jobs.lever.co/spotify/e06c4730-59e6-42d0-997c-1c51d863d33b",
-      "department": "Engineering",
-      "type": "Permanent",
-      "field": "Data",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-30T20:51:11.012Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
       "id": "greenhouse:reddit:8329520",
       "title": "Engineering Manager, Brand Safety & Verification",
       "company": "Reddit",
@@ -20090,54 +20236,6 @@
         "period": "year"
       },
       "postedAt": "2026-11-30T17:05:21.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8400486",
-      "title": "Staff Security Vulnerability Management Engineer",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8400486",
-      "department": "Core Services",
-      "type": "",
-      "field": "IT & security",
-      "level": "Senior & lead",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 163275,
-        "max": 217700,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-30T16:52:44.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8407583",
-      "title": "Staff Security Vulnerability Management Engineer",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote US",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8407583",
-      "department": "Core Services",
-      "type": "",
-      "field": "IT & security",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 163000,
-        "max": 218000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-30T16:52:32.000Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
@@ -21712,156 +21810,6 @@
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
-      "id": "greenhouse:mozilla:8419405",
-      "title": "Senior Security GRC Engineer",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote Spain",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8419405",
-      "department": "Core Services",
-      "type": "",
-      "field": "IT & security",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 57675,
-        "max": 76900,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "postedAt": "2026-11-26T16:58:59.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8419404",
-      "title": "Senior Security GRC Engineer",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote Sweden",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8419404",
-      "department": "Core Services",
-      "type": "",
-      "field": "IT & security",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 512925,
-        "max": 683900,
-        "currency": "SEK",
-        "period": "year"
-      },
-      "postedAt": "2026-11-26T16:58:57.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8419403",
-      "title": "Senior Security GRC Engineer",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote Finland",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8419403",
-      "department": "Core Services",
-      "type": "",
-      "field": "IT & security",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 44700,
-        "max": 59600,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "postedAt": "2026-11-26T16:58:55.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8419402",
-      "title": "Senior Security GRC Engineer",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote Netherlands",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8419402",
-      "department": "Core Services",
-      "type": "",
-      "field": "IT & security",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 65850,
-        "max": 87800,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "postedAt": "2026-11-26T16:56:16.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8419399",
-      "title": "Senior Security GRC Engineer",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote France",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8419399",
-      "department": "Core Services",
-      "type": "",
-      "field": "IT & security",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 53250,
-        "max": 71000,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "postedAt": "2026-11-26T16:55:32.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8418098",
-      "title": "Senior Security GRC Engineer",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote Belgium",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8418098",
-      "department": "Core Services",
-      "type": "",
-      "field": "IT & security",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 55725,
-        "max": 74300,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "postedAt": "2026-11-26T16:54:09.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
       "id": "lever:360learning:cb099ce6-5b57-4d05-88d3-f34b853d3218",
       "title": "Trilingual Technical Writer (FR, UK, DE)",
       "company": "360Learning",
@@ -22878,29 +22826,6 @@
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
-      "id": "ashby:headway:9040d21a-0b46-4a21-b778-02a4e9610647",
-      "title": "Senior Operations Associate",
-      "company": "Headway",
-      "companyKey": "ashby:headway",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/headway/9040d21a-0b46-4a21-b778-02a4e9610647",
-      "department": "All Cost Centers",
-      "type": "Full-time",
-      "field": "Operations",
-      "level": "Senior & lead",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 76160,
-        "max": 112000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-25T21:25:17.542Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
       "id": "greenhouse:coinbase:8415597",
       "title": "Risk & Monitoring Analyst III",
       "company": "Coinbase",
@@ -23888,6 +23813,32 @@
       },
       "postedAt": "2026-11-25T15:51:20.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
+    },
+    {
+      "id": "ashby:ashby:80c20b00-c3c3-441b-95bd-56eb870e77fb",
+      "title": "Product Support Engineer - NAMER",
+      "company": "Ashby",
+      "companyKey": "ashby:ashby",
+      "location": "Remote - US; Remote - Canada",
+      "url": "https://jobs.ashbyhq.com/Ashby/80c20b00-c3c3-441b-95bd-56eb870e77fb",
+      "department": "Customer Success",
+      "type": "Full-time",
+      "field": "Customer success",
+      "level": "Mid level",
+      "regions": [
+        "US",
+        "Canada"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 75000,
+        "max": 140000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-11-25T15:47:39.074Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
     },
     {
       "id": "ashby:percona:6c60f016-5b7b-4014-9078-efa4cbf93e35",
@@ -24931,28 +24882,6 @@
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
-      "id": "greenhouse:fivetran:8209821003",
-      "title": "Director, Enterprise Sales Field Operations, Americas",
-      "company": "Fivetran",
-      "companyKey": "greenhouse:fivetran",
-      "location": "Remote, California, United States, AMER",
-      "url": "https://www.fivetran.com/careers/job?gh_jid=8209821003",
-      "department": "Strategy & Operations Department",
-      "type": "",
-      "field": "Sales",
-      "level": "Senior & lead",
-      "regions": [
-        "US",
-        "Canada",
-        "Latin America"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-24T22:27:31.000Z",
-      "firstSeen": "2026-12-07T23:08:48.903Z"
-    },
-    {
       "id": "greenhouse:smartsheet:8414683",
       "title": "Director, Global Customer Support (Remote Eligible - Costa Rica)",
       "company": "Smartsheet",
@@ -25446,47 +25375,6 @@
       "salary": null,
       "postedAt": "2026-11-24T20:21:43.000Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "lever:spotify:529a1618-32b9-4619-b727-ae28ddf0dc61",
-      "title": "Demand Generation & Campaign Operations Manager",
-      "company": "Spotify",
-      "companyKey": "lever:spotify",
-      "location": "Remote (London)",
-      "url": "https://jobs.lever.co/spotify/529a1618-32b9-4619-b727-ae28ddf0dc61",
-      "department": "Operations and Business Support",
-      "type": "Permanent",
-      "field": "Marketing",
-      "level": "Mid level",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-24T20:19:34.682Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "lever:spotify:419c2f72-1e1f-4832-a375-7d19fba8cd6a",
-      "title": "Demand Generation & Campaign Operations Manager",
-      "company": "Spotify",
-      "companyKey": "lever:spotify",
-      "location": "Remote (New York, NY)",
-      "url": "https://jobs.lever.co/spotify/419c2f72-1e1f-4832-a375-7d19fba8cd6a",
-      "department": "Product",
-      "type": "Permanent",
-      "field": "Marketing",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-24T20:14:39.857Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
       "id": "greenhouse:salesloft:8403492",
@@ -28171,24 +28059,6 @@
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
-      "id": "greenhouse:figure:8940597002",
-      "title": "Underwriter",
-      "company": "Figure",
-      "companyKey": "greenhouse:figure",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/figure/jobs/8940597002",
-      "department": "Customer Operations",
-      "type": "",
-      "field": "Finance",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-23T21:32:17.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
       "id": "ashby:rula:63921243-2642-4417-b9bf-9c8671cb038f",
       "title": "Senior Product Designer - Patient Matching",
       "company": "Rula Health",
@@ -29802,31 +29672,6 @@
       },
       "postedAt": "2026-11-23T16:55:06.572Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:clickhouse:d3f6fad4-f282-41dc-8e99-ee04fc4476d6",
-      "title": "Corporate Events Manager",
-      "company": "ClickHouse",
-      "companyKey": "ashby:clickhouse",
-      "location": "Remote (United States)",
-      "url": "https://jobs.ashbyhq.com/clickhouse/d3f6fad4-f282-41dc-8e99-ee04fc4476d6",
-      "department": "Marketing",
-      "type": "Full-time",
-      "field": "Marketing",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 120000,
-        "max": 180000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-23T16:52:32.604Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
       "id": "ashby:sardine:192008b1-8041-441c-9182-ef90e03531af",
@@ -31553,26 +31398,6 @@
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
-      "id": "greenhouse:ziprecruiter:8407422",
-      "title": "Director, Enterprise Product",
-      "company": "ZipRecruiter",
-      "companyKey": "greenhouse:ziprecruiter",
-      "location": "Santa Monica, CA/Remote",
-      "url": "https://job-boards.greenhouse.io/ziprecruiter/jobs/8407422",
-      "department": "610 Product",
-      "type": "",
-      "field": "People & HR",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-20T22:50:52.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
       "id": "ashby:prefect:943b33ab-ff38-42c6-aa5d-08e35cf98c7c",
       "title": "Senior Customer Success Manager",
       "company": "Prefect",
@@ -32284,26 +32109,6 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-11-20T20:19:21.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "lever:spotify:e86c76f2-b652-4953-919c-77e56e742f29",
-      "title": "Senior Engineering Manager - Agentic Products",
-      "company": "Spotify",
-      "companyKey": "lever:spotify",
-      "location": "Remote (New York, NY)",
-      "url": "https://jobs.lever.co/spotify/e86c76f2-b652-4953-919c-77e56e742f29",
-      "department": "Engineering",
-      "type": "Permanent",
-      "field": "Software",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-20T20:18:33.540Z",
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
@@ -33689,7 +33494,7 @@
     },
     {
       "id": "greenhouse:zuora:8397585",
-      "title": "Customer Solution Engineer, Zuora + Workday Financial Management (FINS)",
+      "title": "Customer Solutions Engineer, Zuora + Workday Financial Management (FINS)",
       "company": "Zuora",
       "companyKey": "greenhouse:zuora",
       "location": "Remote - United States",
@@ -33924,31 +33729,6 @@
         "period": "year"
       },
       "postedAt": "2026-11-20T05:19:25.426Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "ashby:instructure:beb0ac43-9366-485e-904e-6eebaf3a7d41",
-      "title": "Account Executive - Parchment - K12",
-      "company": "Instructure",
-      "companyKey": "ashby:instructure",
-      "location": "Remote (United States)",
-      "url": "https://jobs.ashbyhq.com/instructure/beb0ac43-9366-485e-904e-6eebaf3a7d41",
-      "department": "Sales & Marketing",
-      "type": "Full-time",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 73000,
-        "max": 92000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-20T05:02:53.033Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
@@ -40331,24 +40111,6 @@
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
-      "id": "greenhouse:mozilla:8394391",
-      "title": "Staff Compensation Analyst",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8394391",
-      "department": "People",
-      "type": "",
-      "field": "People & HR",
-      "level": "Senior & lead",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-18T17:26:58.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
       "id": "greenhouse:dropbox:8394046",
       "title": "Infrastructure Software Engineer, Orchestration",
       "company": "Dropbox",
@@ -40396,26 +40158,6 @@
         "period": "year"
       },
       "postedAt": "2026-11-18T17:13:52.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "lever:spotify:436046d9-6ac2-4d0f-92ee-a36d957cb566",
-      "title": "Associate Director, Music Policy, Spotify for Artists",
-      "company": "Spotify",
-      "companyKey": "lever:spotify",
-      "location": "Remote (New York, NY)",
-      "url": "https://jobs.lever.co/spotify/436046d9-6ac2-4d0f-92ee-a36d957cb566",
-      "department": "Content",
-      "type": "Permanent",
-      "field": "Operations",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-18T17:02:07.123Z",
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
@@ -41605,7 +41347,7 @@
     },
     {
       "id": "greenhouse:gomotive:8941487002",
-      "title": "Director, FP&A",
+      "title": "Director, Product Finance",
       "company": "Motive",
       "companyKey": "greenhouse:gomotive",
       "location": "United States - Remote",
@@ -44200,31 +43942,6 @@
         "period": "year"
       },
       "postedAt": "2026-11-17T02:26:05.596Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:discord:8761356002",
-      "title": "Engineering Manager, Machine Learning - Safety",
-      "company": "Discord",
-      "companyKey": "greenhouse:discord",
-      "location": "San Francisco Bay Area or Remote (U.S.)",
-      "url": "https://job-boards.greenhouse.io/discord/jobs/8761356002",
-      "department": "Developers",
-      "type": "",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 272000,
-        "max": 340000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-17T01:44:31.000Z",
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
@@ -49798,46 +49515,6 @@
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
-      "id": "greenhouse:affirm:8181185003",
-      "title": "Software Engineer I, Backend (Continuous Delivery)",
-      "company": "Affirm",
-      "companyKey": "greenhouse:affirm",
-      "location": "Remote Canada",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8181185003",
-      "department": "Infrastructure Platform Eng",
-      "type": "",
-      "field": "Software",
-      "level": "Entry level",
-      "regions": [
-        "Canada"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-12T23:15:57.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "greenhouse:affirm:8181183003",
-      "title": "Software Engineer I, Backend (Continuous Delivery)",
-      "company": "Affirm",
-      "companyKey": "greenhouse:affirm",
-      "location": "Remote US",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8181183003",
-      "department": "Infrastructure Platform Eng",
-      "type": "",
-      "field": "Software",
-      "level": "Entry level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-12T23:15:54.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
       "id": "greenhouse:modernhealth:8937054002",
       "title": "Don't see what you are looking for?",
       "company": "Modern Health",
@@ -50439,74 +50116,6 @@
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
-      "id": "greenhouse:mozilla:8384021",
-      "title": "Software Engineering Manager, Cloud Engineering",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote Canada",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8384021",
-      "department": "Infrastructure",
-      "type": "",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "Canada"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 165000,
-        "max": 220000,
-        "currency": "CAD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-12T19:52:56.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8369515",
-      "title": "Software Engineering Manager, Cloud Engineering",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8369515",
-      "department": "Infrastructure",
-      "type": "",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-12T19:52:54.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:mozilla:8372761",
-      "title": "Software Engineering Manager, Cloud Engineering",
-      "company": "Mozilla",
-      "companyKey": "greenhouse:mozilla",
-      "location": "Remote US",
-      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8372761",
-      "department": "Infrastructure",
-      "type": "",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 195000,
-        "max": 260000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-12T19:52:52.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
       "id": "greenhouse:twilio:8310632",
       "title": "Staff Product Designer",
       "company": "Twilio",
@@ -50632,31 +50241,6 @@
       "salary": null,
       "postedAt": "2026-11-12T19:16:00.755Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:ambiencehealthcare:a8c2094e-22b8-4224-b03a-0b92d597536b",
-      "title": "Senior Manager, Strategic Events",
-      "company": "Ambience Healthcare",
-      "companyKey": "ashby:ambiencehealthcare",
-      "location": "Remote - US",
-      "url": "https://jobs.ashbyhq.com/ambiencehealthcare/a8c2094e-22b8-4224-b03a-0b92d597536b",
-      "department": "Marketing",
-      "type": "Full-time",
-      "field": "Marketing",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 163800,
-        "max": 228000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-12T19:08:21.640Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
       "id": "lever:ro:3496fc7d-e543-41c1-bfae-cf32cf27d3be",
@@ -56183,7 +55767,7 @@
     },
     {
       "id": "greenhouse:muonspace:5291722007",
-      "title": "Talent Acquisition Manager",
+      "title": "Senior Talent Acquisition Manager",
       "company": "Muon Space",
       "companyKey": "greenhouse:muonspace",
       "location": "Remote",
@@ -56191,7 +55775,7 @@
       "department": "People",
       "type": "",
       "field": "People & HR",
-      "level": "Mid level",
+      "level": "Senior & lead",
       "regions": [],
       "green": true,
       "envTopics": [],
@@ -58127,6 +57711,26 @@
       },
       "postedAt": "2026-11-10T18:06:27.161Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
+    },
+    {
+      "id": "greenhouse:twilio:8370335",
+      "title": "Partner Program Manager",
+      "company": "Twilio",
+      "companyKey": "greenhouse:twilio",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8370335",
+      "department": "Partners",
+      "type": "",
+      "field": "Operations",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-10T18:04:04.000Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
     },
     {
       "id": "greenhouse:doximity:8311167",
@@ -61071,29 +60675,6 @@
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
-      "id": "ashby:kit:82215fb1-cba8-42cb-8da6-baa84b2bfe94",
-      "title": "Senior Deliverability and Compliance Specialist",
-      "company": "Kit (ConvertKit)",
-      "companyKey": "ashby:kit",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/kit/82215fb1-cba8-42cb-8da6-baa84b2bfe94",
-      "department": "Growth | Deliverability",
-      "type": "Full-time",
-      "field": "Legal",
-      "level": "Senior & lead",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 118000,
-        "max": 118000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-09T22:29:29.183Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
       "id": "ashby:cohere:dc881634-ca66-46e5-90ff-43ad83080de2",
       "title": "Adoption Specialist - Infrastructure & Agentic",
       "company": "Cohere",
@@ -63148,7 +62729,7 @@
     },
     {
       "id": "greenhouse:zuora:8302093",
-      "title": "Customer Solution Engineer - Quote to Cash",
+      "title": "Customer Solutions Engineer - Quote to Cash",
       "company": "Zuora",
       "companyKey": "greenhouse:zuora",
       "location": "Remote - United States",
@@ -63265,46 +62846,6 @@
         "period": "year"
       },
       "postedAt": "2026-11-09T06:58:43.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:gitlab:8829837002",
-      "title": "Senior Solutions Architect (Mumbai)",
-      "company": "GitLab",
-      "companyKey": "greenhouse:gitlab",
-      "location": "Remote, India",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8829837002",
-      "department": "SA",
-      "type": "",
-      "field": "Sales",
-      "level": "Senior & lead",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-09T05:45:45.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:gitlab:8887399002",
-      "title": "Strategic Account Executive - Singapore",
-      "company": "GitLab",
-      "companyKey": "greenhouse:gitlab",
-      "location": "Remote, Singapore",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8887399002",
-      "department": "APAC - Enterprise",
-      "type": "",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-09T04:23:58.000Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
@@ -64125,31 +63666,6 @@
       "firstSeen": "2026-12-08T00:33:10.395Z"
     },
     {
-      "id": "ashby:skynrg:c697fdc2-f995-4580-836d-731685b00ac8",
-      "title": "Offtake Manager",
-      "company": "SkyNRG",
-      "companyKey": "ashby:skynrg",
-      "location": "Remote (Bend, Oregon)",
-      "url": "https://jobs.ashbyhq.com/skynrg/c697fdc2-f995-4580-836d-731685b00ac8",
-      "department": "Wigeon",
-      "type": "Full-time",
-      "field": "Environmental science",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": {
-        "min": 140000,
-        "max": 192000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-10-26T14:27:42.963Z",
-      "firstSeen": "2026-12-08T00:33:10.395Z"
-    },
-    {
       "id": "bamboohr:wallbox:292",
       "title": "Senior Account Executive - Mid-West Region",
       "company": "Wallbox",
@@ -64636,24 +64152,6 @@
         "period": "hour"
       },
       "postedAt": "2026-10-15T20:55:42.010Z",
-      "firstSeen": "2026-12-08T00:33:10.395Z"
-    },
-    {
-      "id": "ashby:aclima:19555e6f-e091-40db-8b95-afce911116d7",
-      "title": "Vice President, Business Development",
-      "company": "Aclima",
-      "companyKey": "ashby:aclima",
-      "location": "Remote (San Francisco Bay Area)",
-      "url": "https://jobs.ashbyhq.com/aclima/19555e6f-e091-40db-8b95-afce911116d7",
-      "department": "Business Development",
-      "type": "Contract",
-      "field": "Sales",
-      "level": "Senior & lead",
-      "regions": [],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-10-15T17:47:53.392Z",
       "firstSeen": "2026-12-08T00:33:10.395Z"
     },
     {
