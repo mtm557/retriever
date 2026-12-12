@@ -6,7 +6,63 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 23:42:36 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:54:29 GMT</lastBuildDate>
+    <item>
+      <title>Regional Partner Manager, EMEA at Semgrep</title>
+      <link>https://jobs.ashbyhq.com/semgrep/0c8ac298-19a8-4579-9ebf-e6665b21eecb</link>
+      <guid isPermaLink="false">ashby:semgrep:0c8ac298-19a8-4579-9ebf-e6665b21eecb</guid>
+      <pubDate>Sat, 12 Dec 2026 03:10:44 GMT</pubDate>
+      <category>Sales</category>
+      <description>Semgrep · Remote (London Hub) · Sales</description>
+    </item>
+    <item>
+      <title>Senior Growth Recruiter at Muon Space</title>
+      <link>https://job-boards.greenhouse.io/muonspace/jobs/5325165007</link>
+      <guid isPermaLink="false">greenhouse:muonspace:5325165007</guid>
+      <pubDate>Sat, 12 Dec 2026 00:48:08 GMT</pubDate>
+      <category>People &amp; HR</category>
+      <description>Muon Space · Remote · People &amp; HR</description>
+    </item>
+    <item>
+      <title>Customs Associate at Flexport</title>
+      <link>https://job-boards.greenhouse.io/flexport/jobs/8477952</link>
+      <guid isPermaLink="false">greenhouse:flexport:8477952</guid>
+      <pubDate>Sat, 12 Dec 2026 00:47:09 GMT</pubDate>
+      <category>Operations</category>
+      <description>Flexport · U.S. Remote · Operations</description>
+    </item>
+    <item>
+      <title>Senior Technical Program Manager - Commercial Payloads at Muon Space</title>
+      <link>https://job-boards.greenhouse.io/muonspace/jobs/5325132007</link>
+      <guid isPermaLink="false">greenhouse:muonspace:5325132007</guid>
+      <pubDate>Sat, 12 Dec 2026 00:22:30 GMT</pubDate>
+      <category>Operations</category>
+      <description>Muon Space · Remote · Operations</description>
+    </item>
+    <item>
+      <title>Director, Editorial Content and Strategy at Astronomer</title>
+      <link>https://jobs.ashbyhq.com/astronomer/39113faa-9a91-46d5-902c-aff48864b220</link>
+      <guid isPermaLink="false">ashby:astronomer:39113faa-9a91-46d5-902c-aff48864b220</guid>
+      <pubDate>Sat, 12 Dec 2026 00:06:03 GMT</pubDate>
+      <category>Writing &amp; content</category>
+      <description>Astronomer · Remote (New York City) · Writing &amp; content</description>
+    </item>
+    <item>
+      <title>Senior Security Engineer II - AI at Aledade</title>
+      <link>https://jobs.lever.co/aledade/22a2f7ad-3ce5-4141-9d6a-4c21cbca1012</link>
+      <guid isPermaLink="false">lever:aledade:22a2f7ad-3ce5-4141-9d6a-4c21cbca1012</guid>
+      <pubDate>Fri, 11 Dec 2026 23:58:06 GMT</pubDate>
+      <category>IT &amp; security</category>
+      <description>Aledade · Remote (Washington DC) · IT &amp; security</description>
+    </item>
+    <item>
+      <title>Principal Product Manager at Pair Team</title>
+      <link>https://job-boards.greenhouse.io/pairteam/jobs/8984293002</link>
+      <guid isPermaLink="false">greenhouse:pairteam:8984293002</guid>
+      <pubDate>Fri, 11 Dec 2026 23:52:54 GMT</pubDate>
+      <category>Product</category>
+      <description>Pair Team · Remote (United States) · Product</description>
+    </item>
     <item>
       <title>Enterprise Customer Success Manager at ZipRecruiter</title>
       <link>https://job-boards.greenhouse.io/ziprecruiter/jobs/8477610</link>
@@ -1528,7 +1584,7 @@
       <description>Webflow · Remote (United States) · Software</description>
     </item>
     <item>
-      <title>Senior Security Engineer I - AI at Aledade</title>
+      <title>Senior Security Engineer I - CIAM at Aledade</title>
       <link>https://jobs.lever.co/aledade/cca8c3c9-97be-457f-9a8b-f790dda655aa</link>
       <guid isPermaLink="false">lever:aledade:cca8c3c9-97be-457f-9a8b-f790dda655aa</guid>
       <pubDate>Thu, 10 Dec 2026 21:29:40 GMT</pubDate>
@@ -5430,46 +5486,6 @@
       <pubDate>Sat, 05 Dec 2026 18:48:25 GMT</pubDate>
       <category>Product</category>
       <description>Maven Clinic · San Francisco, CA; Remote, US · Product</description>
-    </item>
-    <item>
-      <title>Outcome Executive at Gainsight</title>
-      <link>https://jobs.ashbyhq.com/gainsight/2b5e8768-cb7f-463d-ac44-73572d353008</link>
-      <guid isPermaLink="false">ashby:gainsight:2b5e8768-cb7f-463d-ac44-73572d353008</guid>
-      <pubDate>Sat, 05 Dec 2026 09:41:35 GMT</pubDate>
-      <category>Customer success</category>
-      <description>Gainsight · MEX - Remote · Customer success</description>
-    </item>
-    <item>
-      <title>Principal Product Manager - ClickStack at ClickHouse</title>
-      <link>https://jobs.ashbyhq.com/clickhouse/399ca6d5-9a30-40f7-ba58-7a712bb17831</link>
-      <guid isPermaLink="false">ashby:clickhouse:399ca6d5-9a30-40f7-ba58-7a712bb17831</guid>
-      <pubDate>Sat, 05 Dec 2026 01:48:38 GMT</pubDate>
-      <category>Product</category>
-      <description>ClickHouse · Remote (United States) · USD 190,000–265,000 per year · Product</description>
-    </item>
-    <item>
-      <title>Director, Capability Accelerator Growth &amp; Solutions at InStride</title>
-      <link>https://job-boards.greenhouse.io/instride/jobs/5316638007</link>
-      <guid isPermaLink="false">greenhouse:instride:5316638007</guid>
-      <pubDate>Sat, 05 Dec 2026 00:55:30 GMT</pubDate>
-      <category>Marketing</category>
-      <description>InStride · Remote · USD 135,000–150,000 per year · Marketing</description>
-    </item>
-    <item>
-      <title>Senior / Staff Product Designer at Linear</title>
-      <link>https://jobs.ashbyhq.com/linear/ba8a41d2-4198-481a-a7f4-e09c5364ff7f</link>
-      <guid isPermaLink="false">ashby:linear:ba8a41d2-4198-481a-a7f4-e09c5364ff7f</guid>
-      <pubDate>Sat, 05 Dec 2026 00:49:36 GMT</pubDate>
-      <category>Design</category>
-      <description>Linear · Remote (Europe) · Design</description>
-    </item>
-    <item>
-      <title>Brand designer at Watershed</title>
-      <link>https://jobs.ashbyhq.com/Watershed/90548e58-8a26-48c3-b7d1-ccf333d7ded3</link>
-      <guid isPermaLink="false">ashby:watershed:90548e58-8a26-48c3-b7d1-ccf333d7ded3</guid>
-      <pubDate>Fri, 04 Dec 2026 23:58:51 GMT</pubDate>
-      <category>Design</category>
-      <description>Watershed · Remote - US · USD 142,600–164,000 per year · Design</description>
     </item>
   </channel>
 </rss>
