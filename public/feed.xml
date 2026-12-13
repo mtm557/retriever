@@ -6,7 +6,79 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:54:29 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:00:14 GMT</lastBuildDate>
+    <item>
+      <title>Senior Account Executive - Public Sector (Federal Civilian) at Cohere</title>
+      <link>https://jobs.ashbyhq.com/cohere/6f4d4ffc-e72e-4bb6-beb9-ce8f20d1e3b2</link>
+      <guid isPermaLink="false">ashby:cohere:6f4d4ffc-e72e-4bb6-beb9-ce8f20d1e3b2</guid>
+      <pubDate>Sat, 12 Dec 2026 18:40:50 GMT</pubDate>
+      <category>Sales</category>
+      <description>Cohere · Remote (Montreal) · CAD 350,000–400,000 per year · Sales</description>
+    </item>
+    <item>
+      <title>Directeur(trice) de comptes principal(e) – Secteur public (Montréal et Est du Canada) / Senior Account Executive - Public Sector (Montreal &amp; Eastern Canada) at Cohere</title>
+      <link>https://jobs.ashbyhq.com/cohere/c6629143-1348-434e-9fb1-0c20b45f88e5</link>
+      <guid isPermaLink="false">ashby:cohere:c6629143-1348-434e-9fb1-0c20b45f88e5</guid>
+      <pubDate>Sat, 12 Dec 2026 18:40:46 GMT</pubDate>
+      <category>Sales</category>
+      <description>Cohere · Remote (Montreal) · CAD 350,000–400,000 per year · Sales</description>
+    </item>
+    <item>
+      <title>Senior Technical Program Manager, Onboarding, Growth &amp; Yield at Coinbase</title>
+      <link>https://www.coinbase.com/careers/positions/8477646?gh_jid=8477646</link>
+      <guid isPermaLink="false">greenhouse:coinbase:8477646</guid>
+      <pubDate>Sat, 12 Dec 2026 18:22:10 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Coinbase · Remote - USA · USD 148,835–175,100 per year · Marketing</description>
+    </item>
+    <item>
+      <title>Senior Technical Program Manager, CDP &amp; Coinbase for Agents at Coinbase</title>
+      <link>https://www.coinbase.com/careers/positions/8480111?gh_jid=8480111</link>
+      <guid isPermaLink="false">greenhouse:coinbase:8480111</guid>
+      <pubDate>Sat, 12 Dec 2026 18:22:08 GMT</pubDate>
+      <category>Operations</category>
+      <description>Coinbase · Remote - USA · USD 148,835–175,100 per year · Operations</description>
+    </item>
+    <item>
+      <title>Sales Engineer, Enterprise at Commure</title>
+      <link>https://jobs.ashbyhq.com/Commure/a48d6f50-093f-4008-abb3-3fe3626381d1</link>
+      <guid isPermaLink="false">ashby:commure:a48d6f50-093f-4008-abb3-3fe3626381d1</guid>
+      <pubDate>Sat, 12 Dec 2026 17:16:16 GMT</pubDate>
+      <category>Sales</category>
+      <description>Commure · Remote (United States) · Sales</description>
+    </item>
+    <item>
+      <title>Software Engineer (L2) at Twilio</title>
+      <link>https://job-boards.greenhouse.io/twilio/jobs/8476924</link>
+      <guid isPermaLink="false">greenhouse:twilio:8476924</guid>
+      <pubDate>Sat, 12 Dec 2026 15:43:56 GMT</pubDate>
+      <category>Software</category>
+      <description>Twilio · Remote - US · Software</description>
+    </item>
+    <item>
+      <title>Machine Learning Engineer L3 at Twilio</title>
+      <link>https://job-boards.greenhouse.io/twilio/jobs/8476926</link>
+      <guid isPermaLink="false">greenhouse:twilio:8476926</guid>
+      <pubDate>Sat, 12 Dec 2026 15:38:35 GMT</pubDate>
+      <category>Data</category>
+      <description>Twilio · Remote - US · Data</description>
+    </item>
+    <item>
+      <title>Machine Learning Engineer L2 at Twilio</title>
+      <link>https://job-boards.greenhouse.io/twilio/jobs/8476922</link>
+      <guid isPermaLink="false">greenhouse:twilio:8476922</guid>
+      <pubDate>Sat, 12 Dec 2026 15:27:33 GMT</pubDate>
+      <category>Data</category>
+      <description>Twilio · Remote - US · Data</description>
+    </item>
+    <item>
+      <title>Senior Account Executive - Public Sector (Federal Civilian) at Cohere</title>
+      <link>https://jobs.ashbyhq.com/cohere/6e49d40c-c789-40cf-9032-9a9db986feeb</link>
+      <guid isPermaLink="false">ashby:cohere:6e49d40c-c789-40cf-9032-9a9db986feeb</guid>
+      <pubDate>Sat, 12 Dec 2026 15:03:18 GMT</pubDate>
+      <category>Sales</category>
+      <description>Cohere · Remote (Ottawa) · CAD 350,000–400,000 per year · Sales</description>
+    </item>
     <item>
       <title>Regional Partner Manager, EMEA at Semgrep</title>
       <link>https://jobs.ashbyhq.com/semgrep/0c8ac298-19a8-4579-9ebf-e6665b21eecb</link>
@@ -1558,6 +1630,14 @@
       <pubDate>Thu, 10 Dec 2026 21:50:15 GMT</pubDate>
       <category>Healthcare</category>
       <description>Workit Health · Remote - United States · USD 200 per hour · Healthcare</description>
+    </item>
+    <item>
+      <title>Software Engineer (L3) at Twilio</title>
+      <link>https://job-boards.greenhouse.io/twilio/jobs/8470849</link>
+      <guid isPermaLink="false">greenhouse:twilio:8470849</guid>
+      <pubDate>Thu, 10 Dec 2026 21:45:26 GMT</pubDate>
+      <category>Software</category>
+      <description>Twilio · Remote - US · Software</description>
     </item>
     <item>
       <title>Territory Sales Manager - Crossroads at Pivot Bio</title>
@@ -5462,30 +5542,6 @@
       <pubDate>Sun, 06 Dec 2026 17:27:28 GMT</pubDate>
       <category>Finance</category>
       <description>Loadsmart · Philippines / Remote · Finance</description>
-    </item>
-    <item>
-      <title>Sr. Clinical Operations Manager at Rula Health</title>
-      <link>https://jobs.ashbyhq.com/rula/f5fc1c0e-25d6-43bd-90ac-cfea88420138</link>
-      <guid isPermaLink="false">ashby:rula:f5fc1c0e-25d6-43bd-90ac-cfea88420138</guid>
-      <pubDate>Sun, 06 Dec 2026 05:40:23 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>Rula Health · Remote - United States · USD 147,000–170,573 per year · Healthcare</description>
-    </item>
-    <item>
-      <title>BSA Compliance Manager - Affirm Bank at Affirm</title>
-      <link>https://job-boards.greenhouse.io/affirm/jobs/8219408003</link>
-      <guid isPermaLink="false">greenhouse:affirm:8219408003</guid>
-      <pubDate>Sat, 05 Dec 2026 20:14:25 GMT</pubDate>
-      <category>Legal</category>
-      <description>Affirm · Remote US · Legal</description>
-    </item>
-    <item>
-      <title>Senior Product Manager at Maven Clinic</title>
-      <link>https://job-boards.greenhouse.io/mavenclinic/jobs/8973344002</link>
-      <guid isPermaLink="false">greenhouse:mavenclinic:8973344002</guid>
-      <pubDate>Sat, 05 Dec 2026 18:48:25 GMT</pubDate>
-      <category>Product</category>
-      <description>Maven Clinic · San Francisco, CA; Remote, US · Product</description>
     </item>
   </channel>
 </rss>
