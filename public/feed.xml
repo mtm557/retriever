@@ -6,7 +6,15 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 06:00:14 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:54:05 GMT</lastBuildDate>
+    <item>
+      <title>Regional Sales Director - Commercial, New York at ClickHouse</title>
+      <link>https://jobs.ashbyhq.com/clickhouse/30c57f31-f787-40b6-9677-771c0a9ff3e6</link>
+      <guid isPermaLink="false">ashby:clickhouse:30c57f31-f787-40b6-9677-771c0a9ff3e6</guid>
+      <pubDate>Sun, 13 Dec 2026 16:40:09 GMT</pubDate>
+      <category>Sales</category>
+      <description>ClickHouse · Remote (New York) · USD 290,000–330,000 per year · Sales</description>
+    </item>
     <item>
       <title>Senior Account Executive - Public Sector (Federal Civilian) at Cohere</title>
       <link>https://jobs.ashbyhq.com/cohere/6f4d4ffc-e72e-4bb6-beb9-ce8f20d1e3b2</link>
@@ -5526,22 +5534,6 @@
       <pubDate>Mon, 07 Dec 2026 04:15:15 GMT</pubDate>
       <category>Software</category>
       <description>GitLab · Remote, Australia · Software</description>
-    </item>
-    <item>
-      <title>Associate Event Specialist at Gorgias</title>
-      <link>https://jobs.ashbyhq.com/gorgias/8d40eb5d-aff1-43e2-afe3-dab6118b6bdd</link>
-      <guid isPermaLink="false">ashby:gorgias:8d40eb5d-aff1-43e2-afe3-dab6118b6bdd</guid>
-      <pubDate>Sun, 06 Dec 2026 18:35:00 GMT</pubDate>
-      <category>Marketing</category>
-      <description>Gorgias · Remote (London) · GBP 50,720–56,059 per year · Marketing</description>
-    </item>
-    <item>
-      <title>Financial Operations: Invoicing Specialist I at Loadsmart</title>
-      <link>https://jobs.lever.co/loadsmart/ba724cbb-4bfc-4675-9b23-f7b49619e148</link>
-      <guid isPermaLink="false">lever:loadsmart:ba724cbb-4bfc-4675-9b23-f7b49619e148</guid>
-      <pubDate>Sun, 06 Dec 2026 17:27:28 GMT</pubDate>
-      <category>Finance</category>
-      <description>Loadsmart · Philippines / Remote · Finance</description>
     </item>
   </channel>
 </rss>
