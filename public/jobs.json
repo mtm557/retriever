@@ -1,11 +1,309 @@
 {
-  "generatedAt": "2026-12-18T01:31:00.779Z",
+  "generatedAt": "2026-12-18T08:27:05.500Z",
   "sample": false,
   "companyCount": 508,
   "failedCompanies": [
     "DriveWealth"
   ],
   "jobs": [
+    {
+      "id": "lever:360learning:5c7a51d0-4935-4d18-9d4a-ecb456fc9a14",
+      "title": "Support Agent (DACH)",
+      "company": "360Learning",
+      "companyKey": "lever:360learning",
+      "location": "Remote (Barcelona)",
+      "url": "https://jobs.lever.co/360learning/5c7a51d0-4935-4d18-9d4a-ecb456fc9a14",
+      "department": "Customer Success",
+      "type": "Full Time",
+      "field": "Customer success",
+      "level": "Mid level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T08:22:45.237Z",
+      "firstSeen": "2026-12-18T08:27:05.500Z"
+    },
+    {
+      "id": "lever:arable:98a7669c-092d-4e45-bfed-b074e153c24c",
+      "title": "Customer Success Manager – Nebraska",
+      "company": "Arable",
+      "companyKey": "lever:arable",
+      "location": "Remote (Nebraska)",
+      "url": "https://jobs.lever.co/arable/98a7669c-092d-4e45-bfed-b074e153c24c",
+      "department": "Commercial",
+      "type": "Full time",
+      "field": "Customer success",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T07:49:38.151Z",
+      "firstSeen": "2026-12-18T08:27:05.500Z"
+    },
+    {
+      "id": "greenhouse:planetlabs:8497191",
+      "title": "Program Manager, Germany D&I",
+      "company": "Planet Labs",
+      "companyKey": "greenhouse:planetlabs",
+      "location": "Germany, Remote",
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8497191",
+      "department": "Program Management (ProServ)",
+      "type": "",
+      "field": "Operations",
+      "level": "Mid level",
+      "regions": [
+        "Europe"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": {
+        "min": 64890,
+        "max": 81090,
+        "currency": "EUR",
+        "period": "year"
+      },
+      "postedAt": "2026-12-18T06:38:42.000Z",
+      "firstSeen": "2026-12-18T08:27:05.500Z"
+    },
+    {
+      "id": "lever:wpromote:5bf275e8-72ff-450a-b6db-ed34431ed663",
+      "title": "Associate Director, Performance Creative",
+      "company": "Wpromote",
+      "companyKey": "lever:wpromote",
+      "location": "Remote, United States",
+      "url": "https://jobs.lever.co/wpromote/5bf275e8-72ff-450a-b6db-ed34431ed663",
+      "department": "Creative",
+      "type": "Full Time",
+      "field": "Marketing",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T05:58:25.150Z",
+      "firstSeen": "2026-12-18T08:27:05.500Z"
+    },
+    {
+      "id": "greenhouse:consensys:8500138",
+      "title": "Visual and Motion Designer",
+      "company": "Consensys (MetaMask)",
+      "companyKey": "greenhouse:consensys",
+      "location": "UNITED STATES - Remote, EMEA - Remote, CANADA - Remote, LATAM - Remote",
+      "url": "https://job-boards.greenhouse.io/consensys/jobs/8500138",
+      "department": "Marketing",
+      "type": "",
+      "field": "Design",
+      "level": "Mid level",
+      "regions": [
+        "US",
+        "Canada",
+        "UK",
+        "Europe",
+        "Latin America"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 114000,
+        "max": 149000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-18T05:26:23.000Z",
+      "firstSeen": "2026-12-18T08:27:05.500Z"
+    },
+    {
+      "id": "greenhouse:gomotive:8973848002",
+      "title": "Salesforce Developer",
+      "company": "Motive",
+      "companyKey": "greenhouse:gomotive",
+      "location": "India - Remote",
+      "url": "https://job-boards.greenhouse.io/gomotive/jobs/8973848002",
+      "department": "Enterprise Systems",
+      "type": "",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T05:23:30.000Z",
+      "firstSeen": "2026-12-18T08:27:05.500Z"
+    },
+    {
+      "id": "lever:aledade:f3aa4e62-b4bf-45bd-afde-ae379534eed9",
+      "title": "Manager, Practice Health (Remote)",
+      "company": "Aledade",
+      "companyKey": "lever:aledade",
+      "location": "Remote, United States",
+      "url": "https://jobs.lever.co/aledade/f3aa4e62-b4bf-45bd-afde-ae379534eed9",
+      "department": "Business Operations",
+      "type": "Full Time",
+      "field": "Healthcare",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 115000,
+        "max": 150000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-18T05:02:09.386Z",
+      "firstSeen": "2026-12-18T08:27:05.500Z"
+    },
+    {
+      "id": "greenhouse:gomotive:8975955002",
+      "title": "Security Engineer (Product Security)",
+      "company": "Motive",
+      "companyKey": "greenhouse:gomotive",
+      "location": "India - Remote",
+      "url": "https://job-boards.greenhouse.io/gomotive/jobs/8975955002",
+      "department": "Security",
+      "type": "",
+      "field": "IT & security",
+      "level": "Mid level",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T04:10:33.000Z",
+      "firstSeen": "2026-12-18T08:27:05.500Z"
+    },
+    {
+      "id": "ashby:headway:ac192a12-8362-4a0b-bdc0-d4001476b7b0",
+      "title": "Manager/Senior Manager, Product Finance",
+      "company": "Headway",
+      "companyKey": "ashby:headway",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/headway/ac192a12-8362-4a0b-bdc0-d4001476b7b0",
+      "department": "All Cost Centers",
+      "type": "Full-time",
+      "field": "Finance",
+      "level": "Senior & lead",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 152000,
+        "max": 225000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-18T03:52:56.822Z",
+      "firstSeen": "2026-12-18T08:27:05.500Z"
+    },
+    {
+      "id": "ashby:headway:a6071a97-4a7d-4094-93ea-7b2f86a6a067",
+      "title": "Manager/Senior Manager, Corporate Finance & Strategy",
+      "company": "Headway",
+      "companyKey": "ashby:headway",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/headway/a6071a97-4a7d-4094-93ea-7b2f86a6a067",
+      "department": "All Cost Centers",
+      "type": "Full-time",
+      "field": "Finance",
+      "level": "Senior & lead",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 152000,
+        "max": 225000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-18T03:41:47.272Z",
+      "firstSeen": "2026-12-04T06:41:38.925Z"
+    },
+    {
+      "id": "ashby:cohere:35d85b09-5ba2-4855-87b0-eb195e2b6f91",
+      "title": "Software Engineer, Product Infrastructure — Performance and Scalability",
+      "company": "Cohere",
+      "companyKey": "ashby:cohere",
+      "location": "Remote (Canada)",
+      "url": "https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91",
+      "department": "Engineering & Infra",
+      "type": "Full-time",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "Canada"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 280000,
+        "max": 415000,
+        "currency": "CAD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-18T02:22:52.632Z",
+      "firstSeen": "2026-12-16T03:48:01.261Z"
+    },
+    {
+      "id": "ashby:cohere:c0643e5b-41e0-468d-bec9-62f93eae841c",
+      "title": "Software Engineer, Product Infrastructure — Reliability & Observability",
+      "company": "Cohere",
+      "companyKey": "ashby:cohere",
+      "location": "Remote (Toronto)",
+      "url": "https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c",
+      "department": "Engineering & Infra",
+      "type": "Full-time",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "Canada"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 280000,
+        "max": 415000,
+        "currency": "CAD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-18T02:19:10.407Z",
+      "firstSeen": "2026-12-16T03:48:01.261Z"
+    },
+    {
+      "id": "ashby:cohere:4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
+      "title": "Software Engineer, Product Infrastructure — Cloud Platform",
+      "company": "Cohere",
+      "companyKey": "ashby:cohere",
+      "location": "Remote (Canada)",
+      "url": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
+      "department": "Engineering & Infra",
+      "type": "Full-time",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "Canada"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 280000,
+        "max": 415000,
+        "currency": "CAD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-18T02:17:27.822Z",
+      "firstSeen": "2026-12-17T03:19:03.194Z"
+    },
     {
       "id": "greenhouse:chainguard:4728582006",
       "title": "Enterprise Sales Engineer - Central",
@@ -557,24 +855,6 @@
       },
       "postedAt": "2026-12-17T22:23:09.310Z",
       "firstSeen": "2026-12-16T03:48:01.261Z"
-    },
-    {
-      "id": "ashby:posthog:1874d678-a9de-4912-a866-9fe42dbecbe3",
-      "title": "Controller",
-      "company": "PostHog",
-      "companyKey": "ashby:posthog",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/PostHog/1874d678-a9de-4912-a866-9fe42dbecbe3",
-      "department": "Finance",
-      "type": "Full-time",
-      "field": "Finance",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-17T22:15:26.490Z",
-      "firstSeen": "2026-12-18T01:31:00.779Z"
     },
     {
       "id": "ashby:wellth:d24796b2-3b00-474e-a20f-ce6a4d7d1eeb",
@@ -3592,31 +3872,6 @@
       "firstSeen": "2026-12-17T03:19:03.194Z"
     },
     {
-      "id": "ashby:cohere:4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
-      "title": "Forward Deployed Engineer - Product Infra",
-      "company": "Cohere",
-      "companyKey": "ashby:cohere",
-      "location": "Remote (Canada)",
-      "url": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
-      "department": "Engineering & Infra",
-      "type": "Full-time",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "Canada"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 280000,
-        "max": 415000,
-        "currency": "CAD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-16T23:59:34.231Z",
-      "firstSeen": "2026-12-17T03:19:03.194Z"
-    },
-    {
       "id": "greenhouse:coinbase:8314303",
       "title": "Staff Software Engineer, Native Mobile (iOS/Android)",
       "company": "Coinbase",
@@ -6157,31 +6412,6 @@
       "firstSeen": "2026-12-16T03:48:01.261Z"
     },
     {
-      "id": "ashby:cohere:35d85b09-5ba2-4855-87b0-eb195e2b6f91",
-      "title": "Forward Deployed Engineer - Product Infra - Performance",
-      "company": "Cohere",
-      "companyKey": "ashby:cohere",
-      "location": "Remote (Canada)",
-      "url": "https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91",
-      "department": "Engineering & Infra",
-      "type": "Full-time",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "Canada"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 280000,
-        "max": 415000,
-        "currency": "CAD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-15T23:44:17.883Z",
-      "firstSeen": "2026-12-16T03:48:01.261Z"
-    },
-    {
       "id": "greenhouse:mozilla:8490057",
       "title": "Senior Software Engineer, DOM LWS",
       "company": "Mozilla",
@@ -6537,31 +6767,6 @@
       "salary": null,
       "postedAt": "2026-12-15T22:27:27.424Z",
       "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "ashby:cohere:c0643e5b-41e0-468d-bec9-62f93eae841c",
-      "title": "Forward Deployed Engineer - Product Infra - Reliability",
-      "company": "Cohere",
-      "companyKey": "ashby:cohere",
-      "location": "Remote (Toronto)",
-      "url": "https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c",
-      "department": "Engineering & Infra",
-      "type": "Full-time",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "Canada"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 280000,
-        "max": 415000,
-        "currency": "CAD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-15T22:26:06.466Z",
-      "firstSeen": "2026-12-16T03:48:01.261Z"
     },
     {
       "id": "greenhouse:elationhealth:8486608",
@@ -14960,7 +15165,7 @@
     },
     {
       "id": "greenhouse:databricks:8741936002",
-      "title": "Manager/Senior Manager, Forward Deployed Engineering",
+      "title": "Senior Manager, FDE (Forward Deployed Engineering)",
       "company": "Databricks",
       "companyKey": "greenhouse:databricks",
       "location": "Remote - India",
@@ -20415,32 +20620,6 @@
       "firstSeen": "2026-12-11T05:57:57.069Z"
     },
     {
-      "id": "ashby:ashby:e2658f41-bf91-4e0c-90b3-652ddb7dda50",
-      "title": "Director of Knowledge Management - NAMER",
-      "company": "Ashby",
-      "companyKey": "ashby:ashby",
-      "location": "Remote - US; Remote - Canada",
-      "url": "https://jobs.ashbyhq.com/Ashby/e2658f41-bf91-4e0c-90b3-652ddb7dda50",
-      "department": "Customer Success",
-      "type": "Full-time",
-      "field": "Customer success",
-      "level": "Senior & lead",
-      "regions": [
-        "US",
-        "Canada"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 160000,
-        "max": 218000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-10T17:17:17.980Z",
-      "firstSeen": "2026-12-11T05:57:57.069Z"
-    },
-    {
       "id": "ashby:vanta:22975e54-0b39-4fda-8a29-94269ef485b0",
       "title": "Senior Content Producer",
       "company": "Vanta",
@@ -24680,31 +24859,6 @@
       "firstSeen": "2026-12-09T06:49:07.249Z"
     },
     {
-      "id": "ashby:ashby:ab716e84-25c6-4031-a958-30979dfcbb57",
-      "title": "Technical Support Engineer - APAC",
-      "company": "Ashby",
-      "companyKey": "ashby:ashby",
-      "location": "Remote (Australia)",
-      "url": "https://jobs.ashbyhq.com/Ashby/ab716e84-25c6-4031-a958-30979dfcbb57",
-      "department": "Customer Success",
-      "type": "Full-time",
-      "field": "Customer success",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 11950000,
-        "max": 13750000,
-        "currency": "JPY",
-        "period": "year"
-      },
-      "postedAt": "2026-12-08T23:25:13.592Z",
-      "firstSeen": "2026-12-09T06:49:07.249Z"
-    },
-    {
       "id": "greenhouse:prenuvo:4761028005",
       "title": "Strategic Partnerships Director",
       "company": "Prenuvo",
@@ -26780,6 +26934,56 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-12-08T02:15:38.000Z",
+      "firstSeen": "2026-12-08T08:17:54.837Z"
+    },
+    {
+      "id": "greenhouse:dropbox:8417464",
+      "title": "Director of Product Design",
+      "company": "Dropbox",
+      "companyKey": "greenhouse:dropbox",
+      "location": "Remote - Canada: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8417464?gh_jid=8417464",
+      "department": "Design Portfolio (Sub Team)",
+      "type": "",
+      "field": "Design",
+      "level": "Senior & lead",
+      "regions": [
+        "Canada"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 216800,
+        "max": 293300,
+        "currency": "CAD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-08T01:32:22.000Z",
+      "firstSeen": "2026-12-08T08:17:54.837Z"
+    },
+    {
+      "id": "greenhouse:dropbox:8417461",
+      "title": "Director of Product Design",
+      "company": "Dropbox",
+      "companyKey": "greenhouse:dropbox",
+      "location": "Remote - US: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8417461?gh_jid=8417461",
+      "department": "Design Portfolio (Sub Team)",
+      "type": "",
+      "field": "Design",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 235600,
+        "max": 318800,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-08T01:32:20.000Z",
       "firstSeen": "2026-12-08T08:17:54.837Z"
     },
     {
@@ -31630,14 +31834,14 @@
     },
     {
       "id": "ashby:thumbtack:63d0b486-84f8-480a-9763-07b8e4b4d992",
-      "title": "Sales Success Senior Specialist (B2B)",
+      "title": "Lead Pro Success Specialist, Pro Tools",
       "company": "Thumbtack",
       "companyKey": "ashby:thumbtack",
       "location": "Remote, Philippines",
       "url": "https://jobs.ashbyhq.com/thumbtack/63d0b486-84f8-480a-9763-07b8e4b4d992",
       "department": "Success",
       "type": "Full-time",
-      "field": "Sales",
+      "field": "Operations",
       "level": "Senior & lead",
       "regions": [
         "Asia-Pacific"
@@ -34713,6 +34917,56 @@
         "period": "year"
       },
       "postedAt": "2026-12-03T00:45:26.000Z",
+      "firstSeen": "2026-12-07T23:44:53.400Z"
+    },
+    {
+      "id": "greenhouse:dropbox:8417457",
+      "title": "Research Operations Lead",
+      "company": "Dropbox",
+      "companyKey": "greenhouse:dropbox",
+      "location": "Remote - Canada: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8417457?gh_jid=8417457",
+      "department": "Design Operations (Sub Team)",
+      "type": "",
+      "field": "Operations",
+      "level": "Senior & lead",
+      "regions": [
+        "Canada"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 128400,
+        "max": 173700,
+        "currency": "CAD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-03T00:36:43.000Z",
+      "firstSeen": "2026-12-07T23:44:53.400Z"
+    },
+    {
+      "id": "greenhouse:dropbox:8417456",
+      "title": "Research Operations Lead",
+      "company": "Dropbox",
+      "companyKey": "greenhouse:dropbox",
+      "location": "Remote - US: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8417456?gh_jid=8417456",
+      "department": "Design Operations (Sub Team)",
+      "type": "",
+      "field": "Operations",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 143800,
+        "max": 194600,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-03T00:36:40.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
@@ -37979,7 +38233,7 @@
     },
     {
       "id": "greenhouse:dropbox:8412492",
-      "title": "Product Marketing Manager, Tigris Agent Cloud",
+      "title": "Staff Product Marketing Manager, Dropbox Agent Cloud",
       "company": "Dropbox",
       "companyKey": "greenhouse:dropbox",
       "location": "Remote - US: Select locations",
@@ -37987,7 +38241,7 @@
       "department": "Core PMM (Sub Team)",
       "type": "",
       "field": "Marketing",
-      "level": "Mid level",
+      "level": "Senior & lead",
       "regions": [
         "US"
       ],
@@ -38004,7 +38258,7 @@
     },
     {
       "id": "greenhouse:dropbox:8412493",
-      "title": "Product Marketing Manager, Tigris Agent Cloud",
+      "title": "Staff Product Marketing Manager, Dropbox Agent Cloud",
       "company": "Dropbox",
       "companyKey": "greenhouse:dropbox",
       "location": "Remote - Canada: Select locations",
@@ -38012,7 +38266,7 @@
       "department": "Core PMM (Sub Team)",
       "type": "",
       "field": "Marketing",
-      "level": "Mid level",
+      "level": "Senior & lead",
       "regions": [
         "Canada"
       ],
@@ -57779,26 +58033,6 @@
         "period": "year"
       },
       "postedAt": "2026-11-18T19:09:06.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:prizepicks:8208519003",
-      "title": "Senior Site Reliability Engineer (SRE)",
-      "company": "Prizepicks",
-      "companyKey": "greenhouse:prizepicks",
-      "location": "Atlanta, GA preferred, Remote",
-      "url": "https://prizepicks.com/position?gh_jid=8208519003",
-      "department": "Engineering",
-      "type": "",
-      "field": "Software",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-18T19:00:56.000Z",
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
