@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:27:05.500Z",
+  "generatedAt": "2026-12-18T15:50:15.716Z",
   "sample": false,
   "companyCount": 508,
   "failedCompanies": [
@@ -7,17 +7,672 @@
   ],
   "jobs": [
     {
+      "id": "greenhouse:talkspace:6232210004",
+      "title": "Senior Software Engineer",
+      "company": "Talkspace",
+      "companyKey": "greenhouse:talkspace",
+      "location": "New York, NY (Remote)",
+      "url": "https://www.talkspace.com/careers/job?gh_jid=6232210004",
+      "department": "Technology",
+      "type": "",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T15:39:16.000Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "greenhouse:okta:8499496",
+      "title": "Senior Solutions Engineer, Auth0 (TOLA or Bay Area - Sourcing)",
+      "company": "Okta",
+      "companyKey": "greenhouse:okta",
+      "location": "Arkansas Remote; Louisiana Remote; Oklahoma Remote; Texas Remote; US Remote West Coast",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8499496",
+      "department": "Sales Eng",
+      "type": "",
+      "field": "Sales",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 204000,
+        "max": 280500,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-18T15:11:19.000Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "greenhouse:reddit:8500842",
+      "title": "Trust & Safety Policy - Senior User Rights Policy Senior Specialist (IE)",
+      "company": "Reddit",
+      "companyKey": "greenhouse:reddit",
+      "location": "Remote - Ireland",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8500842",
+      "department": "Legal",
+      "type": "",
+      "field": "Operations",
+      "level": "Senior & lead",
+      "regions": [
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T15:07:54.000Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "ashby:1password:357485ed-da2e-4bd9-8ee4-1fa199e7ab87",
+      "title": "Executive Assistant (Marketing)",
+      "company": "1Password",
+      "companyKey": "ashby:1password",
+      "location": "Remote (United States | Canada)",
+      "url": "https://jobs.ashbyhq.com/1password/357485ed-da2e-4bd9-8ee4-1fa199e7ab87",
+      "department": "Marketing",
+      "type": "Full-time",
+      "field": "Operations",
+      "level": "Mid level",
+      "regions": [
+        "US",
+        "Canada"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T14:58:27.626Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "ashby:cohere:2dc422bb-6759-4867-afb6-dc074af9ae58",
+      "title": "Senior Accountant",
+      "company": "Cohere",
+      "companyKey": "ashby:cohere",
+      "location": "Remote (San Francisco)",
+      "url": "https://jobs.ashbyhq.com/cohere/2dc422bb-6759-4867-afb6-dc074af9ae58",
+      "department": "Business Operations",
+      "type": "Full-time",
+      "field": "Finance",
+      "level": "Senior & lead",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 150000,
+        "max": 195000,
+        "currency": "CAD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-18T14:58:17.427Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "ashby:n8n:12e7fd49-28e6-4156-b485-abcb14aca6ca",
+      "title": "Enterprise Account Executive US East (Remote US East)",
+      "company": "n8n",
+      "companyKey": "ashby:n8n",
+      "location": "Remote (New York, United States)",
+      "url": "https://jobs.ashbyhq.com/n8n/12e7fd49-28e6-4156-b485-abcb14aca6ca",
+      "department": "Sales",
+      "type": "Full-time",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T14:40:41.810Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "ashby:snyk:fe7d948c-b95c-451e-b4b8-7ebd201a3f04",
+      "title": "Senior Technical Success Manager",
+      "company": "Snyk",
+      "companyKey": "ashby:snyk",
+      "location": "Germany - Remote",
+      "url": "https://jobs.ashbyhq.com/Snyk/fe7d948c-b95c-451e-b4b8-7ebd201a3f04",
+      "department": "GTM",
+      "type": "Full-time",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 97000,
+        "max": 121000,
+        "currency": "EUR",
+        "period": "year"
+      },
+      "postedAt": "2026-12-18T14:35:54.948Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "lever:arcadia:70551dd3-4409-4710-a298-7ec0f91a7b06",
+      "title": "Senior Director of Data Engineering",
+      "company": "Arcadia",
+      "companyKey": "lever:arcadia",
+      "location": "Remote (USA)",
+      "url": "https://jobs.lever.co/arcadia/70551dd3-4409-4710-a298-7ec0f91a7b06",
+      "department": "R&D",
+      "type": "Full-time",
+      "field": "Data",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 200000,
+        "max": 240000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-18T14:35:29.399Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "ashby:elevenlabs:e4e0450f-d139-4f8e-b210-2f326a680d90",
+      "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+      "company": "ElevenLabs",
+      "companyKey": "ashby:elevenlabs",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90",
+      "department": "Engineering & Product",
+      "type": "Full-time",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T14:30:58.551Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "ashby:elevenlabs:ce3d5a59-fb8c-482b-bc3f-60e44576c5e0",
+      "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+      "company": "ElevenLabs",
+      "companyKey": "ashby:elevenlabs",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0",
+      "department": "Engineering & Product",
+      "type": "Full-time",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T14:30:21.279Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "greenhouse:monzo:8500417",
+      "title": "Lead Financial Crime Analyst, Transaction Monitoring (12-month Fixed Term Contract)",
+      "company": "Monzo",
+      "companyKey": "greenhouse:monzo",
+      "location": "Cardiff, London or Remote (UK)",
+      "url": "https://job-boards.greenhouse.io/monzo/jobs/8500417",
+      "department": "Fincrime",
+      "type": "",
+      "field": "Finance",
+      "level": "Senior & lead",
+      "regions": [
+        "UK",
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T14:27:41.000Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "ashby:instructure:e264e369-a56e-4718-a5b5-ff86555230a6",
+      "title": "Social Studies Assessment Item Writer/Editor (CONTRACT)",
+      "company": "Instructure",
+      "companyKey": "ashby:instructure",
+      "location": "Remote (United States)",
+      "url": "https://jobs.ashbyhq.com/instructure/e264e369-a56e-4718-a5b5-ff86555230a6",
+      "department": "Research & Development",
+      "type": "Contract",
+      "field": "Writing & content",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T14:14:38.416Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "greenhouse:gitlab:8980011002",
+      "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+      "company": "GitLab",
+      "companyKey": "greenhouse:gitlab",
+      "location": "Remote, Canada; Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8980011002",
+      "department": "AI Engineering",
+      "type": "",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "US",
+        "Canada"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 152800,
+        "max": 259200,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-18T14:14:33.000Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "ashby:instructure:1bea37e6-87f3-439b-bea9-2af1611d4ce1",
+      "title": "ELA Assessment Item Writer/Editor (CONTRACT)",
+      "company": "Instructure",
+      "companyKey": "ashby:instructure",
+      "location": "Remote (United States)",
+      "url": "https://jobs.ashbyhq.com/instructure/1bea37e6-87f3-439b-bea9-2af1611d4ce1",
+      "department": "Research & Development",
+      "type": "Contract",
+      "field": "Writing & content",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T14:14:30.598Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "greenhouse:huntress:8232147003",
+      "title": "Principal Threat Intel Incident Commander",
+      "company": "Huntress",
+      "companyKey": "greenhouse:huntress",
+      "location": "Remote Ireland",
+      "url": "https://job-boards.greenhouse.io/huntress/jobs/8232147003",
+      "department": "Adversary Tactics",
+      "type": "",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T14:02:56.000Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "greenhouse:greenhouse:8477461",
+      "title": "Event Production Manager",
+      "company": "Greenhouse",
+      "companyKey": "greenhouse:greenhouse",
+      "location": "Anywhere in the United States",
+      "url": "https://job-boards.greenhouse.io/greenhouse/jobs/8477461?gh_jid=8477461",
+      "department": "Brand & Creative",
+      "type": "",
+      "field": "Marketing",
+      "level": "Mid level",
+      "regions": [
+        "Worldwide"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T13:57:04.000Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "ashby:owkin:03293fcf-a811-42b1-8312-5710163939de",
+      "title": "Senior Forward Deployed Engineer",
+      "company": "Owkin",
+      "companyKey": "ashby:owkin",
+      "location": "Remote (Paris)",
+      "url": "https://jobs.ashbyhq.com/owkin/03293fcf-a811-42b1-8312-5710163939de",
+      "department": "R&TECH",
+      "type": "Full-time",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T13:44:49.603Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "greenhouse:canonical:8456286",
+      "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
+      "company": "Canonical",
+      "companyKey": "greenhouse:canonical",
+      "location": "Remote (Home based - Worldwide)",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/8456286",
+      "department": "Engineering Fast Track",
+      "type": "",
+      "field": "Software",
+      "level": "Entry level",
+      "regions": [
+        "Worldwide"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T13:07:35.000Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "greenhouse:brandwatch:5084321101",
+      "title": "Sales Business Analyst",
+      "company": "Brandwatch",
+      "companyKey": "greenhouse:brandwatch",
+      "location": "Remote - Bulgaria; Remote - Hungary",
+      "url": "https://job-boards.eu.greenhouse.io/brandwatch/jobs/5084321101",
+      "department": "205 - Sales Operations",
+      "type": "",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T12:25:12.000Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "greenhouse:gitlab:8973357002",
+      "title": "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
+      "company": "GitLab",
+      "companyKey": "greenhouse:gitlab",
+      "location": "Remote, Canada; Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
+      "department": "AI Engineering",
+      "type": "",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "US",
+        "Canada"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 115200,
+        "max": 194400,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-18T12:09:16.000Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "greenhouse:grafanalabs:6300025004",
+      "title": "Enterprise Account Executive, Acquisition | Remote | Italy",
+      "company": "Grafana Labs",
+      "companyKey": "greenhouse:grafanalabs",
+      "location": "Italy (Remote)",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6300025004",
+      "department": "Sales (EMEA)",
+      "type": "",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T11:36:40.000Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "ashby:lemonade:9f4dc00b-8148-4af3-b69c-31c3fc0bca48",
+      "title": "Agency Partner Manager-Texas Region",
+      "company": "Lemonade",
+      "companyKey": "ashby:lemonade",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/Lemonade/9f4dc00b-8148-4af3-b69c-31c3fc0bca48",
+      "department": "Business Development",
+      "type": "Full-time",
+      "field": "Sales",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T11:29:05.765Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "greenhouse:grafanalabs:6298184004",
+      "title": "Deal Manager, Commercialization & Pricing | United States | Remote",
+      "company": "Grafana Labs",
+      "companyKey": "greenhouse:grafanalabs",
+      "location": "United States (Remote)",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6298184004",
+      "department": "Finance",
+      "type": "",
+      "field": "Finance",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T11:25:51.000Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "greenhouse:grafanalabs:6298409004",
+      "title": "Deal Manager, Commercialization & Pricing | Canada | Remote",
+      "company": "Grafana Labs",
+      "companyKey": "greenhouse:grafanalabs",
+      "location": "Canada (Remote)",
+      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6298409004",
+      "department": "Finance",
+      "type": "",
+      "field": "Finance",
+      "level": "Mid level",
+      "regions": [
+        "Canada"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T11:25:49.000Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "ashby:clickup:a8385e78-0d0f-45d7-94ec-b6ee4ed408d1",
+      "title": "Enterprise Account Executive - DACH",
+      "company": "ClickUp",
+      "companyKey": "ashby:clickup",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/clickup/a8385e78-0d0f-45d7-94ec-b6ee4ed408d1",
+      "department": "Sales",
+      "type": "Full-time",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T11:22:05.531Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "greenhouse:fivetran:8236649003",
+      "title": "International Accounting Manager",
+      "company": "Fivetran",
+      "companyKey": "greenhouse:fivetran",
+      "location": "Remote, Ireland, EMEA",
+      "url": "https://www.fivetran.com/careers/job?gh_jid=8236649003",
+      "department": "Finance Department",
+      "type": "",
+      "field": "Finance",
+      "level": "Mid level",
+      "regions": [
+        "Worldwide"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 92952,
+        "max": 116189.5,
+        "currency": "EUR",
+        "period": "year"
+      },
+      "postedAt": "2026-12-18T11:12:50.000Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "ashby:n8n:2e1ac6e2-90f7-4cb7-84b1-676465e76c79",
+      "title": "Partner Enablement Manager (Remote EMEA)",
+      "company": "n8n",
+      "companyKey": "ashby:n8n",
+      "location": "Remote (Germany)",
+      "url": "https://jobs.ashbyhq.com/n8n/2e1ac6e2-90f7-4cb7-84b1-676465e76c79",
+      "department": "Operations",
+      "type": "Full-time",
+      "field": "Operations",
+      "level": "Senior & lead",
+      "regions": [
+        "UK",
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T10:41:46.544Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "greenhouse:five9:6298423004",
+      "title": "Enterprise Sales Director",
+      "company": "Five9",
+      "companyKey": "greenhouse:five9",
+      "location": "Mexico (Remote)",
+      "url": "https://www.five9.com/about/careers/job-detail?gh_jid=6298423004",
+      "department": "Enterprise Sales",
+      "type": "",
+      "field": "Sales",
+      "level": "Senior & lead",
+      "regions": [
+        "Latin America"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T10:21:17.000Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "greenhouse:planetlabs:8499195",
+      "title": "Sales Development Representative",
+      "company": "Planet Labs",
+      "companyKey": "greenhouse:planetlabs",
+      "location": "Brazil, Remote",
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8499195",
+      "department": "Sales Development and Inside Sales",
+      "type": "",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "Latin America"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": {
+        "min": 125529,
+        "max": 162278,
+        "currency": "BRL",
+        "period": "year"
+      },
+      "postedAt": "2026-12-18T09:55:47.000Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "ashby:elevenlabs:945abd50-09e6-4adb-b59b-0f0d17b9d507",
+      "title": "Product Marketing - Agents",
+      "company": "ElevenLabs",
+      "companyKey": "ashby:elevenlabs",
+      "location": "Remote (United States)",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/945abd50-09e6-4adb-b59b-0f0d17b9d507",
+      "department": "Growth",
+      "type": "Full-time",
+      "field": "Marketing",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T08:31:40.189Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
+      "id": "lever:omnisend:452e1092-cb4c-4798-bba8-79e76b7e1fb1",
+      "title": "Onboarding Manager (South America)",
+      "company": "Omnisend",
+      "companyKey": "lever:omnisend",
+      "location": "Remote (South America)",
+      "url": "https://jobs.lever.co/omnisend/452e1092-cb4c-4798-bba8-79e76b7e1fb1",
+      "department": "Customer Experience",
+      "type": "Full time",
+      "field": "Customer success",
+      "level": "Mid level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-18T08:30:57.247Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
+    },
+    {
       "id": "lever:360learning:5c7a51d0-4935-4d18-9d4a-ecb456fc9a14",
       "title": "Support Agent (DACH)",
       "company": "360Learning",
       "companyKey": "lever:360learning",
-      "location": "Remote (Barcelona)",
+      "location": "Spain, Remote",
       "url": "https://jobs.lever.co/360learning/5c7a51d0-4935-4d18-9d4a-ecb456fc9a14",
       "department": "Customer Success",
       "type": "Full Time",
       "field": "Customer success",
       "level": "Mid level",
-      "regions": [],
+      "regions": [
+        "Europe"
+      ],
       "green": false,
       "envTopics": [],
       "salary": null,
@@ -439,6 +1094,31 @@
       },
       "postedAt": "2026-12-18T00:04:03.000Z",
       "firstSeen": "2026-12-18T01:31:00.779Z"
+    },
+    {
+      "id": "bamboohr:y2y:42",
+      "title": "Director, Landscape Protection",
+      "company": "Yellowstone to Yukon",
+      "companyKey": "bamboohr:y2y",
+      "location": "Remote (Canada)",
+      "url": "https://y2y.bamboohr.com/careers/42",
+      "department": "Protect",
+      "type": "Full-Time",
+      "field": "Environmental science",
+      "level": "Senior & lead",
+      "regions": [
+        "Canada"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": {
+        "min": 100000,
+        "max": 120000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-18T00:00:00.000Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
     },
     {
       "id": "greenhouse:chainguard:4736445006",
@@ -1136,7 +1816,7 @@
     },
     {
       "id": "ashby:headway:39709441-cf76-4c98-b43b-7249b29abf09",
-      "title": "Customer Care System",
+      "title": "CX Systems Manager",
       "company": "Headway",
       "companyKey": "ashby:headway",
       "location": "Remote",
@@ -1548,26 +2228,6 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-12-17T19:33:29.000Z",
-      "firstSeen": "2026-12-17T21:22:43.255Z"
-    },
-    {
-      "id": "lever:voltus:dcaa0951-708a-496f-a97c-8bee7a326b73",
-      "title": "Test",
-      "company": "Voltus",
-      "companyKey": "lever:voltus",
-      "location": "Remote (Alberta)",
-      "url": "https://jobs.lever.co/voltus/dcaa0951-708a-496f-a97c-8bee7a326b73",
-      "department": "Marketing & Sales Operations",
-      "type": "",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "Canada"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-17T19:16:59.950Z",
       "firstSeen": "2026-12-17T21:22:43.255Z"
     },
     {
@@ -2380,7 +3040,7 @@
     },
     {
       "id": "greenhouse:grafanalabs:6298260004",
-      "title": "Senior Observability Architect | Germany | Remote",
+      "title": "Senior Observability Architect | Netherlands | Remote",
       "company": "Grafana Labs",
       "companyKey": "greenhouse:grafanalabs",
       "location": "Netherlands (Remote)",
@@ -2986,7 +3646,7 @@
     },
     {
       "id": "greenhouse:gitlab:8976624002",
-      "title": "Engineering Manager, Architecture Engineering",
+      "title": "Engineering Manager, GitLab Ecosystem",
       "company": "GitLab",
       "companyKey": "greenhouse:gitlab",
       "location": "Remote, United Kingdom",
@@ -3642,6 +4302,27 @@
       "salary": null,
       "postedAt": "2026-12-17T11:19:16.408Z",
       "firstSeen": "2026-12-15T07:45:27.434Z"
+    },
+    {
+      "id": "greenhouse:twilio:8494639",
+      "title": "Strategic Account Executive",
+      "company": "Twilio",
+      "companyKey": "greenhouse:twilio",
+      "location": "Remote - United Kingdom",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8494639",
+      "department": "Sales",
+      "type": "",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "UK",
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-17T10:58:14.000Z",
+      "firstSeen": "2026-12-17T11:03:02.441Z"
     },
     {
       "id": "greenhouse:datadog:8415483",
@@ -4978,26 +5659,6 @@
       "firstSeen": "2026-12-16T23:07:01.281Z"
     },
     {
-      "id": "greenhouse:gitlab:8989026002",
-      "title": "Site Reliability Engineer, Infrastructure Platforms — (Intermediate to Staff)",
-      "company": "GitLab",
-      "companyKey": "greenhouse:gitlab",
-      "location": "Remote, Poland",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8989026002",
-      "department": "Platforms Engineering",
-      "type": "",
-      "field": "Software",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-16T17:16:27.000Z",
-      "firstSeen": "2026-12-16T23:07:01.281Z"
-    },
-    {
       "id": "ashby:checkly:f44267d7-ffd4-43c6-9603-dc052a19ab66",
       "title": "Senior Sales Engineer (DevTools & AI Reliability, remote, US East Coast)",
       "company": "Checkly",
@@ -5984,27 +6645,6 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-12-16T09:11:55.000Z",
-      "firstSeen": "2026-12-16T15:28:22.317Z"
-    },
-    {
-      "id": "ashby:iceye:c1fff2d2-baab-497e-b84e-6cef8483a1b6",
-      "title": "Program Manager",
-      "company": "ICEYE",
-      "companyKey": "ashby:iceye",
-      "location": "Remote (UK)",
-      "url": "https://jobs.ashbyhq.com/iceye/c1fff2d2-baab-497e-b84e-6cef8483a1b6",
-      "department": "Data",
-      "type": "Full-time",
-      "field": "Operations",
-      "level": "Mid level",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-16T07:33:14.703Z",
       "firstSeen": "2026-12-16T15:28:22.317Z"
     },
     {
@@ -12364,26 +13004,6 @@
       "firstSeen": "2026-12-15T07:45:27.434Z"
     },
     {
-      "id": "lever:charitywater:09edea56-9a24-4169-85f6-2db852360346",
-      "title": "Special Projects Manager (Remote, Temp)",
-      "company": "charity: water",
-      "companyKey": "lever:charitywater",
-      "location": "Remote (United States)",
-      "url": "https://jobs.lever.co/charitywater/09edea56-9a24-4169-85f6-2db852360346",
-      "department": "Revenue",
-      "type": "Full-time Temp",
-      "field": "Environmental science",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-14T17:33:33.388Z",
-      "firstSeen": "2026-12-15T07:45:27.434Z"
-    },
-    {
       "id": "greenhouse:circleci:8980088002",
       "title": "Engineering Manager, Execution",
       "company": "CircleCI",
@@ -15095,26 +15715,6 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-12-14T14:21:54.118Z",
-      "firstSeen": "2026-12-15T07:45:27.434Z"
-    },
-    {
-      "id": "greenhouse:anaplan:8675367002",
-      "title": "Senior Solution Consultant",
-      "company": "Anaplan",
-      "companyKey": "greenhouse:anaplan",
-      "location": "Remote-Germany, Remote",
-      "url": "https://job-boards.greenhouse.io/anaplan/jobs/8675367002",
-      "department": "Pre-Sales",
-      "type": "",
-      "field": "Sales",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-14T14:15:36.000Z",
       "firstSeen": "2026-12-15T07:45:27.434Z"
     },
     {
@@ -24038,27 +24638,6 @@
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
-      "id": "greenhouse:monzo:8468562",
-      "title": "Change Partner",
-      "company": "Monzo",
-      "companyKey": "greenhouse:monzo",
-      "location": "Cardiff, London or Remote (UK)",
-      "url": "https://job-boards.greenhouse.io/monzo/jobs/8468562",
-      "department": "Customer Operations",
-      "type": "",
-      "field": "Operations",
-      "level": "Senior & lead",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-09T14:20:03.000Z",
-      "firstSeen": "2026-12-11T23:42:36.899Z"
-    },
-    {
       "id": "ashby:n8n:bb2f3e76-e521-47df-a953-89247f1b8a36",
       "title": "Sales Leader, Large Enterprise (US Central)",
       "company": "n8n",
@@ -29500,26 +30079,6 @@
       "firstSeen": "2026-12-09T22:33:09.014Z"
     },
     {
-      "id": "greenhouse:gitlab:8973337002",
-      "title": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
-      "company": "GitLab",
-      "companyKey": "greenhouse:gitlab",
-      "location": "Remote, Canada",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973337002",
-      "department": "Platforms Engineering",
-      "type": "",
-      "field": "Software",
-      "level": "Senior & lead",
-      "regions": [
-        "Canada"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-04T22:23:46.000Z",
-      "firstSeen": "2026-12-04T23:57:26.690Z"
-    },
-    {
       "id": "greenhouse:mavenclinic:8973329002",
       "title": "Senior Engineering Manager, Infrastructure",
       "company": "Maven Clinic",
@@ -30013,6 +30572,24 @@
       "salary": null,
       "postedAt": "2026-12-04T20:01:43.000Z",
       "firstSeen": "2026-12-08T01:09:04.679Z"
+    },
+    {
+      "id": "ashby:airwallex:421eb65e-4da0-4d2f-ac80-4b1688871ae6",
+      "title": "Strategy & Operations Manager, People & Talent",
+      "company": "Airwallex",
+      "companyKey": "ashby:airwallex",
+      "location": "ES - Remote",
+      "url": "https://jobs.ashbyhq.com/airwallex/421eb65e-4da0-4d2f-ac80-4b1688871ae6",
+      "department": "People & Talent",
+      "type": "Full-time",
+      "field": "People & HR",
+      "level": "Mid level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-04T20:00:10.048Z",
+      "firstSeen": "2026-12-18T15:50:15.716Z"
     },
     {
       "id": "greenhouse:asana:8418174",
@@ -31089,26 +31666,6 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-12-04T15:43:22.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "greenhouse:affirm:8221722003",
-      "title": "Customer Advocacy Associate II",
-      "company": "Affirm",
-      "companyKey": "greenhouse:affirm",
-      "location": "Remote US",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8221722003",
-      "department": "Customer Ops Servicing",
-      "type": "",
-      "field": "Operations",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-04T15:22:17.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
@@ -35107,31 +35664,6 @@
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
-      "id": "ashby:zapier:b942f43e-6684-47f5-8caf-36af4cbfa7e8",
-      "title": "Sr. Backend Engineer",
-      "company": "Zapier",
-      "companyKey": "ashby:zapier",
-      "location": "Remote (India)",
-      "url": "https://jobs.ashbyhq.com/zapier/b942f43e-6684-47f5-8caf-36af4cbfa7e8",
-      "department": "Engineering",
-      "type": "Full-time",
-      "field": "Software",
-      "level": "Senior & lead",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 6410100,
-        "max": 9615100,
-        "currency": "INR",
-        "period": "year"
-      },
-      "postedAt": "2026-12-02T23:11:51.863Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
       "id": "ashby:instructure:1740b4ee-832e-4054-8cb1-2d848204ba22",
       "title": "Sr. Regional Director",
       "company": "Instructure",
@@ -36225,31 +36757,6 @@
       "salary": null,
       "postedAt": "2026-12-02T20:09:40.000Z",
       "firstSeen": "2026-12-08T00:33:10.395Z"
-    },
-    {
-      "id": "greenhouse:datadog:8434351",
-      "title": "Manager, Accounts Payable",
-      "company": "Datadog",
-      "companyKey": "greenhouse:datadog",
-      "location": "Colorado, USA, Remote; Massachusetts, USA, Remote",
-      "url": "https://careers.datadoghq.com/detail/8434351/?gh_jid=8434351",
-      "department": "Finance",
-      "type": "",
-      "field": "Finance",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 94000,
-        "max": 125000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-02T20:08:50.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
       "id": "greenhouse:cadencehealth:4733475006",
@@ -40577,31 +41084,6 @@
       },
       "postedAt": "2026-11-30T23:12:54.000Z",
       "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "lever:pigment:3490358b-f973-467c-a929-ea1189e56ef9",
-      "title": "Event Marketing Coordinator",
-      "company": "Pigment",
-      "companyKey": "lever:pigment",
-      "location": "Remote (United States)",
-      "url": "https://jobs.lever.co/pigment/3490358b-f973-467c-a929-ea1189e56ef9",
-      "department": "Business",
-      "type": "Full Time",
-      "field": "Marketing",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 90000,
-        "max": 105000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-30T23:12:08.168Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
       "id": "lever:15five:efe2feb2-4d8d-4ad5-bc01-5a0c3ab526be",
@@ -47210,28 +47692,6 @@
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
-      "id": "greenhouse:alpaca:6268865004",
-      "title": "Head of Multimodal Clearing, US",
-      "company": "Alpaca",
-      "companyKey": "greenhouse:alpaca",
-      "location": "Remote - Americas",
-      "url": "https://job-boards.greenhouse.io/alpaca/jobs/6268865004",
-      "department": "Crypto",
-      "type": "",
-      "field": "Finance",
-      "level": "Senior & lead",
-      "regions": [
-        "US",
-        "Canada",
-        "Latin America"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-24T12:48:02.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
       "id": "ashby:sardine:2524d206-42cb-4202-8d85-59e47c72d704",
       "title": "Software Engineer - Backend",
       "company": "Sardine",
@@ -52330,32 +52790,6 @@
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
-      "id": "greenhouse:fivetran:8209310003",
-      "title": "Business Development Rep, Enterprise, DACH",
-      "company": "Fivetran",
-      "companyKey": "greenhouse:fivetran",
-      "location": "Remote, Germany, EMEA",
-      "url": "https://www.fivetran.com/careers/job?gh_jid=8209310003",
-      "department": "Sales/Business Development Team",
-      "type": "",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 51999,
-        "max": 62401.5,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "postedAt": "2026-11-20T16:35:27.000Z",
-      "firstSeen": "2026-12-07T23:08:48.903Z"
-    },
-    {
       "id": "greenhouse:bitwarden:8208623003",
       "title": "Senior Database Engineer",
       "company": "Bitwarden",
@@ -52694,67 +53128,6 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-11-20T13:53:36.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:grafanalabs:6267141004",
-      "title": "Engineering Manager - Grafana Infrastructure | UK | Remote",
-      "company": "Grafana Labs",
-      "companyKey": "greenhouse:grafanalabs",
-      "location": "United Kingdom (Remote)",
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6267141004",
-      "department": "R&D: Platform",
-      "type": "",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-20T13:53:18.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:grafanalabs:6267147004",
-      "title": "Engineering Manager - Grafana Infrastructure | Spain | Remote",
-      "company": "Grafana Labs",
-      "companyKey": "greenhouse:grafanalabs",
-      "location": "Spain (Remote)",
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6267147004",
-      "department": "R&D: Platform",
-      "type": "",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-20T13:53:16.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:grafanalabs:6267148004",
-      "title": "Engineering Manager - Grafana Infrastructure | Ireland | Remote",
-      "company": "Grafana Labs",
-      "companyKey": "greenhouse:grafanalabs",
-      "location": "Republic of Ireland (Remote)",
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6267148004",
-      "department": "R&D: Platform",
-      "type": "",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-20T13:53:14.000Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
@@ -55300,8 +55673,8 @@
       "green": false,
       "envTopics": [],
       "salary": {
-        "min": 110000,
-        "max": 135000,
+        "min": 100000,
+        "max": 120000,
         "currency": "USD",
         "period": "year"
       },
@@ -55956,26 +56329,6 @@
         "period": "year"
       },
       "postedAt": "2026-11-19T13:48:30.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:sproutsocial:8400299",
-      "title": "GTM AI Engineer",
-      "company": "Sprout Social",
-      "companyKey": "greenhouse:sproutsocial",
-      "location": "Remote US",
-      "url": "https://sproutsocial.com/careers/open-positions/8400299/?gh_jid=8400299",
-      "department": "Sales ",
-      "type": "",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-19T13:20:41.000Z",
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
@@ -58036,6 +58389,26 @@
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
+      "id": "greenhouse:prizepicks:8208519003",
+      "title": "Senior Site Reliability Engineer (SRE)",
+      "company": "Prizepicks",
+      "companyKey": "greenhouse:prizepicks",
+      "location": "Atlanta, GA preferred, Remote",
+      "url": "https://prizepicks.com/position?gh_jid=8208519003",
+      "department": "Engineering",
+      "type": "",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-11-18T19:00:56.000Z",
+      "firstSeen": "2026-12-08T01:09:04.679Z"
+    },
+    {
       "id": "greenhouse:grafanalabs:6265447004",
       "title": "Senior Product Partnership Manager | United States | Remote",
       "company": "Grafana Labs",
@@ -58985,392 +59358,6 @@
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
-      "id": "greenhouse:grafanalabs:6261289004",
-      "title": "Staff Field Engineer | US | Remote",
-      "company": "Grafana Labs",
-      "companyKey": "greenhouse:grafanalabs",
-      "location": "United States (Remote)",
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6261289004",
-      "department": "Solutions Engineering (North & South America)",
-      "type": "",
-      "field": "Software",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-18T15:42:51.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:harvey:c440afde-e272-4580-99c5-d11cc4b720cc",
-      "title": "GTM Technology Product Owner - Quote to Cash",
-      "company": "Harvey",
-      "companyKey": "ashby:harvey",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/harvey/c440afde-e272-4580-99c5-d11cc4b720cc",
-      "department": "IT",
-      "type": "Full-time",
-      "field": "Product",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 164000,
-        "max": 225500,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-18T15:25:02.582Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "ashby:creatoriq:7575c9bc-e125-4f5c-9ee7-7640c1889b35",
-      "title": "Instructional Designer, Customer Education & Enablement (Manila)",
-      "company": "CreatorIQ",
-      "companyKey": "ashby:creatoriq",
-      "location": "Remote (Manila)",
-      "url": "https://jobs.ashbyhq.com/creatoriq/7575c9bc-e125-4f5c-9ee7-7640c1889b35",
-      "department": "Customer Experience",
-      "type": "Full-time",
-      "field": "Education",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 1619000,
-        "max": 1981000,
-        "currency": "PHP",
-        "period": "year"
-      },
-      "postedAt": "2026-11-18T15:15:11.886Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:stripe:7917880",
-      "title": "Technical Solutions Engineer",
-      "company": "Stripe",
-      "companyKey": "greenhouse:stripe",
-      "location": "Remote - US",
-      "url": "https://stripe.com/jobs/search?gh_jid=7917880",
-      "department": "4150 Technical Support",
-      "type": "",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-18T14:31:48.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:databricks:8870726002",
-      "title": "Enterprise Hunter Account Executive, FSI/ DIB",
-      "company": "Databricks",
-      "companyKey": "greenhouse:databricks",
-      "location": "Remote - Washington D.C.",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8870726002",
-      "department": "Public Sector Sales",
-      "type": "",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 272000,
-        "max": 374000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-18T14:29:45.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "ashby:clickhouse:2fdde21b-48de-419f-96e6-b0016c7133e1",
-      "title": "Senior Software Engineer - Cloud Infrastructure - (Canada Remote)",
-      "company": "ClickHouse",
-      "companyKey": "ashby:clickhouse",
-      "location": "Remote (Canada)",
-      "url": "https://jobs.ashbyhq.com/clickhouse/2fdde21b-48de-419f-96e6-b0016c7133e1",
-      "department": "Engineering",
-      "type": "Full-time",
-      "field": "Software",
-      "level": "Senior & lead",
-      "regions": [
-        "Canada"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 150000,
-        "max": 230000,
-        "currency": "CAD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-18T14:22:30.414Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "greenhouse:underdog:4755714005",
-      "title": "VIP Host",
-      "company": "Underdog",
-      "companyKey": "greenhouse:underdog",
-      "location": "United States/Remote",
-      "url": "https://job-boards.greenhouse.io/underdog/jobs/4755714005",
-      "department": "VIP",
-      "type": "",
-      "field": "Finance",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-18T14:15:31.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:affirm:8199288003",
-      "title": "Manager, Software Engineering",
-      "company": "Affirm",
-      "companyKey": "greenhouse:affirm",
-      "location": "Remote UK",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8199288003",
-      "department": "Financial Platforms - Engineering",
-      "type": "",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-18T13:46:04.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "greenhouse:gympass:8925736002",
-      "title": "Mid-level Backend Software Engineer | Professional Services",
-      "company": "Wellhub",
-      "companyKey": "greenhouse:gympass",
-      "location": "Brazil (Remote)",
-      "url": "https://job-boards.greenhouse.io/gympass/jobs/8925736002",
-      "department": "Global Sales and Operations",
-      "type": "",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "Latin America"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-18T12:38:27.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "ashby:clickhouse:cd764fbe-9455-4d9c-84ee-837b63c1d32d",
-      "title": "Senior Software Engineer - Go SDK - Language Clients",
-      "company": "ClickHouse",
-      "companyKey": "ashby:clickhouse",
-      "location": "Remote (New York)",
-      "url": "https://jobs.ashbyhq.com/clickhouse/cd764fbe-9455-4d9c-84ee-837b63c1d32d",
-      "department": "Engineering",
-      "type": "Full-time",
-      "field": "Software",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 147000,
-        "max": 238000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-18T12:08:06.456Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "ashby:clickhouse:8b1abfc9-0df7-4c7d-ad69-761850304df5",
-      "title": "Senior Software Engineer - Go SDK - Language Clients",
-      "company": "ClickHouse",
-      "companyKey": "ashby:clickhouse",
-      "location": "Remote (Canada)",
-      "url": "https://jobs.ashbyhq.com/clickhouse/8b1abfc9-0df7-4c7d-ad69-761850304df5",
-      "department": "Engineering",
-      "type": "Full-time",
-      "field": "Software",
-      "level": "Senior & lead",
-      "regions": [
-        "Canada"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-18T12:08:00.289Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "ashby:clickhouse:5bf525ff-b7dc-4c28-a521-8999bb190d8c",
-      "title": "Senior Software Engineer - Go SDK - Language Clients",
-      "company": "ClickHouse",
-      "companyKey": "ashby:clickhouse",
-      "location": "Remote (Germany)",
-      "url": "https://jobs.ashbyhq.com/clickhouse/5bf525ff-b7dc-4c28-a521-8999bb190d8c",
-      "department": "Engineering",
-      "type": "Full-time",
-      "field": "Software",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-18T12:07:46.159Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "greenhouse:affirm:8201566003",
-      "title": "Software Engineer II, Backend",
-      "company": "Affirm",
-      "companyKey": "greenhouse:affirm",
-      "location": "Remote UK",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8201566003",
-      "department": "Engineering",
-      "type": "",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-18T12:02:58.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "greenhouse:affirm:8197317003",
-      "title": "Software Engineer II, Backend",
-      "company": "Affirm",
-      "companyKey": "greenhouse:affirm",
-      "location": "Remote Spain",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8197317003",
-      "department": "Engineering",
-      "type": "",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-18T12:02:56.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "greenhouse:affirm:8197315003",
-      "title": "Software Engineer II, Backend",
-      "company": "Affirm",
-      "companyKey": "greenhouse:affirm",
-      "location": "Remote Poland",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8197315003",
-      "department": "Engineering",
-      "type": "",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-18T12:02:54.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "ashby:certifyos:0c3664f1-ff46-44e7-a73d-132c9c9ea784",
-      "title": "Operations Manager",
-      "company": "CertifyOS",
-      "companyKey": "ashby:certifyos",
-      "location": "Remote (Bengaluru, India)",
-      "url": "https://jobs.ashbyhq.com/certifyos/0c3664f1-ff46-44e7-a73d-132c9c9ea784",
-      "department": "Operations",
-      "type": "Full-time",
-      "field": "Operations",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-18T11:09:58.740Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "ashby:n8n:01e97911-afbc-4d4b-bdc7-ea6cd5e51662",
-      "title": "Sales Leader, Large Enterprise (ROR)",
-      "company": "n8n",
-      "companyKey": "ashby:n8n",
-      "location": "Remote (United Kingdom)",
-      "url": "https://jobs.ashbyhq.com/n8n/01e97911-afbc-4d4b-bdc7-ea6cd5e51662",
-      "department": "Sales",
-      "type": "Full-time",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-18T09:32:18.195Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:canonical:6448580",
-      "title": "Engineering Manager - Developer Tools (Starcraft)",
-      "company": "Canonical",
-      "companyKey": "greenhouse:canonical",
-      "location": "Remote (Home Based - Americas)",
-      "url": "https://job-boards.greenhouse.io/canonical/jobs/6448580",
-      "department": "Charm Engineering",
-      "type": "",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "US",
-        "Canada",
-        "Latin America"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-18T08:34:49.000Z",
-      "firstSeen": "2026-12-07T23:08:48.903Z"
-    },
-    {
       "id": "greenhouse:climatecabinet:5299216007",
       "title": "Product Engineer, Data Products & UX - Contract",
       "company": "Climate Cabinet",
@@ -59914,24 +59901,6 @@
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
-      "id": "greenhouse:koboldmetals:4751249005",
-      "title": "Science Media Producer",
-      "company": "KoBold Metals",
-      "companyKey": "greenhouse:koboldmetals",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/koboldmetals/jobs/4751249005",
-      "department": "Corporate Communications",
-      "type": "",
-      "field": "Marketing",
-      "level": "Mid level",
-      "regions": [],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-05T18:04:50.000Z",
-      "firstSeen": "2026-12-07T23:08:48.903Z"
-    },
-    {
       "id": "ashby:prelude:e9e3ecc8-b9b3-4d0a-85ea-82124603e184",
       "title": "Compliance Support Engineer - Freelance",
       "company": "Prelude Ventures",
@@ -60091,26 +60060,6 @@
       "salary": null,
       "postedAt": "2026-11-03T19:11:03.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "greenhouse:planetlabs:8324519",
-      "title": "Customer Success Manager, Defence & Intelligence",
-      "company": "Planet Labs",
-      "companyKey": "greenhouse:planetlabs",
-      "location": "Singapore, remote",
-      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8324519",
-      "department": "Customer Success Management",
-      "type": "",
-      "field": "Customer success",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-03T10:21:00.000Z",
-      "firstSeen": "2026-12-07T23:08:48.903Z"
     },
     {
       "id": "greenhouse:planetlabs:8289835",
@@ -60692,29 +60641,6 @@
       "salary": null,
       "postedAt": "2026-10-19T15:58:02.000Z",
       "firstSeen": "2026-12-08T00:33:10.395Z"
-    },
-    {
-      "id": "lever:sierraclub:cc553b58-f40e-4064-bd15-361bc277d5cd",
-      "title": "Senior Campaign Advisor",
-      "company": "Sierra Club",
-      "companyKey": "lever:sierraclub",
-      "location": "Remote",
-      "url": "https://jobs.lever.co/sierraclub/cc553b58-f40e-4064-bd15-361bc277d5cd",
-      "department": "Strategy",
-      "type": "Regular - Full Time",
-      "field": "Operations",
-      "level": "Senior & lead",
-      "regions": [],
-      "green": true,
-      "envTopics": [],
-      "salary": {
-        "min": 113000,
-        "max": 117000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-10-19T14:56:14.309Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
     }
   ]
 }
