@@ -1,11 +1,36 @@
 {
-  "generatedAt": "2026-12-19T06:26:00.965Z",
+  "generatedAt": "2026-12-19T13:22:06.921Z",
   "sample": false,
   "companyCount": 508,
   "failedCompanies": [
     "DriveWealth"
   ],
   "jobs": [
+    {
+      "id": "ashby:ramp:3ff6def4-63a5-4b36-b762-6e13c6f7f0c7",
+      "title": "Field and Events Marketing Manager, Canada",
+      "company": "Ramp",
+      "companyKey": "ashby:ramp",
+      "location": "Remote (Canada)",
+      "url": "https://jobs.ashbyhq.com/ramp/3ff6def4-63a5-4b36-b762-6e13c6f7f0c7",
+      "department": "Marketing",
+      "type": "Full-time",
+      "field": "Marketing",
+      "level": "Mid level",
+      "regions": [
+        "Canada"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 161000,
+        "max": 272000,
+        "currency": "CAD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-19T07:04:30.756Z",
+      "firstSeen": "2026-12-19T13:22:06.921Z"
+    },
     {
       "id": "ashby:cohere:72a20be2-ca94-4b48-9c5a-23d4046dd6fb",
       "title": "Senior Account Executive, US Federal Defense and Intelligence",
@@ -57586,198 +57611,6 @@
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
-      "id": "ashby:supabase:463d8cd7-3092-44eb-b80e-8d21008e569e",
-      "title": "Storage Platform Engineer",
-      "company": "Supabase",
-      "companyKey": "ashby:supabase",
-      "location": "Remote, Global",
-      "url": "https://jobs.ashbyhq.com/supabase/463d8cd7-3092-44eb-b80e-8d21008e569e",
-      "department": "Engineering",
-      "type": "Full-time",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "Worldwide"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-19T12:56:25.990Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:lemonade:3a79320e-1eed-413a-b26e-99fa2c00dfdf",
-      "title": "Actuary, UK",
-      "company": "Lemonade",
-      "companyKey": "ashby:lemonade",
-      "location": "Remote (UK)",
-      "url": "https://jobs.ashbyhq.com/Lemonade/3a79320e-1eed-413a-b26e-99fa2c00dfdf",
-      "department": "Actuarial",
-      "type": "Full-time",
-      "field": "Finance",
-      "level": "Mid level",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-19T12:43:28.320Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:datacamp:8401855",
-      "title": "Curriculum Manager - Cyber Security",
-      "company": "DataCamp",
-      "companyKey": "greenhouse:datacamp",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/datacamp/jobs/8401855",
-      "department": "Learner Product",
-      "type": "",
-      "field": "Education",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-19T12:30:25.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "greenhouse:datacamp:8401854",
-      "title": "Curriculum Manager - Cyber Security",
-      "company": "DataCamp",
-      "companyKey": "greenhouse:datacamp",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/datacamp/jobs/8401854",
-      "department": "Learner Product",
-      "type": "",
-      "field": "Education",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-19T12:29:40.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "greenhouse:datacamp:8401852",
-      "title": "Curriculum Manager - Cyber Security",
-      "company": "DataCamp",
-      "companyKey": "greenhouse:datacamp",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/datacamp/jobs/8401852",
-      "department": "Learner Product",
-      "type": "",
-      "field": "Education",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-19T12:29:00.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "greenhouse:datacamp:8401848",
-      "title": "Curriculum Manager - Cyber Security",
-      "company": "DataCamp",
-      "companyKey": "greenhouse:datacamp",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/datacamp/jobs/8401848",
-      "department": "Learner Product",
-      "type": "",
-      "field": "Education",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-19T12:28:26.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "ashby:snappy:eac190a5-3179-4a00-aabe-04e905d92e82",
-      "title": "Account Manager",
-      "company": "Snappy",
-      "companyKey": "ashby:snappy",
-      "location": "Remote (US)",
-      "url": "https://jobs.ashbyhq.com/Snappy/eac190a5-3179-4a00-aabe-04e905d92e82",
-      "department": "GTM",
-      "type": "Full-time",
-      "field": "Customer success",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-19T12:27:12.513Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "ashby:snappy:c48495bf-6df3-4826-9f92-f17294c1ce98",
-      "title": "Account Executive",
-      "company": "Snappy",
-      "companyKey": "ashby:snappy",
-      "location": "Remote (US)",
-      "url": "https://jobs.ashbyhq.com/Snappy/c48495bf-6df3-4826-9f92-f17294c1ce98",
-      "department": "GTM",
-      "type": "Full-time",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-19T12:20:11.211Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:chainguard:4728367006",
-      "title": "Senior Customer Success Manager - EMEA",
-      "company": "Chainguard",
-      "companyKey": "greenhouse:chainguard",
-      "location": "United Kingdom - Remote",
-      "url": "https://job-boards.greenhouse.io/chainguard/jobs/4728367006",
-      "department": "Customer Success Management",
-      "type": "",
-      "field": "Customer success",
-      "level": "Senior & lead",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-19T11:31:37.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "ashby:iceye:49c3a146-6898-4a20-ae58-5c6bf3cab38b",
-      "title": "SAR Image Annotation Consultant",
-      "company": "ICEYE",
-      "companyKey": "ashby:iceye",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/iceye/49c3a146-6898-4a20-ae58-5c6bf3cab38b",
-      "department": "Engineering",
-      "type": "Temporary",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-19T08:27:30.915Z",
-      "firstSeen": "2026-12-08T00:33:10.395Z"
-    },
-    {
       "id": "ashby:krakentech:df4cdbd0-b239-4eb8-9221-51c7532348b6",
       "title": "Implementation Manager - German Speaking (m/w/d)",
       "company": "Kraken",
@@ -57798,31 +57631,6 @@
       "firstSeen": "2026-12-08T00:12:51.379Z"
     },
     {
-      "id": "greenhouse:coinbase:8349028",
-      "title": "Senior Software Engineer, Native Mobile - International",
-      "company": "Coinbase",
-      "companyKey": "greenhouse:coinbase",
-      "location": "Remote - Singapore",
-      "url": "https://www.coinbase.com/careers/positions/8349028?gh_jid=8349028",
-      "department": "Engineering - Frontend",
-      "type": "",
-      "field": "Software",
-      "level": "Senior & lead",
-      "regions": [
-        "Worldwide"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 191100,
-        "max": 191100,
-        "currency": "SGD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-19T07:45:42.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
       "id": "ashby:krakentech:e67544de-6281-4314-94de-9e7b068e107a",
       "title": "Client Delivery Lead (f/m/d)",
       "company": "Kraken",
@@ -57841,26 +57649,6 @@
       "salary": null,
       "postedAt": "2026-11-19T07:39:56.925Z",
       "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "greenhouse:springboard:6265980004",
-      "title": "Program Success Advisor",
-      "company": "Springboard",
-      "companyKey": "greenhouse:springboard",
-      "location": "United States (Remote)",
-      "url": "https://job-boards.greenhouse.io/springboard/jobs/6265980004",
-      "department": "Open Roles",
-      "type": "",
-      "field": "Education",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-19T06:28:36.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
       "id": "lever:charitywater:02c45d9e-ef55-461a-9fb4-dcb93db2deeb",
