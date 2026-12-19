@@ -6,7 +6,71 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:39:31 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:26:00 GMT</lastBuildDate>
+    <item>
+      <title>Senior Account Executive, US Federal Defense and Intelligence at Cohere</title>
+      <link>https://jobs.ashbyhq.com/cohere/72a20be2-ca94-4b48-9c5a-23d4046dd6fb</link>
+      <guid isPermaLink="false">ashby:cohere:72a20be2-ca94-4b48-9c5a-23d4046dd6fb</guid>
+      <pubDate>Sat, 19 Dec 2026 04:13:29 GMT</pubDate>
+      <category>Sales</category>
+      <description>Cohere · Remote (Washington, DC) · USD 230,000–430,000 per year · Sales</description>
+    </item>
+    <item>
+      <title>Product Marketing Manager at Algolia</title>
+      <link>https://job-boards.greenhouse.io/algolia/jobs/6265694004</link>
+      <guid isPermaLink="false">greenhouse:algolia:6265694004</guid>
+      <pubDate>Sat, 19 Dec 2026 01:52:12 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Algolia · Remote - United States · USD 119,000–171,500 per year · Marketing</description>
+    </item>
+    <item>
+      <title>AMER: Senior Analyst Relations Manager at Algolia</title>
+      <link>https://job-boards.greenhouse.io/algolia/jobs/6288671004</link>
+      <guid isPermaLink="false">greenhouse:algolia:6288671004</guid>
+      <pubDate>Sat, 19 Dec 2026 01:43:53 GMT</pubDate>
+      <category>Operations</category>
+      <description>Algolia · Remote - United States · USD 132,000–181,500 per year · Operations</description>
+    </item>
+    <item>
+      <title>Customer Success Manager, West at Algolia</title>
+      <link>https://job-boards.greenhouse.io/algolia/jobs/6285944004</link>
+      <guid isPermaLink="false">greenhouse:algolia:6285944004</guid>
+      <pubDate>Sat, 19 Dec 2026 01:22:49 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Algolia · Remote - United States · USD 115,000–145,000 per year · Customer success</description>
+    </item>
+    <item>
+      <title>Curriculum Developer at Tailscale</title>
+      <link>https://job-boards.greenhouse.io/tailscale/jobs/4766096005</link>
+      <guid isPermaLink="false">greenhouse:tailscale:4766096005</guid>
+      <pubDate>Sat, 19 Dec 2026 01:04:08 GMT</pubDate>
+      <category>Education</category>
+      <description>Tailscale · Remote (United States) · USD 176,000–198,000 per year · Education</description>
+    </item>
+    <item>
+      <title>Curriculum Developer at Tailscale</title>
+      <link>https://job-boards.greenhouse.io/tailscale/jobs/4766093005</link>
+      <guid isPermaLink="false">greenhouse:tailscale:4766093005</guid>
+      <pubDate>Sat, 19 Dec 2026 01:04:06 GMT</pubDate>
+      <category>Education</category>
+      <description>Tailscale · Remote (Canada) · CAD 235,840–265,320 per year · Education</description>
+    </item>
+    <item>
+      <title>Principal Strategic Programs at Five9</title>
+      <link>https://www.five9.com/about/careers/job-detail?gh_jid=6301929004</link>
+      <guid isPermaLink="false">greenhouse:five9:6301929004</guid>
+      <pubDate>Sat, 19 Dec 2026 01:00:55 GMT</pubDate>
+      <category>Operations</category>
+      <description>Five9 · United States (Remote) · USD 109,700–323,300 per year · Operations</description>
+    </item>
+    <item>
+      <title>Associate Principal, Safety and Risk Management at Headway</title>
+      <link>https://jobs.ashbyhq.com/headway/aeedf23c-1524-42c0-8ccd-874b22e661e9</link>
+      <guid isPermaLink="false">ashby:headway:aeedf23c-1524-42c0-8ccd-874b22e661e9</guid>
+      <pubDate>Sat, 19 Dec 2026 00:38:05 GMT</pubDate>
+      <category>Healthcare</category>
+      <description>Headway · Remote · USD 180,000–225,000 per year · Healthcare</description>
+    </item>
     <item>
       <title>VP, Performance Marketing at Algolia</title>
       <link>https://job-boards.greenhouse.io/algolia/jobs/6301905004</link>
@@ -6632,12 +6696,12 @@
       <description>Lyra Health · Remote (United States) · USD 92,000–114,000 per year · Healthcare</description>
     </item>
     <item>
-      <title>Senior Manager, FDE (Forward Deployed Engineering) at Databricks</title>
+      <title>Manager/Sr Manager, FDE at Databricks</title>
       <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002</link>
       <guid isPermaLink="false">greenhouse:databricks:8741936002</guid>
       <pubDate>Mon, 14 Dec 2026 11:01:16 GMT</pubDate>
-      <category>Software</category>
-      <description>Databricks · Remote - India · Software</description>
+      <category>Operations</category>
+      <description>Databricks · Remote - India · Operations</description>
     </item>
     <item>
       <title>PhD/PsyD - Mental Health Specialist at Sword Health</title>
@@ -6774,30 +6838,6 @@
       <pubDate>Sat, 12 Dec 2026 15:27:33 GMT</pubDate>
       <category>Data</category>
       <description>Twilio · Remote - US · Data</description>
-    </item>
-    <item>
-      <title>Regional Partner Manager, EMEA at Semgrep</title>
-      <link>https://jobs.ashbyhq.com/semgrep/0c8ac298-19a8-4579-9ebf-e6665b21eecb</link>
-      <guid isPermaLink="false">ashby:semgrep:0c8ac298-19a8-4579-9ebf-e6665b21eecb</guid>
-      <pubDate>Sat, 12 Dec 2026 03:10:44 GMT</pubDate>
-      <category>Sales</category>
-      <description>Semgrep · Remote (London Hub) · Sales</description>
-    </item>
-    <item>
-      <title>Senior Growth Recruiter at Muon Space</title>
-      <link>https://job-boards.greenhouse.io/muonspace/jobs/5325165007</link>
-      <guid isPermaLink="false">greenhouse:muonspace:5325165007</guid>
-      <pubDate>Sat, 12 Dec 2026 00:48:08 GMT</pubDate>
-      <category>People &amp; HR</category>
-      <description>Muon Space · Remote · People &amp; HR</description>
-    </item>
-    <item>
-      <title>Customs Associate at Flexport</title>
-      <link>https://job-boards.greenhouse.io/flexport/jobs/8477952</link>
-      <guid isPermaLink="false">greenhouse:flexport:8477952</guid>
-      <pubDate>Sat, 12 Dec 2026 00:47:09 GMT</pubDate>
-      <category>Operations</category>
-      <description>Flexport · U.S. Remote · Operations</description>
     </item>
   </channel>
 </rss>
