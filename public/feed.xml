@@ -6,7 +6,7 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 13:22:06 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 18:33:28 GMT</lastBuildDate>
     <item>
       <title>Field and Events Marketing Manager, Canada at Ramp</title>
       <link>https://jobs.ashbyhq.com/ramp/3ff6def4-63a5-4b36-b762-6e13c6f7f0c7</link>
@@ -462,6 +462,14 @@
       <pubDate>Fri, 18 Dec 2026 20:14:42 GMT</pubDate>
       <category>Data</category>
       <description>Fivetran · Remote, Colorado, United States, AMER · USD 177,849–222,311 per year · Data</description>
+    </item>
+    <item>
+      <title>Staff Security Engineer, Agentic at DuckDuckGo</title>
+      <link>https://jobs.ashbyhq.com/duck-duck-go/75e9682a-a4e8-496d-a1a8-e91c36be4a89</link>
+      <guid isPermaLink="false">ashby:duck-duck-go:75e9682a-a4e8-496d-a1a8-e91c36be4a89</guid>
+      <pubDate>Fri, 18 Dec 2026 20:11:40 GMT</pubDate>
+      <category>IT &amp; security</category>
+      <description>DuckDuckGo · Remote · USD 239,033 per year · IT &amp; security</description>
     </item>
     <item>
       <title>Software Engineer at Resend</title>
@@ -1358,6 +1366,14 @@
       <pubDate>Thu, 17 Dec 2026 23:18:40 GMT</pubDate>
       <category>Customer success</category>
       <description>Motive · Mexico - Remote · Customer success</description>
+    </item>
+    <item>
+      <title>Staff Security Engineer, AppSec at DuckDuckGo</title>
+      <link>https://jobs.ashbyhq.com/duck-duck-go/f8338e20-3c0e-4cb7-bf34-4bc528ed4d5a</link>
+      <guid isPermaLink="false">ashby:duck-duck-go:f8338e20-3c0e-4cb7-bf34-4bc528ed4d5a</guid>
+      <pubDate>Thu, 17 Dec 2026 23:16:21 GMT</pubDate>
+      <category>IT &amp; security</category>
+      <description>DuckDuckGo · Remote · USD 239,033 per year · IT &amp; security</description>
     </item>
     <item>
       <title>Director, Data Science at Calm</title>
@@ -6806,46 +6822,6 @@
       <pubDate>Sat, 12 Dec 2026 18:40:46 GMT</pubDate>
       <category>Sales</category>
       <description>Cohere · Remote (Montreal) · CAD 350,000–400,000 per year · Sales</description>
-    </item>
-    <item>
-      <title>Senior Technical Program Manager, Onboarding, Growth &amp; Yield at Coinbase</title>
-      <link>https://www.coinbase.com/careers/positions/8477646?gh_jid=8477646</link>
-      <guid isPermaLink="false">greenhouse:coinbase:8477646</guid>
-      <pubDate>Sat, 12 Dec 2026 18:22:10 GMT</pubDate>
-      <category>Marketing</category>
-      <description>Coinbase · Remote - USA · USD 148,835–175,100 per year · Marketing</description>
-    </item>
-    <item>
-      <title>Senior Technical Program Manager, CDP &amp; Coinbase for Agents at Coinbase</title>
-      <link>https://www.coinbase.com/careers/positions/8480111?gh_jid=8480111</link>
-      <guid isPermaLink="false">greenhouse:coinbase:8480111</guid>
-      <pubDate>Sat, 12 Dec 2026 18:22:08 GMT</pubDate>
-      <category>Operations</category>
-      <description>Coinbase · Remote - USA · USD 148,835–175,100 per year · Operations</description>
-    </item>
-    <item>
-      <title>Software Engineer (L2) at Twilio</title>
-      <link>https://job-boards.greenhouse.io/twilio/jobs/8476924</link>
-      <guid isPermaLink="false">greenhouse:twilio:8476924</guid>
-      <pubDate>Sat, 12 Dec 2026 15:43:56 GMT</pubDate>
-      <category>Software</category>
-      <description>Twilio · Remote - US · Software</description>
-    </item>
-    <item>
-      <title>Machine Learning Engineer L3 at Twilio</title>
-      <link>https://job-boards.greenhouse.io/twilio/jobs/8476926</link>
-      <guid isPermaLink="false">greenhouse:twilio:8476926</guid>
-      <pubDate>Sat, 12 Dec 2026 15:38:35 GMT</pubDate>
-      <category>Data</category>
-      <description>Twilio · Remote - US · Data</description>
-    </item>
-    <item>
-      <title>Machine Learning Engineer L2 at Twilio</title>
-      <link>https://job-boards.greenhouse.io/twilio/jobs/8476922</link>
-      <guid isPermaLink="false">greenhouse:twilio:8476922</guid>
-      <pubDate>Sat, 12 Dec 2026 15:27:33 GMT</pubDate>
-      <category>Data</category>
-      <description>Twilio · Remote - US · Data</description>
     </item>
   </channel>
 </rss>
