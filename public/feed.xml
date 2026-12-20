@@ -6,7 +6,7 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 06:34:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:30:46 GMT</lastBuildDate>
     <item>
       <title>Field and Events Marketing Manager, Canada at Ramp</title>
       <link>https://jobs.ashbyhq.com/ramp/3ff6def4-63a5-4b36-b762-6e13c6f7f0c7</link>
@@ -6806,14 +6806,6 @@
       <pubDate>Sun, 13 Dec 2026 16:40:09 GMT</pubDate>
       <category>Sales</category>
       <description>ClickHouse · Remote (New York) · USD 290,000–330,000 per year · Sales</description>
-    </item>
-    <item>
-      <title>Senior Insurance Product Manager, UK Market at Lemonade</title>
-      <link>https://jobs.ashbyhq.com/Lemonade/dd445a07-c226-428a-940d-20b63fa54aa0</link>
-      <guid isPermaLink="false">ashby:lemonade:dd445a07-c226-428a-940d-20b63fa54aa0</guid>
-      <pubDate>Sun, 13 Dec 2026 09:13:54 GMT</pubDate>
-      <category>Product</category>
-      <description>Lemonade · Remote (UK) · Product</description>
     </item>
   </channel>
 </rss>

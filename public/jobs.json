@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T06:34:03.850Z",
+  "generatedAt": "2026-12-20T13:30:46.267Z",
   "sample": false,
   "companyCount": 508,
   "failedCompanies": [
@@ -24013,26 +24013,6 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-12-10T10:54:32.143Z",
-      "firstSeen": "2026-12-10T11:21:14.327Z"
-    },
-    {
-      "id": "greenhouse:chargepoint:8976694002",
-      "title": "Senior Application Security Engineer",
-      "company": "ChargePoint",
-      "companyKey": "greenhouse:chargepoint",
-      "location": "India - Remote",
-      "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8976694002",
-      "department": "Information Security",
-      "type": "",
-      "field": "IT & security",
-      "level": "Senior & lead",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-10T10:38:10.000Z",
       "firstSeen": "2026-12-10T11:21:14.327Z"
     },
     {
@@ -54645,72 +54625,6 @@
       "salary": null,
       "postedAt": "2026-11-20T13:11:18.755Z",
       "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "ashby:clickhouse:1b957026-846a-4f96-8387-84ef3f2daa4d",
-      "title": "Engagement Manager - AMER",
-      "company": "ClickHouse",
-      "companyKey": "ashby:clickhouse",
-      "location": "Remote (United States)",
-      "url": "https://jobs.ashbyhq.com/clickhouse/1b957026-846a-4f96-8387-84ef3f2daa4d",
-      "department": "Support Services",
-      "type": "Full-time",
-      "field": "Data",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 140000,
-        "max": 234000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-20T12:48:25.867Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "greenhouse:grafanalabs:6266233004",
-      "title": "Major Account Executive | Remote | Netherlands",
-      "company": "Grafana Labs",
-      "companyKey": "greenhouse:grafanalabs",
-      "location": "Netherlands (Remote)",
-      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6266233004",
-      "department": "Sales (EMEA)",
-      "type": "",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-20T10:58:08.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:paddle:7642fac5-d94b-4157-8b19-79a7dbc115ea",
-      "title": "Software Engineer (Go)",
-      "company": "Paddle",
-      "companyKey": "ashby:paddle",
-      "location": "Remote (UK)",
-      "url": "https://jobs.ashbyhq.com/paddle/7642fac5-d94b-4157-8b19-79a7dbc115ea",
-      "department": "Product & Engineering",
-      "type": "Full-time",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-20T09:42:50.411Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
       "id": "bamboohr:biologicaldiversity:182",
