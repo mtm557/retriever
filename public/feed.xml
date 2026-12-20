@@ -6,7 +6,7 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 13:30:46 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 18:34:31 GMT</lastBuildDate>
     <item>
       <title>Field and Events Marketing Manager, Canada at Ramp</title>
       <link>https://jobs.ashbyhq.com/ramp/3ff6def4-63a5-4b36-b762-6e13c6f7f0c7</link>
@@ -2398,14 +2398,6 @@
       <pubDate>Thu, 17 Dec 2026 13:48:17 GMT</pubDate>
       <category>Data</category>
       <description>Monzo · Cardiff, London or Remote (UK) · Data</description>
-    </item>
-    <item>
-      <title>Senior AI Solutions Engineer at Oyster</title>
-      <link>https://jobs.ashbyhq.com/oyster/34e9f726-4461-4ef7-9724-a0aba8c72a76</link>
-      <guid isPermaLink="false">ashby:oyster:34e9f726-4461-4ef7-9724-a0aba8c72a76</guid>
-      <pubDate>Thu, 17 Dec 2026 13:30:38 GMT</pubDate>
-      <category>Sales</category>
-      <description>Oyster · Remote (EMEA) · Sales</description>
     </item>
     <item>
       <title>Customer Engineer, Majors at Cloudflare</title>
@@ -6798,14 +6790,6 @@
       <pubDate>Sun, 13 Dec 2026 23:56:08 GMT</pubDate>
       <category>Marketing</category>
       <description>Cohere · Remote (Toronto) · CAD 175,000–210,000 per year · Marketing</description>
-    </item>
-    <item>
-      <title>Regional Sales Director - Commercial, New York at ClickHouse</title>
-      <link>https://jobs.ashbyhq.com/clickhouse/30c57f31-f787-40b6-9677-771c0a9ff3e6</link>
-      <guid isPermaLink="false">ashby:clickhouse:30c57f31-f787-40b6-9677-771c0a9ff3e6</guid>
-      <pubDate>Sun, 13 Dec 2026 16:40:09 GMT</pubDate>
-      <category>Sales</category>
-      <description>ClickHouse · Remote (New York) · USD 290,000–330,000 per year · Sales</description>
     </item>
   </channel>
 </rss>
