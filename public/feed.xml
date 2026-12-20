@@ -6,7 +6,23 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 18:34:31 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:32:19 GMT</lastBuildDate>
+    <item>
+      <title>Customer Success Advocate at Human Interest</title>
+      <link>https://job-boards.greenhouse.io/humaninterest/jobs/8502268</link>
+      <guid isPermaLink="false">greenhouse:humaninterest:8502268</guid>
+      <pubDate>Sun, 20 Dec 2026 20:26:01 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Human Interest · United States, Remote · Customer success</description>
+    </item>
+    <item>
+      <title>Advisor Sales Executive at Human Interest</title>
+      <link>https://job-boards.greenhouse.io/humaninterest/jobs/8499548</link>
+      <guid isPermaLink="false">greenhouse:humaninterest:8499548</guid>
+      <pubDate>Sun, 20 Dec 2026 20:23:36 GMT</pubDate>
+      <category>Sales</category>
+      <description>Human Interest · United States, Remote · Sales</description>
+    </item>
     <item>
       <title>Field and Events Marketing Manager, Canada at Ramp</title>
       <link>https://jobs.ashbyhq.com/ramp/3ff6def4-63a5-4b36-b762-6e13c6f7f0c7</link>
@@ -5232,14 +5248,6 @@
       <description>Overstory · Remote (Canada) · Sales</description>
     </item>
     <item>
-      <title>Sr. Lead Project &amp; Program Manager at Pinterest</title>
-      <link>https://www.pinterestcareers.com/jobs/?gh_jid=8454917</link>
-      <guid isPermaLink="false">greenhouse:pinterest:8454917</guid>
-      <pubDate>Mon, 14 Dec 2026 21:24:54 GMT</pubDate>
-      <category>Operations</category>
-      <description>Pinterest · San Francisco, CA, US; New York, NY, US; Remote, US · USD 146,561–301,744 per year · Operations</description>
-    </item>
-    <item>
       <title>Solutions Engineer at 360Learning</title>
       <link>https://jobs.lever.co/360learning/6f46f3b6-0cc8-42e5-b6bf-42963fbeceb0</link>
       <guid isPermaLink="false">lever:360learning:6f46f3b6-0cc8-42e5-b6bf-42963fbeceb0</guid>
@@ -5398,14 +5406,6 @@
       <pubDate>Mon, 14 Dec 2026 20:56:11 GMT</pubDate>
       <category>Operations</category>
       <description>Alpaca · Remote - North America · Operations</description>
-    </item>
-    <item>
-      <title>People Operations Specialist, Offboarding at Stripe</title>
-      <link>https://stripe.com/jobs/search?gh_jid=8438352</link>
-      <guid isPermaLink="false">greenhouse:stripe:8438352</guid>
-      <pubDate>Mon, 14 Dec 2026 20:55:25 GMT</pubDate>
-      <category>People &amp; HR</category>
-      <description>Stripe · Remote California, USA · People &amp; HR</description>
     </item>
     <item>
       <title>Senior Events Manager at Circle</title>
