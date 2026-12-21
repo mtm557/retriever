@@ -1,11 +1,205 @@
 {
-  "generatedAt": "2026-12-21T02:18:15.011Z",
+  "generatedAt": "2026-12-21T10:50:40.599Z",
   "sample": false,
   "companyCount": 508,
   "failedCompanies": [
     "DriveWealth"
   ],
   "jobs": [
+    {
+      "id": "ashby:iceye:5d705b5e-c8ea-464e-9773-208780da10ba",
+      "title": "Marketing & Communications Manager, UK & Canada",
+      "company": "ICEYE",
+      "companyKey": "ashby:iceye",
+      "location": "Remote (UK)",
+      "url": "https://jobs.ashbyhq.com/iceye/5d705b5e-c8ea-464e-9773-208780da10ba",
+      "department": "Marketing & Communications",
+      "type": "Full-time",
+      "field": "Marketing",
+      "level": "Mid level",
+      "regions": [
+        "Canada",
+        "UK",
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-21T10:39:49.020Z",
+      "firstSeen": "2026-12-21T10:50:40.599Z"
+    },
+    {
+      "id": "greenhouse:gitlab:8992693002",
+      "title": "Commercial Account Executive, Benelux",
+      "company": "GitLab",
+      "companyKey": "greenhouse:gitlab",
+      "location": "Remote, Netherlands",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8992693002",
+      "department": "EMEA - Commercial",
+      "type": "",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-21T10:24:38.000Z",
+      "firstSeen": "2026-12-21T10:50:40.599Z"
+    },
+    {
+      "id": "ashby:percona:8ce13995-833b-4cec-a56b-f859ad8c19d5",
+      "title": "Product Manager, PMM (Product & Go-to-Market) (Remote)",
+      "company": "Percona",
+      "companyKey": "ashby:percona",
+      "location": "Remote (EMEA)",
+      "url": "https://jobs.ashbyhq.com/percona/8ce13995-833b-4cec-a56b-f859ad8c19d5",
+      "department": "ENGINEERING",
+      "type": "Full-time",
+      "field": "Product",
+      "level": "Mid level",
+      "regions": [
+        "UK",
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-21T10:08:20.119Z",
+      "firstSeen": "2026-12-21T10:50:40.599Z"
+    },
+    {
+      "id": "greenhouse:monzo:8498913",
+      "title": "Principal, Business Borrowing & Underwriting",
+      "company": "Monzo",
+      "companyKey": "greenhouse:monzo",
+      "location": "London; Remote (UK)",
+      "url": "https://job-boards.greenhouse.io/monzo/jobs/8498913",
+      "department": "Borrowing",
+      "type": "",
+      "field": "Finance",
+      "level": "Senior & lead",
+      "regions": [
+        "UK",
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-21T09:17:51.000Z",
+      "firstSeen": "2026-12-21T10:50:40.599Z"
+    },
+    {
+      "id": "greenhouse:gitlab:8982684002",
+      "title": "Staff Backend Engineer (Go), Application Lifecycle",
+      "company": "GitLab",
+      "companyKey": "greenhouse:gitlab",
+      "location": "Remote, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982684002",
+      "department": "Platforms Engineering",
+      "type": "",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "UK",
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-21T09:17:40.000Z",
+      "firstSeen": "2026-12-21T10:50:40.599Z"
+    },
+    {
+      "id": "ashby:relay:814fd049-9202-4e28-8864-60db2e5422f4",
+      "title": "Customer Service Operations Supervisor - Bulgaria (Remote)",
+      "company": "Relay (UK delivery)",
+      "companyKey": "ashby:relay",
+      "location": "Remote (Bulgaria)",
+      "url": "https://jobs.ashbyhq.com/relay/814fd049-9202-4e28-8864-60db2e5422f4",
+      "department": "Commercial",
+      "type": "Full-time",
+      "field": "Customer success",
+      "level": "Mid level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-21T09:15:41.587Z",
+      "firstSeen": "2026-12-21T10:50:40.599Z"
+    },
+    {
+      "id": "ashby:lemlist:6087c309-d5fd-46a4-9d2d-cd195c86060e",
+      "title": "Inside Sales Rep LATAM",
+      "company": "Lemlist",
+      "companyKey": "ashby:lemlist",
+      "location": "Remote (Americas)",
+      "url": "https://jobs.ashbyhq.com/lemlist/6087c309-d5fd-46a4-9d2d-cd195c86060e",
+      "department": "Business",
+      "type": "Full-time",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "US",
+        "Canada",
+        "Latin America"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-21T08:49:38.764Z",
+      "firstSeen": "2026-12-21T10:50:40.599Z"
+    },
+    {
+      "id": "greenhouse:mercury:6292903004",
+      "title": "Marketing Compliance Specialist",
+      "company": "Mercury",
+      "companyKey": "greenhouse:mercury",
+      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+      "url": "https://job-boards.greenhouse.io/mercury/jobs/6292903004",
+      "department": "Compliance",
+      "type": "",
+      "field": "Marketing",
+      "level": "Mid level",
+      "regions": [
+        "US",
+        "Canada"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 132400,
+        "max": 165500,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-21T07:00:01.000Z",
+      "firstSeen": "2026-12-21T10:50:40.599Z"
+    },
+    {
+      "id": "ashby:harvey:baca08b9-a1e0-4123-b4c8-0009120b7bb4",
+      "title": "CX Specialist",
+      "company": "Harvey",
+      "companyKey": "ashby:harvey",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/harvey/baca08b9-a1e0-4123-b4c8-0009120b7bb4",
+      "department": "Customer Experience",
+      "type": "Full-time",
+      "field": "Customer success",
+      "level": "Mid level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 88000,
+        "max": 132000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-21T05:36:35.934Z",
+      "firstSeen": "2026-12-21T10:50:40.599Z"
+    },
     {
       "id": "greenhouse:humaninterest:8502268",
       "title": "Customer Success Advocate",
@@ -12606,26 +12800,6 @@
       "firstSeen": "2026-12-16T03:48:01.261Z"
     },
     {
-      "id": "ashby:elevenlabs:ec95ed66-4bf5-4821-bc69-96e0b1b54c16",
-      "title": "B2B Marketing - France",
-      "company": "ElevenLabs",
-      "companyKey": "ashby:elevenlabs",
-      "location": "Remote (France)",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/ec95ed66-4bf5-4821-bc69-96e0b1b54c16",
-      "department": "Growth",
-      "type": "Full-time",
-      "field": "Marketing",
-      "level": "Mid level",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-15T09:37:54.666Z",
-      "firstSeen": "2026-12-16T03:48:01.261Z"
-    },
-    {
       "id": "ashby:n8n:58ff2bb3-d077-4d99-9ce3-d60739f09e6a",
       "title": "Deployment Strategist | Remote | US East Coast",
       "company": "n8n",
@@ -18024,14 +18198,14 @@
     },
     {
       "id": "greenhouse:databricks:8741936002",
-      "title": "Manager/Sr Manager, FDE",
+      "title": "Sr Manager - FDE (Forward Deployed Engineering)",
       "company": "Databricks",
       "companyKey": "greenhouse:databricks",
       "location": "Remote - India",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002",
       "department": "Professional Services Operations",
       "type": "",
-      "field": "Operations",
+      "field": "Software",
       "level": "Senior & lead",
       "regions": [
         "Asia-Pacific"
@@ -23990,24 +24164,6 @@
       "firstSeen": "2026-12-10T11:21:14.327Z"
     },
     {
-      "id": "greenhouse:gomotive:8978288002",
-      "title": "Technical Program Analyst II",
-      "company": "Motive",
-      "companyKey": "greenhouse:gomotive",
-      "location": "Pakistan - Remote",
-      "url": "https://job-boards.greenhouse.io/gomotive/jobs/8978288002",
-      "department": "Post Sale Operations",
-      "type": "",
-      "field": "Operations",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-10T09:46:04.000Z",
-      "firstSeen": "2026-12-10T11:21:14.327Z"
-    },
-    {
       "id": "ashby:openai:2911d81b-c78a-4ba0-bab2-04bc78560c98",
       "title": "Account Director, Large Enterprise",
       "company": "OpenAI",
@@ -26401,26 +26557,6 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-12-09T15:09:44.000Z",
-      "firstSeen": "2026-12-09T22:33:09.014Z"
-    },
-    {
-      "id": "greenhouse:bitwarden:8227721003",
-      "title": "IT Operations Engineer",
-      "company": "Bitwarden",
-      "companyKey": "greenhouse:bitwarden",
-      "location": "Remote, U.S.",
-      "url": "https://bitwarden.com/careers/8227721003/?gh_jid=8227721003",
-      "department": "Information Security",
-      "type": "",
-      "field": "IT & security",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-09T15:01:14.000Z",
       "firstSeen": "2026-12-09T22:33:09.014Z"
     },
     {
@@ -29404,6 +29540,24 @@
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
+      "id": "greenhouse:gomotive:8970646002",
+      "title": "Manufacture Quality Engineer",
+      "company": "Motive",
+      "companyKey": "greenhouse:gomotive",
+      "location": "Taiwan - Remote",
+      "url": "https://job-boards.greenhouse.io/gomotive/jobs/8970646002",
+      "department": "Hardware Engineering",
+      "type": "",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-08T08:12:47.000Z",
+      "firstSeen": "2026-12-08T08:17:54.837Z"
+    },
+    {
       "id": "greenhouse:anthropic:5501601008",
       "title": "Security Technology Consultant",
       "company": "Anthropic",
@@ -31013,24 +31167,6 @@
       "salary": null,
       "postedAt": "2026-12-07T17:25:55.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "ashby:posthog:d7d97802-bff0-4b4a-afb2-186f719bc7df",
-      "title": "Growth Marketer",
-      "company": "PostHog",
-      "companyKey": "ashby:posthog",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/PostHog/d7d97802-bff0-4b4a-afb2-186f719bc7df",
-      "department": "Marketing",
-      "type": "Full-time",
-      "field": "Marketing",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-07T17:23:28.153Z",
-      "firstSeen": "2026-12-07T22:59:21.702Z"
     },
     {
       "id": "greenhouse:twilio:8438361",
@@ -33588,26 +33724,6 @@
       "salary": null,
       "postedAt": "2026-12-04T15:22:10.390Z",
       "firstSeen": "2026-12-04T17:06:17.583Z"
-    },
-    {
-      "id": "greenhouse:affirm:8221726003",
-      "title": "Customer Advocacy Associate II",
-      "company": "Affirm",
-      "companyKey": "greenhouse:affirm",
-      "location": "Remote US",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8221726003",
-      "department": "Customer Ops Servicing",
-      "type": "",
-      "field": "Operations",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-04T15:21:54.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
       "id": "greenhouse:affirm:8216741003",
@@ -45647,27 +45763,6 @@
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
-      "id": "greenhouse:twilio:8405811",
-      "title": "Senior Strategic Account Executive (Central EMEA)",
-      "company": "Twilio",
-      "companyKey": "greenhouse:twilio",
-      "location": "Remote - United Kingdom",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8405811",
-      "department": "Sales",
-      "type": "",
-      "field": "Sales",
-      "level": "Senior & lead",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-26T09:53:56.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
       "id": "ashby:iceye:1f5b0989-6718-412b-80d7-4201e83be233",
       "title": "Data Sales Director, South Korea",
       "company": "ICEYE",
@@ -45746,26 +45841,6 @@
       "salary": null,
       "postedAt": "2026-11-26T07:20:26.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "ashby:thumbtack:6af64bc2-c409-442a-9a61-30b9758d5f34",
-      "title": "Customer Service Advocate (Multi-Channel Support)",
-      "company": "Thumbtack",
-      "companyKey": "ashby:thumbtack",
-      "location": "Remote, Philippines",
-      "url": "https://jobs.ashbyhq.com/thumbtack/6af64bc2-c409-442a-9a61-30b9758d5f34",
-      "department": "Service",
-      "type": "Full-time",
-      "field": "Customer success",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-26T05:09:35.451Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
       "id": "greenhouse:tailscale:4758795005",
@@ -51896,26 +51971,6 @@
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
-      "id": "greenhouse:gympass:8944451002",
-      "title": "Business Development Representative I (m/f/d)",
-      "company": "Wellhub",
-      "companyKey": "greenhouse:gympass",
-      "location": "Germany (Munich - Remote)",
-      "url": "https://job-boards.greenhouse.io/gympass/jobs/8944451002",
-      "department": "Marketing",
-      "type": "",
-      "field": "Sales",
-      "level": "Entry level",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-23T10:31:41.000Z",
-      "firstSeen": "2026-12-11T05:57:57.069Z"
-    },
-    {
       "id": "ashby:n8n:42792a93-7090-40b1-a2fe-632ad230c08c",
       "title": "Senior Customer Success Manager - German Speaking (Remote)",
       "company": "n8n",
@@ -52232,31 +52287,6 @@
       "salary": null,
       "postedAt": "2026-11-21T19:34:44.000Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:clickhouse:38d11d05-ca9b-416a-90f8-2fa28e8cee38",
-      "title": "Global GTM Onboarding Manager",
-      "company": "ClickHouse",
-      "companyKey": "ashby:clickhouse",
-      "location": "Remote (United States)",
-      "url": "https://jobs.ashbyhq.com/clickhouse/38d11d05-ca9b-416a-90f8-2fa28e8cee38",
-      "department": "Operations",
-      "type": "Full-time",
-      "field": "Operations",
-      "level": "Mid level",
-      "regions": [
-        "Worldwide"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 160000,
-        "max": 185000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-21T02:41:11.374Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
       "id": "greenhouse:kairospower:6236735004",

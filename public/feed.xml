@@ -6,7 +6,79 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:18:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:50:40 GMT</lastBuildDate>
+    <item>
+      <title>Marketing &amp; Communications Manager, UK &amp; Canada at ICEYE</title>
+      <link>https://jobs.ashbyhq.com/iceye/5d705b5e-c8ea-464e-9773-208780da10ba</link>
+      <guid isPermaLink="false">ashby:iceye:5d705b5e-c8ea-464e-9773-208780da10ba</guid>
+      <pubDate>Mon, 21 Dec 2026 10:39:49 GMT</pubDate>
+      <category>Marketing</category>
+      <description>ICEYE · Remote (UK) · Marketing</description>
+    </item>
+    <item>
+      <title>Commercial Account Executive, Benelux at GitLab</title>
+      <link>https://job-boards.greenhouse.io/gitlab/jobs/8992693002</link>
+      <guid isPermaLink="false">greenhouse:gitlab:8992693002</guid>
+      <pubDate>Mon, 21 Dec 2026 10:24:38 GMT</pubDate>
+      <category>Sales</category>
+      <description>GitLab · Remote, Netherlands · Sales</description>
+    </item>
+    <item>
+      <title>Product Manager, PMM (Product &amp; Go-to-Market) (Remote) at Percona</title>
+      <link>https://jobs.ashbyhq.com/percona/8ce13995-833b-4cec-a56b-f859ad8c19d5</link>
+      <guid isPermaLink="false">ashby:percona:8ce13995-833b-4cec-a56b-f859ad8c19d5</guid>
+      <pubDate>Mon, 21 Dec 2026 10:08:20 GMT</pubDate>
+      <category>Product</category>
+      <description>Percona · Remote (EMEA) · Product</description>
+    </item>
+    <item>
+      <title>Principal, Business Borrowing &amp; Underwriting at Monzo</title>
+      <link>https://job-boards.greenhouse.io/monzo/jobs/8498913</link>
+      <guid isPermaLink="false">greenhouse:monzo:8498913</guid>
+      <pubDate>Mon, 21 Dec 2026 09:17:51 GMT</pubDate>
+      <category>Finance</category>
+      <description>Monzo · London; Remote (UK) · Finance</description>
+    </item>
+    <item>
+      <title>Staff Backend Engineer (Go), Application Lifecycle at GitLab</title>
+      <link>https://job-boards.greenhouse.io/gitlab/jobs/8982684002</link>
+      <guid isPermaLink="false">greenhouse:gitlab:8982684002</guid>
+      <pubDate>Mon, 21 Dec 2026 09:17:40 GMT</pubDate>
+      <category>Software</category>
+      <description>GitLab · Remote, United Kingdom · Software</description>
+    </item>
+    <item>
+      <title>Customer Service Operations Supervisor - Bulgaria (Remote) at Relay (UK delivery)</title>
+      <link>https://jobs.ashbyhq.com/relay/814fd049-9202-4e28-8864-60db2e5422f4</link>
+      <guid isPermaLink="false">ashby:relay:814fd049-9202-4e28-8864-60db2e5422f4</guid>
+      <pubDate>Mon, 21 Dec 2026 09:15:41 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Relay (UK delivery) · Remote (Bulgaria) · Customer success</description>
+    </item>
+    <item>
+      <title>Inside Sales Rep LATAM at Lemlist</title>
+      <link>https://jobs.ashbyhq.com/lemlist/6087c309-d5fd-46a4-9d2d-cd195c86060e</link>
+      <guid isPermaLink="false">ashby:lemlist:6087c309-d5fd-46a4-9d2d-cd195c86060e</guid>
+      <pubDate>Mon, 21 Dec 2026 08:49:38 GMT</pubDate>
+      <category>Sales</category>
+      <description>Lemlist · Remote (Americas) · Sales</description>
+    </item>
+    <item>
+      <title>Marketing Compliance Specialist at Mercury</title>
+      <link>https://job-boards.greenhouse.io/mercury/jobs/6292903004</link>
+      <guid isPermaLink="false">greenhouse:mercury:6292903004</guid>
+      <pubDate>Mon, 21 Dec 2026 07:00:01 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Mercury · San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States · USD 132,400–165,500 per year · Marketing</description>
+    </item>
+    <item>
+      <title>CX Specialist at Harvey</title>
+      <link>https://jobs.ashbyhq.com/harvey/baca08b9-a1e0-4123-b4c8-0009120b7bb4</link>
+      <guid isPermaLink="false">ashby:harvey:baca08b9-a1e0-4123-b4c8-0009120b7bb4</guid>
+      <pubDate>Mon, 21 Dec 2026 05:36:35 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Harvey · Remote · USD 88,000–132,000 per year · Customer success</description>
+    </item>
     <item>
       <title>Customer Success Advocate at Human Interest</title>
       <link>https://job-boards.greenhouse.io/humaninterest/jobs/8502268</link>
@@ -4640,14 +4712,6 @@
       <description>Grafana Labs · United Kingdom (Remote) · Sales</description>
     </item>
     <item>
-      <title>B2B Marketing - France at ElevenLabs</title>
-      <link>https://jobs.ashbyhq.com/ElevenLabs/ec95ed66-4bf5-4821-bc69-96e0b1b54c16</link>
-      <guid isPermaLink="false">ashby:elevenlabs:ec95ed66-4bf5-4821-bc69-96e0b1b54c16</guid>
-      <pubDate>Tue, 15 Dec 2026 09:37:54 GMT</pubDate>
-      <category>Marketing</category>
-      <description>ElevenLabs · Remote (France) · Marketing</description>
-    </item>
-    <item>
       <title>Deployment Strategist | Remote | US East Coast at n8n</title>
       <link>https://jobs.ashbyhq.com/n8n/58ff2bb3-d077-4d99-9ce3-d60739f09e6a</link>
       <guid isPermaLink="false">ashby:n8n:58ff2bb3-d077-4d99-9ce3-d60739f09e6a</guid>
@@ -6712,44 +6776,12 @@
       <description>Lyra Health · Remote (United States) · USD 92,000–114,000 per year · Healthcare</description>
     </item>
     <item>
-      <title>Manager/Sr Manager, FDE at Databricks</title>
+      <title>Sr Manager - FDE (Forward Deployed Engineering) at Databricks</title>
       <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002</link>
       <guid isPermaLink="false">greenhouse:databricks:8741936002</guid>
       <pubDate>Mon, 14 Dec 2026 11:01:16 GMT</pubDate>
-      <category>Operations</category>
-      <description>Databricks · Remote - India · Operations</description>
-    </item>
-    <item>
-      <title>PhD/PsyD - Mental Health Specialist at Sword Health</title>
-      <link>https://job-boards.greenhouse.io/swordhealth/jobs/4550919009</link>
-      <guid isPermaLink="false">greenhouse:swordhealth:4550919009</guid>
-      <pubDate>Mon, 14 Dec 2026 10:40:45 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>Sword Health · Remote - US · USD 80,000–140,000 per year · Healthcare</description>
-    </item>
-    <item>
-      <title>Manager, Channel Sales - United Kingdom at JumpCloud</title>
-      <link>https://jobs.lever.co/jumpcloud/c96b9794-2198-4a86-a6fd-2f111fb6562a</link>
-      <guid isPermaLink="false">lever:jumpcloud:c96b9794-2198-4a86-a6fd-2f111fb6562a</guid>
-      <pubDate>Mon, 14 Dec 2026 10:11:51 GMT</pubDate>
-      <category>Sales</category>
-      <description>JumpCloud · London, England - Remote · Sales</description>
-    </item>
-    <item>
-      <title>Implementation Consultant at Motive</title>
-      <link>https://job-boards.greenhouse.io/gomotive/jobs/8521650002</link>
-      <guid isPermaLink="false">greenhouse:gomotive:8521650002</guid>
-      <pubDate>Mon, 14 Dec 2026 09:25:51 GMT</pubDate>
-      <category>Customer success</category>
-      <description>Motive · Pakistan - Remote · Customer success</description>
-    </item>
-    <item>
-      <title>Solutions Architect at Cohere</title>
-      <link>https://jobs.ashbyhq.com/cohere/7ee4a779-dc7d-48ea-af81-0a8b0a79f1cd</link>
-      <guid isPermaLink="false">ashby:cohere:7ee4a779-dc7d-48ea-af81-0a8b0a79f1cd</guid>
-      <pubDate>Mon, 14 Dec 2026 04:57:46 GMT</pubDate>
-      <category>Sales</category>
-      <description>Cohere · Remote (Japan) · Sales</description>
+      <category>Software</category>
+      <description>Databricks · Remote - India · Software</description>
     </item>
   </channel>
 </rss>
