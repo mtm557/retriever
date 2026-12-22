@@ -6,14 +6,318 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:19:01 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 02:43:39 GMT</lastBuildDate>
+    <item>
+      <title>Staff Product Manager &amp; Software Engineer, Infrastructure Efficiency at Squarespace</title>
+      <link>http://www.squarespace.com/about/careers?gh_jid=8507626</link>
+      <guid isPermaLink="false">greenhouse:squarespace:8507626</guid>
+      <pubDate>Tue, 22 Dec 2026 01:34:06 GMT</pubDate>
+      <category>Software</category>
+      <description>Squarespace · New York City; Remote, United States · Software</description>
+    </item>
+    <item>
+      <title>Strategic Account Manager at Render</title>
+      <link>https://jobs.ashbyhq.com/render/ae9d8f47-ecaf-40a3-9487-94049a61cb91</link>
+      <guid isPermaLink="false">ashby:render:ae9d8f47-ecaf-40a3-9487-94049a61cb91</guid>
+      <pubDate>Tue, 22 Dec 2026 00:55:28 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Render · Remote: United States · USD 180,000–260,000 per year · Customer success</description>
+    </item>
+    <item>
+      <title>Account Manager at Render</title>
+      <link>https://jobs.ashbyhq.com/render/54aaceee-1aa8-4f47-a77c-9f9597a99903</link>
+      <guid isPermaLink="false">ashby:render:54aaceee-1aa8-4f47-a77c-9f9597a99903</guid>
+      <pubDate>Tue, 22 Dec 2026 00:54:58 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Render · Remote: United States · USD 252,000–309,000 per year · Customer success</description>
+    </item>
+    <item>
+      <title>Senior People Business Partner at Great Minds</title>
+      <link>https://greatminds.org/careers?gh_jid=4563089009</link>
+      <guid isPermaLink="false">greenhouse:greatminds:4563089009</guid>
+      <pubDate>Tue, 22 Dec 2026 00:03:58 GMT</pubDate>
+      <category>People &amp; HR</category>
+      <description>Great Minds · Remote · USD 120,000–147,000 per year · People &amp; HR</description>
+    </item>
+    <item>
+      <title>Senior Threat Intelligence Platform Engineer at Coinbase</title>
+      <link>https://www.coinbase.com/careers/positions/8508296?gh_jid=8508296</link>
+      <guid isPermaLink="false">greenhouse:coinbase:8508296</guid>
+      <pubDate>Tue, 22 Dec 2026 00:02:38 GMT</pubDate>
+      <category>Software</category>
+      <description>Coinbase · Remote - USA · USD 180,370–212,200 per year · Software</description>
+    </item>
+    <item>
+      <title>Data Engineer at Ashby</title>
+      <link>https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670</link>
+      <guid isPermaLink="false">ashby:ashby:80c79e3b-8ace-4ef5-aefb-a1fcd74dd670</guid>
+      <pubDate>Mon, 21 Dec 2026 23:58:26 GMT</pubDate>
+      <category>Data</category>
+      <description>Ashby · Remote - US; Remote - Canada · USD 180,000–240,000 per year · Data</description>
+    </item>
+    <item>
+      <title>Associate Director, Client Success: Health Plans at Hello Heart</title>
+      <link>https://job-boards.greenhouse.io/helloheart/jobs/8995219002</link>
+      <guid isPermaLink="false">greenhouse:helloheart:8995219002</guid>
+      <pubDate>Mon, 21 Dec 2026 23:40:25 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Hello Heart · Remote US · Customer success</description>
+    </item>
+    <item>
+      <title>Enterprise Account Executive, UK at Chainguard</title>
+      <link>https://job-boards.greenhouse.io/chainguard/jobs/4708853006</link>
+      <guid isPermaLink="false">greenhouse:chainguard:4708853006</guid>
+      <pubDate>Mon, 21 Dec 2026 23:25:00 GMT</pubDate>
+      <category>Sales</category>
+      <description>Chainguard · United Kingdom - Remote · Sales</description>
+    </item>
+    <item>
+      <title>Partnerships Manager AUNZ at Substack</title>
+      <link>https://jobs.ashbyhq.com/substack/c34cdc5a-20c9-4ecf-bde9-b78922381e37</link>
+      <guid isPermaLink="false">ashby:substack:c34cdc5a-20c9-4ecf-bde9-b78922381e37</guid>
+      <pubDate>Mon, 21 Dec 2026 23:05:56 GMT</pubDate>
+      <category>Sales</category>
+      <description>Substack · Remote (Sydney) · Sales</description>
+    </item>
+    <item>
+      <title>Senior Manager, Sales, Mid-Market at Lattice</title>
+      <link>https://lattice.com/job?gh_jid=8989553002</link>
+      <guid isPermaLink="false">greenhouse:lattice:8989553002</guid>
+      <pubDate>Mon, 21 Dec 2026 23:02:26 GMT</pubDate>
+      <category>Sales</category>
+      <description>Lattice · Remote · Sales</description>
+    </item>
+    <item>
+      <title>Senior Technical Program Manager at Astronomer</title>
+      <link>https://jobs.ashbyhq.com/astronomer/56a84a60-7fe5-4d39-ac09-b07bf8bee1de</link>
+      <guid isPermaLink="false">ashby:astronomer:56a84a60-7fe5-4d39-ac09-b07bf8bee1de</guid>
+      <pubDate>Mon, 21 Dec 2026 23:00:12 GMT</pubDate>
+      <category>Operations</category>
+      <description>Astronomer · Remote (Dublin) · Operations</description>
+    </item>
+    <item>
+      <title>Partnerships Manager, France at Substack</title>
+      <link>https://jobs.ashbyhq.com/substack/46137788-a255-4dec-b32a-733a62ad8224</link>
+      <guid isPermaLink="false">ashby:substack:46137788-a255-4dec-b32a-733a62ad8224</guid>
+      <pubDate>Mon, 21 Dec 2026 22:58:43 GMT</pubDate>
+      <category>Sales</category>
+      <description>Substack · Remote (Paris) · Sales</description>
+    </item>
+    <item>
+      <title>Partnerships Manager, Spain at Substack</title>
+      <link>https://jobs.ashbyhq.com/substack/ac10efc1-db13-4207-9e87-63b0284a312f</link>
+      <guid isPermaLink="false">ashby:substack:ac10efc1-db13-4207-9e87-63b0284a312f</guid>
+      <pubDate>Mon, 21 Dec 2026 22:55:35 GMT</pubDate>
+      <category>Sales</category>
+      <description>Substack · Remote (Madrid) · Sales</description>
+    </item>
+    <item>
+      <title>Senior Software Engineer - SRE at Material Security</title>
+      <link>https://jobs.ashbyhq.com/materialsecurity/c22081a6-2d51-4030-9b6a-062e8a218cdb</link>
+      <guid isPermaLink="false">ashby:materialsecurity:c22081a6-2d51-4030-9b6a-062e8a218cdb</guid>
+      <pubDate>Mon, 21 Dec 2026 22:55:13 GMT</pubDate>
+      <category>Software</category>
+      <description>Material Security · Remote · Software</description>
+    </item>
+    <item>
+      <title>Senior Machine Learning Engineer, Pricing &amp; Customization at Hopper</title>
+      <link>https://jobs.ashbyhq.com/hopper/0e000995-2108-4a97-a672-f0301026ddf0</link>
+      <guid isPermaLink="false">ashby:hopper:0e000995-2108-4a97-a672-f0301026ddf0</guid>
+      <pubDate>Mon, 21 Dec 2026 22:54:21 GMT</pubDate>
+      <category>Data</category>
+      <description>Hopper · Toronto - Remote; Ontario - Remote · CAD 200,000–230,000 per year · Data</description>
+    </item>
+    <item>
+      <title>Ingénieur·e en apprentissage automatique senior, Tarification et personnalisation / Senior Machine Learning Engineer, Pricing &amp; Customization at Hopper</title>
+      <link>https://jobs.ashbyhq.com/hopper/8f81c6a7-b566-4523-b1cd-5d4e62436cef</link>
+      <guid isPermaLink="false">ashby:hopper:8f81c6a7-b566-4523-b1cd-5d4e62436cef</guid>
+      <pubDate>Mon, 21 Dec 2026 22:53:31 GMT</pubDate>
+      <category>Data</category>
+      <description>Hopper · Montréal - Remote · CAD 200,000–230,000 per year · Data</description>
+    </item>
+    <item>
+      <title>Senior Machine Learning Engineer, Pricing &amp; Customization at Hopper</title>
+      <link>https://jobs.ashbyhq.com/hopper/73ee544e-eeef-44e5-a6db-b9cd644ea6a7</link>
+      <guid isPermaLink="false">ashby:hopper:73ee544e-eeef-44e5-a6db-b9cd644ea6a7</guid>
+      <pubDate>Mon, 21 Dec 2026 22:53:07 GMT</pubDate>
+      <category>Data</category>
+      <description>Hopper · United Kingdom - Remote; London - Remote · Data</description>
+    </item>
+    <item>
+      <title>Senior Machine Learning Engineer, Pricing &amp; Customization at Hopper</title>
+      <link>https://jobs.ashbyhq.com/hopper/ea29f16c-3137-4646-83ba-602d4ecaf6f4</link>
+      <guid isPermaLink="false">ashby:hopper:ea29f16c-3137-4646-83ba-602d4ecaf6f4</guid>
+      <pubDate>Mon, 21 Dec 2026 22:52:26 GMT</pubDate>
+      <category>Data</category>
+      <description>Hopper · Portugal - Remote · Data</description>
+    </item>
+    <item>
+      <title>Senior Machine Learning Engineer, Pricing &amp; Customization at Hopper</title>
+      <link>https://jobs.ashbyhq.com/hopper/b0b74399-de7c-416c-9a7c-abacbe8839bd</link>
+      <guid isPermaLink="false">ashby:hopper:b0b74399-de7c-416c-9a7c-abacbe8839bd</guid>
+      <pubDate>Mon, 21 Dec 2026 22:52:02 GMT</pubDate>
+      <category>Data</category>
+      <description>Hopper · Ireland - Remote · Data</description>
+    </item>
+    <item>
+      <title>Senior Machine Learning Engineer, Pricing &amp; Customization at Hopper</title>
+      <link>https://jobs.ashbyhq.com/hopper/771b9dcc-42dd-42f6-ae86-897aa7c672a0</link>
+      <guid isPermaLink="false">ashby:hopper:771b9dcc-42dd-42f6-ae86-897aa7c672a0</guid>
+      <pubDate>Mon, 21 Dec 2026 22:51:31 GMT</pubDate>
+      <category>Data</category>
+      <description>Hopper · Bulgaria - Remote · Data</description>
+    </item>
+    <item>
+      <title>Senior Machine Learning Engineer, Pricing &amp; Customization at Hopper</title>
+      <link>https://jobs.ashbyhq.com/hopper/6b8e4790-8e62-4ea4-8673-3f902659ebe3</link>
+      <guid isPermaLink="false">ashby:hopper:6b8e4790-8e62-4ea4-8673-3f902659ebe3</guid>
+      <pubDate>Mon, 21 Dec 2026 22:51:11 GMT</pubDate>
+      <category>Data</category>
+      <description>Hopper · Spain - Remote; Madrid - Remote; Valencia - Remote; Barcelona - Remote · EUR 90,000–110,000 per year · Data</description>
+    </item>
+    <item>
+      <title>Senior Machine Learning Engineer, Pricing &amp; Customization at Hopper</title>
+      <link>https://jobs.ashbyhq.com/hopper/439e53c5-6665-43c3-8e80-04bedc1f2ad2</link>
+      <guid isPermaLink="false">ashby:hopper:439e53c5-6665-43c3-8e80-04bedc1f2ad2</guid>
+      <pubDate>Mon, 21 Dec 2026 22:50:33 GMT</pubDate>
+      <category>Data</category>
+      <description>Hopper · Italy - Remote · USD 90,000–120,000 per year · Data</description>
+    </item>
+    <item>
+      <title>Senior Machine Learning Engineer, Pricing &amp; Customization at Hopper</title>
+      <link>https://jobs.ashbyhq.com/hopper/01542fac-7e6c-4148-82b7-797bfd0e6e41</link>
+      <guid isPermaLink="false">ashby:hopper:01542fac-7e6c-4148-82b7-797bfd0e6e41</guid>
+      <pubDate>Mon, 21 Dec 2026 22:50:09 GMT</pubDate>
+      <category>Data</category>
+      <description>Hopper · New York - Remote; Austin - Remote; United States - Remote · Data</description>
+    </item>
+    <item>
+      <title>Principal Product Manager, AI Software Factory at GitLab</title>
+      <link>https://job-boards.greenhouse.io/gitlab/jobs/8987314002</link>
+      <guid isPermaLink="false">greenhouse:gitlab:8987314002</guid>
+      <pubDate>Mon, 21 Dec 2026 22:44:10 GMT</pubDate>
+      <category>Software</category>
+      <description>GitLab · Remote Ireland; Remote, United Kingdom · Software</description>
+    </item>
+    <item>
+      <title>Educational Data Analyst at Newsela</title>
+      <link>https://job-boards.greenhouse.io/newsela/jobs/8501236</link>
+      <guid isPermaLink="false">greenhouse:newsela:8501236</guid>
+      <pubDate>Mon, 21 Dec 2026 22:27:41 GMT</pubDate>
+      <category>Data</category>
+      <description>Newsela · Remote - US · USD 110,000–120,000 per year · Data</description>
+    </item>
+    <item>
+      <title>Senior Backend Engineer, GraphQL at Airbnb</title>
+      <link>https://careers.airbnb.com/positions/8502470?gh_jid=8502470</link>
+      <guid isPermaLink="false">greenhouse:airbnb:8502470</guid>
+      <pubDate>Mon, 21 Dec 2026 22:00:50 GMT</pubDate>
+      <category>Software</category>
+      <description>Airbnb · United States - Remote · USD 196,000–230,000 per year · Software</description>
+    </item>
+    <item>
+      <title>Staff BI Analyst at Aledade</title>
+      <link>https://jobs.lever.co/aledade/f69cafce-6e49-4c2c-b1c5-58f12b2a8922</link>
+      <guid isPermaLink="false">lever:aledade:f69cafce-6e49-4c2c-b1c5-58f12b2a8922</guid>
+      <pubDate>Mon, 21 Dec 2026 22:00:11 GMT</pubDate>
+      <category>Data</category>
+      <description>Aledade · Remote (Washington DC) · Data</description>
+    </item>
+    <item>
+      <title>Lead Financial Analyst at Upwork</title>
+      <link>https://job-boards.greenhouse.io/upwork/jobs/8220081003</link>
+      <guid isPermaLink="false">greenhouse:upwork:8220081003</guid>
+      <pubDate>Mon, 21 Dec 2026 21:50:36 GMT</pubDate>
+      <category>Finance</category>
+      <description>Upwork · Remote · CAD 127,000–152,500 per year · Finance</description>
+    </item>
+    <item>
+      <title>Data Scientist II, Community Growth at Wikimedia Foundation</title>
+      <link>https://job-boards.greenhouse.io/wikimedia/jobs/8506527</link>
+      <guid isPermaLink="false">greenhouse:wikimedia:8506527</guid>
+      <pubDate>Mon, 21 Dec 2026 21:49:09 GMT</pubDate>
+      <category>Data</category>
+      <description>Wikimedia Foundation · Remote · Data</description>
+    </item>
+    <item>
+      <title>Support Specialist at Plaid</title>
+      <link>https://jobs.ashbyhq.com/plaid/9d0ec2aa-bed2-4575-9e5d-27d9f36f81af</link>
+      <guid isPermaLink="false">ashby:plaid:9d0ec2aa-bed2-4575-9e5d-27d9f36f81af</guid>
+      <pubDate>Mon, 21 Dec 2026 21:32:12 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Plaid · Remote United States · USD 77,760–110,000 per year · Customer success</description>
+    </item>
+    <item>
+      <title>Senior Director, GTM Enablement at Twilio</title>
+      <link>https://job-boards.greenhouse.io/twilio/jobs/8430759</link>
+      <guid isPermaLink="false">greenhouse:twilio:8430759</guid>
+      <pubDate>Mon, 21 Dec 2026 21:28:01 GMT</pubDate>
+      <category>Sales</category>
+      <description>Twilio · Remote - US · Sales</description>
+    </item>
+    <item>
+      <title>Principal Product Manager, AI &amp; Brand Experience at Later</title>
+      <link>https://job-boards.greenhouse.io/later/jobs/8991392002</link>
+      <guid isPermaLink="false">greenhouse:later:8991392002</guid>
+      <pubDate>Mon, 21 Dec 2026 21:19:04 GMT</pubDate>
+      <category>Software</category>
+      <description>Later · Remote - United States · USD 180,000–260,000 per year · Software</description>
+    </item>
+    <item>
+      <title>Director, Content Marketing at Algolia</title>
+      <link>https://job-boards.greenhouse.io/algolia/jobs/6293766004</link>
+      <guid isPermaLink="false">greenhouse:algolia:6293766004</guid>
+      <pubDate>Mon, 21 Dec 2026 21:02:53 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Algolia · Remote - United States · USD 184,000–250,000 per year · Marketing</description>
+    </item>
+    <item>
+      <title>Enterprise Account Executive, Vertical Markets at Asana</title>
+      <link>https://www.asana.com/jobs/apply/8414889?gh_jid=8414889</link>
+      <guid isPermaLink="false">greenhouse:asana:8414889</guid>
+      <pubDate>Mon, 21 Dec 2026 20:59:42 GMT</pubDate>
+      <category>Sales</category>
+      <description>Asana · US NY - Remote · Sales</description>
+    </item>
+    <item>
+      <title>Quality Engineer II at AllTrails</title>
+      <link>https://jobs.lever.co/alltrails/901de36d-de81-48ee-afd3-c5791edd6f2d</link>
+      <guid isPermaLink="false">lever:alltrails:901de36d-de81-48ee-afd3-c5791edd6f2d</guid>
+      <pubDate>Mon, 21 Dec 2026 20:56:49 GMT</pubDate>
+      <category>Software</category>
+      <description>AllTrails · Remote · USD 110,000–135,000 per year · Software</description>
+    </item>
+    <item>
+      <title>Senior Manager, Benefits at Midi Health</title>
+      <link>https://job-boards.greenhouse.io/midihealth/jobs/4766378005</link>
+      <guid isPermaLink="false">greenhouse:midihealth:4766378005</guid>
+      <pubDate>Mon, 21 Dec 2026 20:53:39 GMT</pubDate>
+      <category>People &amp; HR</category>
+      <description>Midi Health · Remote · People &amp; HR</description>
+    </item>
+    <item>
+      <title>HRBP Sr. Lead at Pinterest</title>
+      <link>https://www.pinterestcareers.com/jobs/?gh_jid=8477738</link>
+      <guid isPermaLink="false">greenhouse:pinterest:8477738</guid>
+      <pubDate>Mon, 21 Dec 2026 20:44:32 GMT</pubDate>
+      <category>Software</category>
+      <description>Pinterest · New York, NY, US; Remote, NY, US · USD 146,561–301,744 per year · Software</description>
+    </item>
+    <item>
+      <title>Social Community Manager at Midi Health</title>
+      <link>https://job-boards.greenhouse.io/midihealth/jobs/4765218005</link>
+      <guid isPermaLink="false">greenhouse:midihealth:4765218005</guid>
+      <pubDate>Mon, 21 Dec 2026 20:21:54 GMT</pubDate>
+      <category>Marketing</category>
+      <description>Midi Health · Remote · Marketing</description>
+    </item>
     <item>
       <title>Senior People Operations Analyst at Midi Health</title>
       <link>https://job-boards.greenhouse.io/midihealth/jobs/4766352005</link>
       <guid isPermaLink="false">greenhouse:midihealth:4766352005</guid>
       <pubDate>Mon, 21 Dec 2026 20:16:30 GMT</pubDate>
       <category>People &amp; HR</category>
-      <description>Midi Health · remote · People &amp; HR</description>
+      <description>Midi Health · Remote · People &amp; HR</description>
     </item>
     <item>
       <title>Recruiting Coordinator at Talkiatry</title>
@@ -1197,7 +1501,7 @@
       <guid isPermaLink="false">greenhouse:alloy:8993544002</guid>
       <pubDate>Fri, 18 Dec 2026 20:34:53 GMT</pubDate>
       <category>Finance</category>
-      <description>Alloy · Remote, United States · Finance</description>
+      <description>Alloy · Remote, PT · Finance</description>
     </item>
     <item>
       <title>Software Engineer (L2) Supernetwork at Twilio</title>
@@ -1728,14 +2032,6 @@
       <description>Reddit · Remote - Ireland · Operations</description>
     </item>
     <item>
-      <title>Senior Accountant at Cohere</title>
-      <link>https://jobs.ashbyhq.com/cohere/2dc422bb-6759-4867-afb6-dc074af9ae58</link>
-      <guid isPermaLink="false">ashby:cohere:2dc422bb-6759-4867-afb6-dc074af9ae58</guid>
-      <pubDate>Fri, 18 Dec 2026 14:58:17 GMT</pubDate>
-      <category>Finance</category>
-      <description>Cohere · Remote (San Francisco) · CAD 150,000–195,000 per year · Finance</description>
-    </item>
-    <item>
       <title>Enterprise Account Executive US East (Remote US East) at n8n</title>
       <link>https://jobs.ashbyhq.com/n8n/12e7fd49-28e6-4156-b485-abcb14aca6ca</link>
       <guid isPermaLink="false">ashby:n8n:12e7fd49-28e6-4156-b485-abcb14aca6ca</guid>
@@ -2232,14 +2528,6 @@
       <description>ClickHouse · Remote (The Netherlands) · Software</description>
     </item>
     <item>
-      <title>Staff Data Engineer at Wellth</title>
-      <link>https://jobs.ashbyhq.com/wellth/9f259603-15b8-4874-bab7-5e5380abf8fa</link>
-      <guid isPermaLink="false">ashby:wellth:9f259603-15b8-4874-bab7-5e5380abf8fa</guid>
-      <pubDate>Thu, 17 Dec 2026 22:30:33 GMT</pubDate>
-      <category>Data</category>
-      <description>Wellth · Remote · Data</description>
-    </item>
-    <item>
       <title>Senior Manager, Launch and Deployment at EnergyHub</title>
       <link>https://job-boards.greenhouse.io/energyhub/jobs/8985397002</link>
       <guid isPermaLink="false">greenhouse:energyhub:8985397002</guid>
@@ -2262,14 +2550,6 @@
       <pubDate>Thu, 17 Dec 2026 22:23:09 GMT</pubDate>
       <category>Sales</category>
       <description>ClickUp · Remote (United States) · USD 80,000–100,000 per year · Sales</description>
-    </item>
-    <item>
-      <title>Senior Data Engineer at Wellth</title>
-      <link>https://jobs.ashbyhq.com/wellth/d24796b2-3b00-474e-a20f-ce6a4d7d1eeb</link>
-      <guid isPermaLink="false">ashby:wellth:d24796b2-3b00-474e-a20f-ce6a4d7d1eeb</guid>
-      <pubDate>Thu, 17 Dec 2026 22:13:23 GMT</pubDate>
-      <category>Data</category>
-      <description>Wellth · Remote · Data</description>
     </item>
     <item>
       <title>Senior Product Marketing Engineer, Postgres at ClickHouse</title>
@@ -5478,702 +5758,6 @@
       <pubDate>Tue, 15 Dec 2026 04:00:21 GMT</pubDate>
       <category>Sales</category>
       <description>Omni · Remote - US · USD 240,000–300,000 per year · Sales</description>
-    </item>
-    <item>
-      <title>Business Development Representative (PST) at Equip Health</title>
-      <link>https://jobs.ashbyhq.com/equip/20d714b4-8ffd-4062-af94-70881281bd37</link>
-      <guid isPermaLink="false">ashby:equip:20d714b4-8ffd-4062-af94-70881281bd37</guid>
-      <pubDate>Tue, 15 Dec 2026 02:14:36 GMT</pubDate>
-      <category>Sales</category>
-      <description>Equip Health · Remote, United States · USD 65,000 per year · Sales</description>
-    </item>
-    <item>
-      <title>Senior Software Engineer, DOM LWS at Mozilla</title>
-      <link>https://job-boards.greenhouse.io/mozilla/jobs/8468972</link>
-      <guid isPermaLink="false">greenhouse:mozilla:8468972</guid>
-      <pubDate>Tue, 15 Dec 2026 01:31:51 GMT</pubDate>
-      <category>Software</category>
-      <description>Mozilla · Remote UK · GBP 65,550–87,400 per year · Software</description>
-    </item>
-    <item>
-      <title>Staff Product Manager, Agentic Browsing at Mozilla</title>
-      <link>https://job-boards.greenhouse.io/mozilla/jobs/8396187</link>
-      <guid isPermaLink="false">greenhouse:mozilla:8396187</guid>
-      <pubDate>Tue, 15 Dec 2026 01:30:41 GMT</pubDate>
-      <category>Product</category>
-      <description>Mozilla · Remote Canada · CAD 128,000–171,000 per year · Product</description>
-    </item>
-    <item>
-      <title>Staff Product Manager, Agentic Browsing at Mozilla</title>
-      <link>https://job-boards.greenhouse.io/mozilla/jobs/8107460</link>
-      <guid isPermaLink="false">greenhouse:mozilla:8107460</guid>
-      <pubDate>Tue, 15 Dec 2026 01:30:39 GMT</pubDate>
-      <category>Product</category>
-      <description>Mozilla · Remote US · USD 170,000–220,000 per year · Product</description>
-    </item>
-    <item>
-      <title>Regional Sales Director, Public Sector (ANZ) at Cognition</title>
-      <link>https://jobs.ashbyhq.com/cognition/b2228333-0aef-4ca3-806d-9592120fcf29</link>
-      <guid isPermaLink="false">ashby:cognition:b2228333-0aef-4ca3-806d-9592120fcf29</guid>
-      <pubDate>Tue, 15 Dec 2026 01:04:00 GMT</pubDate>
-      <category>Sales</category>
-      <description>Cognition · Remote (Sydney) · Sales</description>
-    </item>
-    <item>
-      <title>Solutions Consultant at Iterable</title>
-      <link>https://jobs.ashbyhq.com/iterable/64d9398d-fbaf-4ba6-8f96-1fe578ca113b</link>
-      <guid isPermaLink="false">ashby:iterable:64d9398d-fbaf-4ba6-8f96-1fe578ca113b</guid>
-      <pubDate>Tue, 15 Dec 2026 00:58:59 GMT</pubDate>
-      <category>Sales</category>
-      <description>Iterable · REMOTE - US · USD 194,000–274,000 per year · Sales</description>
-    </item>
-    <item>
-      <title>Account Director, Majors (ANZ) at Cognition</title>
-      <link>https://jobs.ashbyhq.com/cognition/19c8ce3e-e867-43ae-a8ff-2653aac51681</link>
-      <guid isPermaLink="false">ashby:cognition:19c8ce3e-e867-43ae-a8ff-2653aac51681</guid>
-      <pubDate>Tue, 15 Dec 2026 00:55:43 GMT</pubDate>
-      <category>Sales</category>
-      <description>Cognition · Remote (Sydney) · Sales</description>
-    </item>
-    <item>
-      <title>Account Director, Enterprise (ANZ) at Cognition</title>
-      <link>https://jobs.ashbyhq.com/cognition/471a258c-8d3e-4be9-8597-fda98c739eed</link>
-      <guid isPermaLink="false">ashby:cognition:471a258c-8d3e-4be9-8597-fda98c739eed</guid>
-      <pubDate>Tue, 15 Dec 2026 00:55:33 GMT</pubDate>
-      <category>Sales</category>
-      <description>Cognition · Remote (Sydney) · Sales</description>
-    </item>
-    <item>
-      <title>Regional Alliance Manager, Enterprise West at Okta</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8486450</link>
-      <guid isPermaLink="false">greenhouse:okta:8486450</guid>
-      <pubDate>Tue, 15 Dec 2026 00:53:09 GMT</pubDate>
-      <category>Software</category>
-      <description>Okta · Bellevue, WA, United States; Colorado Remote; Oregon Remote; San Francisco, CA, United States · USD 224,000–308,000 per year · Software</description>
-    </item>
-    <item>
-      <title>Supplier Quality Engineer (Electronic Focus) at Satellogic</title>
-      <link>https://satellogic.bamboohr.com/careers/612</link>
-      <guid isPermaLink="false">bamboohr:satellogic:612</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Software</category>
-      <description>Satellogic · Remote (Barcelona, Spain) · Software</description>
-    </item>
-    <item>
-      <title>Senior Developer Success Engineer at Temporal</title>
-      <link>https://jobs.ashbyhq.com/temporal/c20d9daa-7338-421f-8349-99a09235a39e</link>
-      <guid isPermaLink="false">ashby:temporal:c20d9daa-7338-421f-8349-99a09235a39e</guid>
-      <pubDate>Mon, 14 Dec 2026 23:39:42 GMT</pubDate>
-      <category>Software</category>
-      <description>Temporal · United Kingdom (Remote) · GBP 83,000–121,000 per year · Software</description>
-    </item>
-    <item>
-      <title>VP, Commercial Sales - Employers at Galileo Health</title>
-      <link>https://job-boards.greenhouse.io/galileo/jobs/8986128002</link>
-      <guid isPermaLink="false">greenhouse:galileo:8986128002</guid>
-      <pubDate>Mon, 14 Dec 2026 23:36:09 GMT</pubDate>
-      <category>Sales</category>
-      <description>Galileo Health · Remote, United States · Sales</description>
-    </item>
-    <item>
-      <title>PMM - Events &amp; Integrated Campaigns at Tailscale</title>
-      <link>https://job-boards.greenhouse.io/tailscale/jobs/4764527005</link>
-      <guid isPermaLink="false">greenhouse:tailscale:4764527005</guid>
-      <pubDate>Mon, 14 Dec 2026 23:15:55 GMT</pubDate>
-      <category>Marketing</category>
-      <description>Tailscale · Remote (United States) · USD 118,000–148,000 per year · Marketing</description>
-    </item>
-    <item>
-      <title>PMM - Events &amp; Integrated Campaigns at Tailscale</title>
-      <link>https://job-boards.greenhouse.io/tailscale/jobs/4764509005</link>
-      <guid isPermaLink="false">greenhouse:tailscale:4764509005</guid>
-      <pubDate>Mon, 14 Dec 2026 23:15:53 GMT</pubDate>
-      <category>Marketing</category>
-      <description>Tailscale · Remote (Canada) · CAD 158,120–198,320 per year · Marketing</description>
-    </item>
-    <item>
-      <title>Public Sector Partnerships - US at ElevenLabs</title>
-      <link>https://jobs.ashbyhq.com/ElevenLabs/71b1f886-593a-43a3-86db-1ab8e2a83496</link>
-      <guid isPermaLink="false">ashby:elevenlabs:71b1f886-593a-43a3-86db-1ab8e2a83496</guid>
-      <pubDate>Mon, 14 Dec 2026 23:13:04 GMT</pubDate>
-      <category>Sales</category>
-      <description>ElevenLabs · Remote (United States) · Sales</description>
-    </item>
-    <item>
-      <title>Public Sector Partnerships - Australia at ElevenLabs</title>
-      <link>https://jobs.ashbyhq.com/ElevenLabs/445bbe06-55ea-4bce-ac3c-2f4b85841872</link>
-      <guid isPermaLink="false">ashby:elevenlabs:445bbe06-55ea-4bce-ac3c-2f4b85841872</guid>
-      <pubDate>Mon, 14 Dec 2026 23:12:55 GMT</pubDate>
-      <category>Sales</category>
-      <description>ElevenLabs · Remote (Australia) · Sales</description>
-    </item>
-    <item>
-      <title>Senior Payroll Specialist at Ethos</title>
-      <link>https://job-boards.greenhouse.io/ethoslife/jobs/8971617002</link>
-      <guid isPermaLink="false">greenhouse:ethoslife:8971617002</guid>
-      <pubDate>Mon, 14 Dec 2026 23:10:27 GMT</pubDate>
-      <category>Finance</category>
-      <description>Ethos · Remote US · Finance</description>
-    </item>
-    <item>
-      <title>Staff Accountant at Ethos</title>
-      <link>https://job-boards.greenhouse.io/ethoslife/jobs/8981170002</link>
-      <guid isPermaLink="false">greenhouse:ethoslife:8981170002</guid>
-      <pubDate>Mon, 14 Dec 2026 23:06:57 GMT</pubDate>
-      <category>Finance</category>
-      <description>Ethos · Remote US · Finance</description>
-    </item>
-    <item>
-      <title>Sr. People Tech Specialist at Pinterest</title>
-      <link>https://www.pinterestcareers.com/jobs/?gh_jid=8434999</link>
-      <guid isPermaLink="false">greenhouse:pinterest:8434999</guid>
-      <pubDate>Mon, 14 Dec 2026 22:53:14 GMT</pubDate>
-      <category>People &amp; HR</category>
-      <description>Pinterest · San Francisco, CA, US; Remote, US · USD 98,561–202,918 per year · People &amp; HR</description>
-    </item>
-    <item>
-      <title>Sr. People Tech Specialist, Knowledge &amp; Employee Self-Service at Pinterest</title>
-      <link>https://www.pinterestcareers.com/jobs/?gh_jid=8427652</link>
-      <guid isPermaLink="false">greenhouse:pinterest:8427652</guid>
-      <pubDate>Mon, 14 Dec 2026 22:52:59 GMT</pubDate>
-      <category>People &amp; HR</category>
-      <description>Pinterest · San Francisco, CA, US; Remote, US · USD 98,561–202,918 per year · People &amp; HR</description>
-    </item>
-    <item>
-      <title>Senior Research Scientist at Aledade</title>
-      <link>https://jobs.lever.co/aledade/2b78e844-5251-4b91-8312-792908e05a3a</link>
-      <guid isPermaLink="false">lever:aledade:2b78e844-5251-4b91-8312-792908e05a3a</guid>
-      <pubDate>Mon, 14 Dec 2026 22:52:08 GMT</pubDate>
-      <category>Data</category>
-      <description>Aledade · Remote (Washington DC) · Data</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/431c68e0-1e67-4870-b0bb-38beee66925f</link>
-      <guid isPermaLink="false">ashby:sondermind:431c68e0-1e67-4870-b0bb-38beee66925f</guid>
-      <pubDate>Mon, 14 Dec 2026 22:48:35 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Kansas City) · Healthcare</description>
-    </item>
-    <item>
-      <title>RVP, Enterprise Sales, Canada at Motive</title>
-      <link>https://job-boards.greenhouse.io/gomotive/jobs/8879743002</link>
-      <guid isPermaLink="false">greenhouse:gomotive:8879743002</guid>
-      <pubDate>Mon, 14 Dec 2026 22:48:26 GMT</pubDate>
-      <category>Sales</category>
-      <description>Motive · Canada - Remote · CAD 332,000–415,000 per year · Sales</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/454398de-f9f0-4d62-aad9-60860779280e</link>
-      <guid isPermaLink="false">ashby:sondermind:454398de-f9f0-4d62-aad9-60860779280e</guid>
-      <pubDate>Mon, 14 Dec 2026 22:47:52 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Des Moines) · Healthcare</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/90734abc-4cec-4965-8749-df0ae0cd84f3</link>
-      <guid isPermaLink="false">ashby:sondermind:90734abc-4cec-4965-8749-df0ae0cd84f3</guid>
-      <pubDate>Mon, 14 Dec 2026 22:47:00 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Boise) · Healthcare</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/3e6b9c6c-1265-44e4-a364-2a277c882941</link>
-      <guid isPermaLink="false">ashby:sondermind:3e6b9c6c-1265-44e4-a364-2a277c882941</guid>
-      <pubDate>Mon, 14 Dec 2026 22:46:14 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Hartford) · Healthcare</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/c68f28d8-c63a-49f2-b0c6-464d110d697e</link>
-      <guid isPermaLink="false">ashby:sondermind:c68f28d8-c63a-49f2-b0c6-464d110d697e</guid>
-      <pubDate>Mon, 14 Dec 2026 22:44:58 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Wilmington) · Healthcare</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/1de46fb2-d36c-46f2-9929-c8c83a282902</link>
-      <guid isPermaLink="false">ashby:sondermind:1de46fb2-d36c-46f2-9929-c8c83a282902</guid>
-      <pubDate>Mon, 14 Dec 2026 22:44:09 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Little Rock) · Healthcare</description>
-    </item>
-    <item>
-      <title>Principal Customer Success Manager at Intercom</title>
-      <link>https://job-boards.greenhouse.io/intercom/jobs/8486492</link>
-      <guid isPermaLink="false">greenhouse:intercom:8486492</guid>
-      <pubDate>Mon, 14 Dec 2026 22:43:52 GMT</pubDate>
-      <category>Customer success</category>
-      <description>Intercom · New York, New York; USA, Remote · Customer success</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/5b08d29b-02f4-4cd6-987b-134b416cb714</link>
-      <guid isPermaLink="false">ashby:sondermind:5b08d29b-02f4-4cd6-987b-134b416cb714</guid>
-      <pubDate>Mon, 14 Dec 2026 22:43:19 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Madison) · Healthcare</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/08723514-e0a6-4d27-a387-b9886bc6d8e0</link>
-      <guid isPermaLink="false">ashby:sondermind:08723514-e0a6-4d27-a387-b9886bc6d8e0</guid>
-      <pubDate>Mon, 14 Dec 2026 22:42:16 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Tempe) · Healthcare</description>
-    </item>
-    <item>
-      <title>Regional Sales Director, Majors (ANZ) at Cognition</title>
-      <link>https://jobs.ashbyhq.com/cognition/1befc7f8-e2a5-44f4-ad46-0c0b8e5f1e3b</link>
-      <guid isPermaLink="false">ashby:cognition:1befc7f8-e2a5-44f4-ad46-0c0b8e5f1e3b</guid>
-      <pubDate>Mon, 14 Dec 2026 22:41:39 GMT</pubDate>
-      <category>Sales</category>
-      <description>Cognition · Remote (Melbourne) · Sales</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/783add90-0dfd-48ab-8fb7-e605be38dc05</link>
-      <guid isPermaLink="false">ashby:sondermind:783add90-0dfd-48ab-8fb7-e605be38dc05</guid>
-      <pubDate>Mon, 14 Dec 2026 22:41:27 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Houston) · Healthcare</description>
-    </item>
-    <item>
-      <title>Regional Sales Director, Enterprise (ANZ) at Cognition</title>
-      <link>https://jobs.ashbyhq.com/cognition/77b3f474-7876-458c-aff6-6d9ab29f6bf5</link>
-      <guid isPermaLink="false">ashby:cognition:77b3f474-7876-458c-aff6-6d9ab29f6bf5</guid>
-      <pubDate>Mon, 14 Dec 2026 22:41:14 GMT</pubDate>
-      <category>Sales</category>
-      <description>Cognition · Remote (Sydney) · Sales</description>
-    </item>
-    <item>
-      <title>Operations and AI Enablement Manager, Remote at Aledade</title>
-      <link>https://jobs.lever.co/aledade/c9b1675e-7c94-4dcc-bf7d-b639c280bae5</link>
-      <guid isPermaLink="false">lever:aledade:c9b1675e-7c94-4dcc-bf7d-b639c280bae5</guid>
-      <pubDate>Mon, 14 Dec 2026 22:35:40 GMT</pubDate>
-      <category>Software</category>
-      <description>Aledade · Remote (New York, NY) · USD 128,000–173,000 per year · Software</description>
-    </item>
-    <item>
-      <title>Regional Vice President of Sales (ANZ) at Cognition</title>
-      <link>https://jobs.ashbyhq.com/cognition/ef762983-d770-4fd2-9eae-181c9fb787fb</link>
-      <guid isPermaLink="false">ashby:cognition:ef762983-d770-4fd2-9eae-181c9fb787fb</guid>
-      <pubDate>Mon, 14 Dec 2026 22:28:27 GMT</pubDate>
-      <category>Sales</category>
-      <description>Cognition · Remote (Sydney) · Sales</description>
-    </item>
-    <item>
-      <title>QA Manager (AI First) at Unbounce</title>
-      <link>https://job-boards.greenhouse.io/unbounce/jobs/5510708008</link>
-      <guid isPermaLink="false">greenhouse:unbounce:5510708008</guid>
-      <pubDate>Mon, 14 Dec 2026 22:26:51 GMT</pubDate>
-      <category>Software</category>
-      <description>Unbounce · Remote, Canada · Software</description>
-    </item>
-    <item>
-      <title>Senior Manager, Demand Generation at ZoomInfo</title>
-      <link>https://www.zoominfo.com/careers?gh_jid=8980962002</link>
-      <guid isPermaLink="false">greenhouse:zoominfo:8980962002</guid>
-      <pubDate>Mon, 14 Dec 2026 22:23:15 GMT</pubDate>
-      <category>Marketing</category>
-      <description>ZoomInfo · Remote · USD 99,400–156,200 per year · Marketing</description>
-    </item>
-    <item>
-      <title>Partner Account Manager - Jackson MS at Human Interest</title>
-      <link>https://job-boards.greenhouse.io/humaninterest/jobs/8485567</link>
-      <guid isPermaLink="false">greenhouse:humaninterest:8485567</guid>
-      <pubDate>Mon, 14 Dec 2026 22:23:07 GMT</pubDate>
-      <category>Customer success</category>
-      <description>Human Interest · Jackson, MS Remote · Customer success</description>
-    </item>
-    <item>
-      <title>Presales Architect at Twilio</title>
-      <link>https://job-boards.greenhouse.io/twilio/jobs/8485441</link>
-      <guid isPermaLink="false">greenhouse:twilio:8485441</guid>
-      <pubDate>Mon, 14 Dec 2026 22:22:57 GMT</pubDate>
-      <category>Sales</category>
-      <description>Twilio · Remote - Brazil · Sales</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/4b998091-aeaa-468b-9180-95babec4dc0d</link>
-      <guid isPermaLink="false">ashby:sondermind:4b998091-aeaa-468b-9180-95babec4dc0d</guid>
-      <pubDate>Mon, 14 Dec 2026 22:21:16 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Los Angeles) · Healthcare</description>
-    </item>
-    <item>
-      <title>Senior Security Operations Engineer at Cohere</title>
-      <link>https://jobs.ashbyhq.com/cohere/1a765f7b-ba66-43b1-8b17-86467a897ac4</link>
-      <guid isPermaLink="false">ashby:cohere:1a765f7b-ba66-43b1-8b17-86467a897ac4</guid>
-      <pubDate>Mon, 14 Dec 2026 22:19:50 GMT</pubDate>
-      <category>IT &amp; security</category>
-      <description>Cohere · Remote (United States) · USD 195,000–260,000 per year · IT &amp; security</description>
-    </item>
-    <item>
-      <title>APRN Clinical Manager | FT W2 at Allara Health</title>
-      <link>https://jobs.ashbyhq.com/allarahealth/155f7add-b020-4669-80f1-5fede12fd662</link>
-      <guid isPermaLink="false">ashby:allarahealth:155f7add-b020-4669-80f1-5fede12fd662</guid>
-      <pubDate>Mon, 14 Dec 2026 22:17:00 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>Allara Health · Remote (United States) · Healthcare</description>
-    </item>
-    <item>
-      <title>Enterprise Business Development Representative at Garner Health</title>
-      <link>https://job-boards.greenhouse.io/garnerhealth/jobs/6291536004</link>
-      <guid isPermaLink="false">greenhouse:garnerhealth:6291536004</guid>
-      <pubDate>Mon, 14 Dec 2026 22:11:53 GMT</pubDate>
-      <category>Sales</category>
-      <description>Garner Health · Remote · Sales</description>
-    </item>
-    <item>
-      <title>Staff Software Engineer, AI-Native Systems at Wheel</title>
-      <link>https://jobs.ashbyhq.com/wheel/e0995e7f-077b-43e2-b8c6-a45e98ccb77d</link>
-      <guid isPermaLink="false">ashby:wheel:e0995e7f-077b-43e2-b8c6-a45e98ccb77d</guid>
-      <pubDate>Mon, 14 Dec 2026 22:06:32 GMT</pubDate>
-      <category>Software</category>
-      <description>Wheel · Remote, USA · Software</description>
-    </item>
-    <item>
-      <title>Research Scientist at Aledade</title>
-      <link>https://jobs.lever.co/aledade/783573df-ad1f-433e-8ccd-c18071d98229</link>
-      <guid isPermaLink="false">lever:aledade:783573df-ad1f-433e-8ccd-c18071d98229</guid>
-      <pubDate>Mon, 14 Dec 2026 22:04:35 GMT</pubDate>
-      <category>Data</category>
-      <description>Aledade · Remote (Washington DC) · Data</description>
-    </item>
-    <item>
-      <title>Senior Associate, BOR &amp; Tax Operations at Wealthsimple</title>
-      <link>https://jobs.ashbyhq.com/wealthsimple/8f149a4c-f31f-4cee-b00f-3808523264e5</link>
-      <guid isPermaLink="false">ashby:wealthsimple:8f149a4c-f31f-4cee-b00f-3808523264e5</guid>
-      <pubDate>Mon, 14 Dec 2026 22:02:19 GMT</pubDate>
-      <category>Finance</category>
-      <description>Wealthsimple · Remote (Canada) · USD 64,000–80,000 per year · Finance</description>
-    </item>
-    <item>
-      <title>Senior People Operations Generalist at Overstory</title>
-      <link>https://jobs.ashbyhq.com/overstory/395e6170-b602-4785-a12d-686b17341bf0</link>
-      <guid isPermaLink="false">ashby:overstory:395e6170-b602-4785-a12d-686b17341bf0</guid>
-      <pubDate>Mon, 14 Dec 2026 22:00:46 GMT</pubDate>
-      <category>People &amp; HR</category>
-      <description>Overstory · Remote (United States) · People &amp; HR</description>
-    </item>
-    <item>
-      <title>Enterprise Account Executive at Airbyte</title>
-      <link>https://jobs.ashbyhq.com/airbyte/9af619c8-163a-4170-bac6-6ceee93558fe</link>
-      <guid isPermaLink="false">ashby:airbyte:9af619c8-163a-4170-bac6-6ceee93558fe</guid>
-      <pubDate>Mon, 14 Dec 2026 21:49:30 GMT</pubDate>
-      <category>Sales</category>
-      <description>Airbyte · Remote (Toronto) · CAD 290,000–350,000 per year · Sales</description>
-    </item>
-    <item>
-      <title>Senior Software Engineer, Inference Project at Kong</title>
-      <link>https://jobs.ashbyhq.com/kong/1fe4ace8-a6b7-41ae-bd48-0222727ad57b</link>
-      <guid isPermaLink="false">ashby:kong:1fe4ace8-a6b7-41ae-bd48-0222727ad57b</guid>
-      <pubDate>Mon, 14 Dec 2026 21:47:33 GMT</pubDate>
-      <category>Software</category>
-      <description>Kong · Remote (San Francisco, California, United States) · USD 180,000–215,000 per year · Software</description>
-    </item>
-    <item>
-      <title>Sr Technical Program Manager at Aledade</title>
-      <link>https://jobs.lever.co/aledade/025cb37d-0eee-4f93-bf23-190eafe74d57</link>
-      <guid isPermaLink="false">lever:aledade:025cb37d-0eee-4f93-bf23-190eafe74d57</guid>
-      <pubDate>Mon, 14 Dec 2026 21:45:52 GMT</pubDate>
-      <category>Operations</category>
-      <description>Aledade · Remote (Washington DC) · Operations</description>
-    </item>
-    <item>
-      <title>Team Lead, Financial Benefits - Retirement at Justworks</title>
-      <link>https://boards.greenhouse.io/justworks/jobs/8334897?gh_jid=8334897</link>
-      <guid isPermaLink="false">greenhouse:justworks:8334897</guid>
-      <pubDate>Mon, 14 Dec 2026 21:45:17 GMT</pubDate>
-      <category>Finance</category>
-      <description>Justworks · Remote - U.S.A. · Finance</description>
-    </item>
-    <item>
-      <title>Senior Software Engineer - Banking Integration Platform at Mercury</title>
-      <link>https://job-boards.greenhouse.io/mercury/jobs/6292158004</link>
-      <guid isPermaLink="false">greenhouse:mercury:6292158004</guid>
-      <pubDate>Mon, 14 Dec 2026 21:44:53 GMT</pubDate>
-      <category>Software</category>
-      <description>Mercury · San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States · USD 200,700–250,900 per year · Software</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/3c6a52dc-3b50-46bd-95a7-b320745186d5</link>
-      <guid isPermaLink="false">ashby:sondermind:3c6a52dc-3b50-46bd-95a7-b320745186d5</guid>
-      <pubDate>Mon, 14 Dec 2026 21:35:50 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Las Vegas) · Healthcare</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/4f11f668-16f3-4bb6-b341-801281d27758</link>
-      <guid isPermaLink="false">ashby:sondermind:4f11f668-16f3-4bb6-b341-801281d27758</guid>
-      <pubDate>Mon, 14 Dec 2026 21:34:05 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Georgia) · Healthcare</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/85a755f3-1615-44f1-98f0-d7d5f265f931</link>
-      <guid isPermaLink="false">ashby:sondermind:85a755f3-1615-44f1-98f0-d7d5f265f931</guid>
-      <pubDate>Mon, 14 Dec 2026 21:32:34 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Honolulu) · Healthcare</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/6a2776c5-2580-4406-ba3b-ffa014a884d2</link>
-      <guid isPermaLink="false">ashby:sondermind:6a2776c5-2580-4406-ba3b-ffa014a884d2</guid>
-      <pubDate>Mon, 14 Dec 2026 21:30:56 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Chicago) · Healthcare</description>
-    </item>
-    <item>
-      <title>Enterprise Account Executive, Canada at Overstory</title>
-      <link>https://jobs.ashbyhq.com/overstory/82d2ad09-950d-481a-b337-610652069562</link>
-      <guid isPermaLink="false">ashby:overstory:82d2ad09-950d-481a-b337-610652069562</guid>
-      <pubDate>Mon, 14 Dec 2026 21:30:46 GMT</pubDate>
-      <category>Sales</category>
-      <description>Overstory · Remote (Canada) · Sales</description>
-    </item>
-    <item>
-      <title>Solutions Engineer at 360Learning</title>
-      <link>https://jobs.lever.co/360learning/6f46f3b6-0cc8-42e5-b6bf-42963fbeceb0</link>
-      <guid isPermaLink="false">lever:360learning:6f46f3b6-0cc8-42e5-b6bf-42963fbeceb0</guid>
-      <pubDate>Mon, 14 Dec 2026 21:22:57 GMT</pubDate>
-      <category>Sales</category>
-      <description>360Learning · Spain, Remote · Sales</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/502fea27-835c-47ac-80a3-7178294fce0f</link>
-      <guid isPermaLink="false">ashby:sondermind:502fea27-835c-47ac-80a3-7178294fce0f</guid>
-      <pubDate>Mon, 14 Dec 2026 21:21:25 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Boston) · Healthcare</description>
-    </item>
-    <item>
-      <title>Safety Engineer (Backend Leaning) at ElevenLabs</title>
-      <link>https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95</link>
-      <guid isPermaLink="false">ashby:elevenlabs:a787e8ee-f1c4-422d-95f8-61ffd4eefb95</guid>
-      <pubDate>Mon, 14 Dec 2026 21:19:39 GMT</pubDate>
-      <category>Software</category>
-      <description>ElevenLabs · Remote (United Kingdom) · Software</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/380343cb-c8ec-4976-b8fc-855a56dbd64e</link>
-      <guid isPermaLink="false">ashby:sondermind:380343cb-c8ec-4976-b8fc-855a56dbd64e</guid>
-      <pubDate>Mon, 14 Dec 2026 21:18:47 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Louisville) · Healthcare</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/4c75f81a-5c09-4bfa-99c1-ad42e7425fc3</link>
-      <guid isPermaLink="false">ashby:sondermind:4c75f81a-5c09-4bfa-99c1-ad42e7425fc3</guid>
-      <pubDate>Mon, 14 Dec 2026 21:15:30 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Indianapolis) · Healthcare</description>
-    </item>
-    <item>
-      <title>Patient Support Operations Manager at Rula Health</title>
-      <link>https://jobs.ashbyhq.com/rula/c5ecf2c1-094c-431f-8b8b-438063041969</link>
-      <guid isPermaLink="false">ashby:rula:c5ecf2c1-094c-431f-8b8b-438063041969</guid>
-      <pubDate>Mon, 14 Dec 2026 21:15:05 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>Rula Health · Remote - United States · USD 118,000–136,800 per year · Healthcare</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/be336e62-88fd-4506-b93c-6365ab20bdaa</link>
-      <guid isPermaLink="false">ashby:sondermind:be336e62-88fd-4506-b93c-6365ab20bdaa</guid>
-      <pubDate>Mon, 14 Dec 2026 21:14:06 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Eugene) · Healthcare</description>
-    </item>
-    <item>
-      <title>Legal Counsel, Europe at Alpaca</title>
-      <link>https://job-boards.greenhouse.io/alpaca/jobs/6292164004</link>
-      <guid isPermaLink="false">greenhouse:alpaca:6292164004</guid>
-      <pubDate>Mon, 14 Dec 2026 21:13:44 GMT</pubDate>
-      <category>Legal</category>
-      <description>Alpaca · Remote - Europe · Legal</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/fbe1a44f-160c-43a3-8a67-e12f95900722</link>
-      <guid isPermaLink="false">ashby:sondermind:fbe1a44f-160c-43a3-8a67-e12f95900722</guid>
-      <pubDate>Mon, 14 Dec 2026 21:12:16 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Annapolis) · Healthcare</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/e621c9c9-7386-483b-8c1d-6cad236ccb94</link>
-      <guid isPermaLink="false">ashby:sondermind:e621c9c9-7386-483b-8c1d-6cad236ccb94</guid>
-      <pubDate>Mon, 14 Dec 2026 21:10:49 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Huntsville) · Healthcare</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/daa3f910-a5ac-4699-990e-e431a5811b60</link>
-      <guid isPermaLink="false">ashby:sondermind:daa3f910-a5ac-4699-990e-e431a5811b60</guid>
-      <pubDate>Mon, 14 Dec 2026 21:08:54 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Kansas City) · Healthcare</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/60cd31ba-af94-48ba-b845-22536d2c704d</link>
-      <guid isPermaLink="false">ashby:sondermind:60cd31ba-af94-48ba-b845-22536d2c704d</guid>
-      <pubDate>Mon, 14 Dec 2026 21:06:19 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Oklahoma City) · Healthcare</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/eb8fca85-f35d-454c-98bf-b6bba1ae2e96</link>
-      <guid isPermaLink="false">ashby:sondermind:eb8fca85-f35d-454c-98bf-b6bba1ae2e96</guid>
-      <pubDate>Mon, 14 Dec 2026 21:04:42 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Richmond) · Healthcare</description>
-    </item>
-    <item>
-      <title>CAO Transformation Program Manager at Pinterest</title>
-      <link>https://www.pinterestcareers.com/jobs/?gh_jid=8444348</link>
-      <guid isPermaLink="false">greenhouse:pinterest:8444348</guid>
-      <pubDate>Mon, 14 Dec 2026 21:03:23 GMT</pubDate>
-      <category>Operations</category>
-      <description>Pinterest · Chicago, IL, US; Remote, US · USD 110,494–227,486 per year · Operations</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/37938286-622c-4e3f-b76c-c2326f3ae013</link>
-      <guid isPermaLink="false">ashby:sondermind:37938286-622c-4e3f-b76c-c2326f3ae013</guid>
-      <pubDate>Mon, 14 Dec 2026 21:02:22 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Albuquerque) · Healthcare</description>
-    </item>
-    <item>
-      <title>Principal Engineer, Enterprise Scalability - Remote at Klaviyo</title>
-      <link>https://www.klaviyo.com/careers/jobs/8234819003?gh_jid=8234819003</link>
-      <guid isPermaLink="false">greenhouse:klaviyo:8234819003</guid>
-      <pubDate>Mon, 14 Dec 2026 21:01:26 GMT</pubDate>
-      <category>Software</category>
-      <description>Klaviyo · Remote (Chicago, IL; Denver, CO; New York, NY) · USD 244,000–366,000 per year · Software</description>
-    </item>
-    <item>
-      <title>Content Marketing Manager at Salesloft</title>
-      <link>https://www.salesloft.com/company/careers?gh_jid=8477659</link>
-      <guid isPermaLink="false">greenhouse:salesloft:8477659</guid>
-      <pubDate>Mon, 14 Dec 2026 21:00:47 GMT</pubDate>
-      <category>Marketing</category>
-      <description>Salesloft · United States, Remote · USD 80,000–94,000 per year · Marketing</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/7e43713d-d44d-4aff-9a16-85454d44f69e</link>
-      <guid isPermaLink="false">ashby:sondermind:7e43713d-d44d-4aff-9a16-85454d44f69e</guid>
-      <pubDate>Mon, 14 Dec 2026 21:00:25 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Colorado Springs) · Healthcare</description>
-    </item>
-    <item>
-      <title>Licensed Mental Health Therapist at SonderMind</title>
-      <link>https://jobs.ashbyhq.com/Sondermind/cb83533d-b1f3-4b91-a008-83467f0b0df5</link>
-      <guid isPermaLink="false">ashby:sondermind:cb83533d-b1f3-4b91-a008-83467f0b0df5</guid>
-      <pubDate>Mon, 14 Dec 2026 20:58:17 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>SonderMind · Remote (Seattle) · Healthcare</description>
-    </item>
-    <item>
-      <title>Fraud Surveillance Analyst II at Alpaca</title>
-      <link>https://job-boards.greenhouse.io/alpaca/jobs/6292156004</link>
-      <guid isPermaLink="false">greenhouse:alpaca:6292156004</guid>
-      <pubDate>Mon, 14 Dec 2026 20:56:11 GMT</pubDate>
-      <category>Operations</category>
-      <description>Alpaca · Remote - North America · Operations</description>
-    </item>
-    <item>
-      <title>People Operations Specialist, Offboarding at Stripe</title>
-      <link>https://stripe.com/jobs/search?gh_jid=8438352</link>
-      <guid isPermaLink="false">greenhouse:stripe:8438352</guid>
-      <pubDate>Mon, 14 Dec 2026 20:55:25 GMT</pubDate>
-      <category>People &amp; HR</category>
-      <description>Stripe · Remote California, USA · People &amp; HR</description>
-    </item>
-    <item>
-      <title>Senior Events Manager at Circle</title>
-      <link>https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc</link>
-      <guid isPermaLink="false">ashby:circle:e6884bd5-e1a3-4772-bd86-f6b878c18bbc</guid>
-      <pubDate>Mon, 14 Dec 2026 20:51:44 GMT</pubDate>
-      <category>Marketing</category>
-      <description>Circle · Anywhere · USD 135,000–138,000 per year · Marketing</description>
-    </item>
-    <item>
-      <title>Trade Surveillance Analyst II at Alpaca</title>
-      <link>https://job-boards.greenhouse.io/alpaca/jobs/6292147004</link>
-      <guid isPermaLink="false">greenhouse:alpaca:6292147004</guid>
-      <pubDate>Mon, 14 Dec 2026 20:46:20 GMT</pubDate>
-      <category>Operations</category>
-      <description>Alpaca · Remote - North America · Operations</description>
-    </item>
-    <item>
-      <title>Solutions Engineer at 360Learning</title>
-      <link>https://jobs.lever.co/360learning/7fa19fc2-1dae-4d92-9f4b-eba863db5e9c</link>
-      <guid isPermaLink="false">lever:360learning:7fa19fc2-1dae-4d92-9f4b-eba863db5e9c</guid>
-      <pubDate>Mon, 14 Dec 2026 20:40:28 GMT</pubDate>
-      <category>Sales</category>
-      <description>360Learning · Paris, Remote · Sales</description>
-    </item>
-    <item>
-      <title>Senior Digital Product Manager at Blueland</title>
-      <link>https://job-boards.greenhouse.io/blueland/jobs/4551920009</link>
-      <guid isPermaLink="false">greenhouse:blueland:4551920009</guid>
-      <pubDate>Mon, 14 Dec 2026 20:38:07 GMT</pubDate>
-      <category>Product</category>
-      <description>Blueland · Remote · Product</description>
-    </item>
-    <item>
-      <title>Senior Manager of Public Sector, Professional Services at GitLab</title>
-      <link>https://job-boards.greenhouse.io/gitlab/jobs/8980155002</link>
-      <guid isPermaLink="false">greenhouse:gitlab:8980155002</guid>
-      <pubDate>Mon, 14 Dec 2026 20:37:02 GMT</pubDate>
-      <category>Software</category>
-      <description>GitLab · Remote, United States · USD 161,280–271,680 per year · Software</description>
-    </item>
-    <item>
-      <title>Product Manager, Detection and Surveillance at Alpaca</title>
-      <link>https://job-boards.greenhouse.io/alpaca/jobs/6285888004</link>
-      <guid isPermaLink="false">greenhouse:alpaca:6285888004</guid>
-      <pubDate>Mon, 14 Dec 2026 20:30:30 GMT</pubDate>
-      <category>Product</category>
-      <description>Alpaca · Remote - Americas · Product</description>
-    </item>
-    <item>
-      <title>Senior Air Quality Consultant – Energy &amp; Power at Woodard &amp; Curran</title>
-      <link>https://jobs.lever.co/woodardcurran/c8e27c5c-9222-4ca8-a84a-474e7cd8294a</link>
-      <guid isPermaLink="false">lever:woodardcurran:c8e27c5c-9222-4ca8-a84a-474e7cd8294a</guid>
-      <pubDate>Mon, 14 Dec 2026 20:24:16 GMT</pubDate>
-      <category>Environmental science</category>
-      <description>Woodard &amp; Curran · Virtual · USD 125,000–175,000 per year · Environmental science</description>
-    </item>
-    <item>
-      <title>DevSecOps Engineer at Alpaca</title>
-      <link>https://job-boards.greenhouse.io/alpaca/jobs/6289969004</link>
-      <guid isPermaLink="false">greenhouse:alpaca:6289969004</guid>
-      <pubDate>Mon, 14 Dec 2026 20:22:32 GMT</pubDate>
-      <category>Software</category>
-      <description>Alpaca · Remote - Americas · Software</description>
     </item>
   </channel>
 </rss>
