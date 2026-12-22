@@ -6,7 +6,39 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 02:43:39 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:27:10 GMT</lastBuildDate>
+    <item>
+      <title>Financial Product Specialist II (ENT) at Motive</title>
+      <link>https://job-boards.greenhouse.io/gomotive/jobs/8939035002</link>
+      <guid isPermaLink="false">greenhouse:gomotive:8939035002</guid>
+      <pubDate>Tue, 22 Dec 2026 08:25:02 GMT</pubDate>
+      <category>Finance</category>
+      <description>Motive · Pakistan - Remote · Finance</description>
+    </item>
+    <item>
+      <title>Customer Success Manager at Redis</title>
+      <link>https://jobs.ashbyhq.com/Redis/c80f2820-1ef0-4383-9426-0aff938ab2b1</link>
+      <guid isPermaLink="false">ashby:redis:c80f2820-1ef0-4383-9426-0aff938ab2b1</guid>
+      <pubDate>Tue, 22 Dec 2026 07:48:58 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Redis · Remote (Bulgaria) · Customer success</description>
+    </item>
+    <item>
+      <title>Account Executive, Scale at Braze</title>
+      <link>https://job-boards.greenhouse.io/braze/jobs/8506442</link>
+      <guid isPermaLink="false">greenhouse:braze:8506442</guid>
+      <pubDate>Tue, 22 Dec 2026 07:48:44 GMT</pubDate>
+      <category>Sales</category>
+      <description>Braze · Remote - Israel · Sales</description>
+    </item>
+    <item>
+      <title>Sr. Technical Program Manager at Pinterest</title>
+      <link>https://www.pinterestcareers.com/jobs/?gh_jid=8474066</link>
+      <guid isPermaLink="false">greenhouse:pinterest:8474066</guid>
+      <pubDate>Tue, 22 Dec 2026 03:10:21 GMT</pubDate>
+      <category>Operations</category>
+      <description>Pinterest · Palo Alto, CA, US; Remote, US · USD 123,684–254,644 per year · Operations</description>
+    </item>
     <item>
       <title>Staff Product Manager &amp; Software Engineer, Infrastructure Efficiency at Squarespace</title>
       <link>http://www.squarespace.com/about/careers?gh_jid=8507626</link>
@@ -3552,6 +3584,14 @@
       <description>Datadog · Thailand, Remote · Sales</description>
     </item>
     <item>
+      <title>Software Engineer, Developer Experience - India at JumpCloud</title>
+      <link>https://jobs.lever.co/jumpcloud/c8ecd304-2d2c-40a2-81d2-17f41e1d6426</link>
+      <guid isPermaLink="false">lever:jumpcloud:c8ecd304-2d2c-40a2-81d2-17f41e1d6426</guid>
+      <pubDate>Thu, 17 Dec 2026 05:34:26 GMT</pubDate>
+      <category>Software</category>
+      <description>JumpCloud · Bangalore, India - Remote · Software</description>
+    </item>
+    <item>
       <title>Staff Product Manager, Product-Led Growth at Headway</title>
       <link>https://jobs.ashbyhq.com/headway/acf7b4b9-b820-4765-966a-9c7b065bf9f5</link>
       <guid isPermaLink="false">ashby:headway:acf7b4b9-b820-4765-966a-9c7b065bf9f5</guid>
@@ -5606,158 +5646,6 @@
       <pubDate>Tue, 15 Dec 2026 10:38:26 GMT</pubDate>
       <category>Software</category>
       <description>Supabase · Remote, AMER · Software</description>
-    </item>
-    <item>
-      <title>Direct Mail &amp; Gifting Specialist at Motive</title>
-      <link>https://job-boards.greenhouse.io/gomotive/jobs/8976376002</link>
-      <guid isPermaLink="false">greenhouse:gomotive:8976376002</guid>
-      <pubDate>Tue, 15 Dec 2026 10:20:56 GMT</pubDate>
-      <category>Marketing</category>
-      <description>Motive · Pakistan - Remote · Marketing</description>
-    </item>
-    <item>
-      <title>Senior Solutions Engineer | UK | Remote at Grafana Labs</title>
-      <link>https://job-boards.greenhouse.io/grafanalabs/jobs/6292935004</link>
-      <guid isPermaLink="false">greenhouse:grafanalabs:6292935004</guid>
-      <pubDate>Tue, 15 Dec 2026 10:16:39 GMT</pubDate>
-      <category>Sales</category>
-      <description>Grafana Labs · United Kingdom (Remote) · Sales</description>
-    </item>
-    <item>
-      <title>Deployment Strategist | Remote | US East Coast at n8n</title>
-      <link>https://jobs.ashbyhq.com/n8n/58ff2bb3-d077-4d99-9ce3-d60739f09e6a</link>
-      <guid isPermaLink="false">ashby:n8n:58ff2bb3-d077-4d99-9ce3-d60739f09e6a</guid>
-      <pubDate>Tue, 15 Dec 2026 09:29:28 GMT</pubDate>
-      <category>Sales</category>
-      <description>n8n · Remote (Massachusetts, United States) · Sales</description>
-    </item>
-    <item>
-      <title>Senior Lifecycle Operations Specialist at Motive</title>
-      <link>https://job-boards.greenhouse.io/gomotive/jobs/8976379002</link>
-      <guid isPermaLink="false">greenhouse:gomotive:8976379002</guid>
-      <pubDate>Tue, 15 Dec 2026 09:08:11 GMT</pubDate>
-      <category>Operations</category>
-      <description>Motive · Remote - Islamabad &amp; Lahore · Operations</description>
-    </item>
-    <item>
-      <title>Senior Renewals Manager - France at GitLab</title>
-      <link>https://job-boards.greenhouse.io/gitlab/jobs/8985127002</link>
-      <guid isPermaLink="false">greenhouse:gitlab:8985127002</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:39 GMT</pubDate>
-      <category>Software</category>
-      <description>GitLab · Remote Ireland; Remote, France; Remote, Germany; Remote, Spain; Remote, United Kingdom · Software</description>
-    </item>
-    <item>
-      <title>Head of Compliance &amp; MLRO (UAE) at Alpaca</title>
-      <link>https://job-boards.greenhouse.io/alpaca/jobs/6292914004</link>
-      <guid isPermaLink="false">greenhouse:alpaca:6292914004</guid>
-      <pubDate>Tue, 15 Dec 2026 08:34:08 GMT</pubDate>
-      <category>Legal</category>
-      <description>Alpaca · Remote · Legal</description>
-    </item>
-    <item>
-      <title>Solutions Architect, UK at Cohere</title>
-      <link>https://jobs.ashbyhq.com/cohere/a9420178-61fd-465c-adc2-3d66371af177</link>
-      <guid isPermaLink="false">ashby:cohere:a9420178-61fd-465c-adc2-3d66371af177</guid>
-      <pubDate>Tue, 15 Dec 2026 08:33:42 GMT</pubDate>
-      <category>Sales</category>
-      <description>Cohere · Remote (United Kingdom) · Sales</description>
-    </item>
-    <item>
-      <title>Partner Solutions Architect, UAE at Cohere</title>
-      <link>https://jobs.ashbyhq.com/cohere/55505e1f-eda4-4680-a382-ac4151380ee4</link>
-      <guid isPermaLink="false">ashby:cohere:55505e1f-eda4-4680-a382-ac4151380ee4</guid>
-      <pubDate>Tue, 15 Dec 2026 08:32:09 GMT</pubDate>
-      <category>Sales</category>
-      <description>Cohere · Remote (Dubai) · Sales</description>
-    </item>
-    <item>
-      <title>Solutions Architect, Spain at Cohere</title>
-      <link>https://jobs.ashbyhq.com/cohere/1fbaaa8d-8479-4829-95d0-1b94de89a903</link>
-      <guid isPermaLink="false">ashby:cohere:1fbaaa8d-8479-4829-95d0-1b94de89a903</guid>
-      <pubDate>Tue, 15 Dec 2026 08:31:59 GMT</pubDate>
-      <category>Sales</category>
-      <description>Cohere · Remote (Spain) · Sales</description>
-    </item>
-    <item>
-      <title>Solutions Architect, Benelux at Cohere</title>
-      <link>https://jobs.ashbyhq.com/cohere/dfbbab9a-cf3e-4907-b566-f8c200fac816</link>
-      <guid isPermaLink="false">ashby:cohere:dfbbab9a-cf3e-4907-b566-f8c200fac816</guid>
-      <pubDate>Tue, 15 Dec 2026 08:31:36 GMT</pubDate>
-      <category>Sales</category>
-      <description>Cohere · Remote (Netherlands) · Sales</description>
-    </item>
-    <item>
-      <title>Senior PR Manager, Europe at Wellhub</title>
-      <link>https://job-boards.greenhouse.io/gympass/jobs/8970248002</link>
-      <guid isPermaLink="false">greenhouse:gympass:8970248002</guid>
-      <pubDate>Tue, 15 Dec 2026 07:56:13 GMT</pubDate>
-      <category>Marketing</category>
-      <description>Wellhub · UK (remote) · Marketing</description>
-    </item>
-    <item>
-      <title>Senior Machine Learning Platform Engineer at Reddit</title>
-      <link>https://job-boards.greenhouse.io/reddit/jobs/8486996</link>
-      <guid isPermaLink="false">greenhouse:reddit:8486996</guid>
-      <pubDate>Tue, 15 Dec 2026 07:29:35 GMT</pubDate>
-      <category>Data</category>
-      <description>Reddit · Remote - United States · USD 216,700–303,400 per year · Data</description>
-    </item>
-    <item>
-      <title>Machine Learning Platform Engineer at Reddit</title>
-      <link>https://job-boards.greenhouse.io/reddit/jobs/8486997</link>
-      <guid isPermaLink="false">greenhouse:reddit:8486997</guid>
-      <pubDate>Tue, 15 Dec 2026 07:29:32 GMT</pubDate>
-      <category>Data</category>
-      <description>Reddit · Remote - United States · USD 185,800–260,100 per year · Data</description>
-    </item>
-    <item>
-      <title>Senior Director, Product Design and Pricing Actuary at Ethos</title>
-      <link>https://job-boards.greenhouse.io/ethoslife/jobs/8976535002</link>
-      <guid isPermaLink="false">greenhouse:ethoslife:8976535002</guid>
-      <pubDate>Tue, 15 Dec 2026 07:12:10 GMT</pubDate>
-      <category>Design</category>
-      <description>Ethos · Remote US · Design</description>
-    </item>
-    <item>
-      <title>Senior Solutions Architect (Japan) at GitLab</title>
-      <link>https://job-boards.greenhouse.io/gitlab/jobs/8977490002</link>
-      <guid isPermaLink="false">greenhouse:gitlab:8977490002</guid>
-      <pubDate>Tue, 15 Dec 2026 06:46:06 GMT</pubDate>
-      <category>Sales</category>
-      <description>GitLab · Remote, Japan · Sales</description>
-    </item>
-    <item>
-      <title>Strategic Account Executive, Financial Services - US Central at GitLab</title>
-      <link>https://job-boards.greenhouse.io/gitlab/jobs/8897559002</link>
-      <guid isPermaLink="false">greenhouse:gitlab:8897559002</guid>
-      <pubDate>Tue, 15 Dec 2026 04:34:02 GMT</pubDate>
-      <category>Sales</category>
-      <description>GitLab · Remote, United States · USD 114,800–186,600 per year · Sales</description>
-    </item>
-    <item>
-      <title>New Business Account Executive at Twilio</title>
-      <link>https://job-boards.greenhouse.io/twilio/jobs/8476045</link>
-      <guid isPermaLink="false">greenhouse:twilio:8476045</guid>
-      <pubDate>Tue, 15 Dec 2026 04:18:20 GMT</pubDate>
-      <category>Sales</category>
-      <description>Twilio · Remote - Singapore · Sales</description>
-    </item>
-    <item>
-      <title>Infrastructure Partnership Delivery Lead at OpenAI</title>
-      <link>https://jobs.ashbyhq.com/openai/176b9de4-a5cf-4655-987c-872da1f5fe57</link>
-      <guid isPermaLink="false">ashby:openai:176b9de4-a5cf-4655-987c-872da1f5fe57</guid>
-      <pubDate>Tue, 15 Dec 2026 04:05:29 GMT</pubDate>
-      <category>Sales</category>
-      <description>OpenAI · US - Remote · USD 226,000–378,000 per year · Sales</description>
-    </item>
-    <item>
-      <title>Staff Solutions Engineer, Public Sector at Omni</title>
-      <link>https://jobs.ashbyhq.com/omni/292cfeb3-e137-40de-8d87-4310e5a76917</link>
-      <guid isPermaLink="false">ashby:omni:292cfeb3-e137-40de-8d87-4310e5a76917</guid>
-      <pubDate>Tue, 15 Dec 2026 04:00:21 GMT</pubDate>
-      <category>Sales</category>
-      <description>Omni · Remote - US · USD 240,000–300,000 per year · Sales</description>
     </item>
   </channel>
 </rss>

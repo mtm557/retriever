@@ -1,11 +1,92 @@
 {
-  "generatedAt": "2026-12-22T02:43:39.096Z",
+  "generatedAt": "2026-12-22T10:27:10.412Z",
   "sample": false,
   "companyCount": 508,
   "failedCompanies": [
+    "ClimateWorks Foundation",
+    "InfluenceMap",
     "DriveWealth"
   ],
   "jobs": [
+    {
+      "id": "greenhouse:gomotive:8939035002",
+      "title": "Financial Product Specialist II (ENT)",
+      "company": "Motive",
+      "companyKey": "greenhouse:gomotive",
+      "location": "Pakistan - Remote",
+      "url": "https://job-boards.greenhouse.io/gomotive/jobs/8939035002",
+      "department": "Financial Products S&M",
+      "type": "",
+      "field": "Finance",
+      "level": "Mid level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-22T08:25:02.000Z",
+      "firstSeen": "2026-12-22T10:27:10.412Z"
+    },
+    {
+      "id": "ashby:redis:c80f2820-1ef0-4383-9426-0aff938ab2b1",
+      "title": "Customer Success Manager",
+      "company": "Redis",
+      "companyKey": "ashby:redis",
+      "location": "Remote (Bulgaria)",
+      "url": "https://jobs.ashbyhq.com/Redis/c80f2820-1ef0-4383-9426-0aff938ab2b1",
+      "department": "Customer Org",
+      "type": "Full-time",
+      "field": "Customer success",
+      "level": "Mid level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-22T07:48:58.034Z",
+      "firstSeen": "2026-12-22T10:27:10.412Z"
+    },
+    {
+      "id": "greenhouse:braze:8506442",
+      "title": "Account Executive, Scale",
+      "company": "Braze",
+      "companyKey": "greenhouse:braze",
+      "location": "Remote - Israel",
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8506442",
+      "department": "Sales",
+      "type": "",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-22T07:48:44.000Z",
+      "firstSeen": "2026-12-22T10:27:10.412Z"
+    },
+    {
+      "id": "greenhouse:pinterest:8474066",
+      "title": "Sr. Technical Program Manager",
+      "company": "Pinterest",
+      "companyKey": "greenhouse:pinterest",
+      "location": "Palo Alto, CA, US; Remote, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8474066",
+      "department": "Oversight Engineering",
+      "type": "",
+      "field": "Operations",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 123684,
+        "max": 254644,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-22T03:10:21.000Z",
+      "firstSeen": "2026-12-22T10:27:10.412Z"
+    },
     {
       "id": "greenhouse:squarespace:8507626",
       "title": "Staff Product Manager & Software Engineer, Infrastructure Efficiency",
@@ -9801,6 +9882,26 @@
       "salary": null,
       "postedAt": "2026-12-17T09:48:27.000Z",
       "firstSeen": "2026-12-17T11:03:02.441Z"
+    },
+    {
+      "id": "lever:jumpcloud:c8ecd304-2d2c-40a2-81d2-17f41e1d6426",
+      "title": "Software Engineer, Developer Experience - India",
+      "company": "JumpCloud",
+      "companyKey": "lever:jumpcloud",
+      "location": "Bangalore, India - Remote",
+      "url": "https://jobs.lever.co/jumpcloud/c8ecd304-2d2c-40a2-81d2-17f41e1d6426",
+      "department": "Engineering",
+      "type": "Full Time",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-17T05:34:26.775Z",
+      "firstSeen": "2026-12-22T10:27:10.412Z"
     },
     {
       "id": "ashby:headway:acf7b4b9-b820-4765-966a-9c7b065bf9f5",
@@ -21323,26 +21424,6 @@
       },
       "postedAt": "2026-12-11T23:38:14.247Z",
       "firstSeen": "2026-12-11T23:42:36.899Z"
-    },
-    {
-      "id": "ashby:instructure:c9da6891-512d-4587-9c85-c652b7985fcc",
-      "title": "Legal Counsel, Commercial",
-      "company": "Instructure",
-      "companyKey": "ashby:instructure",
-      "location": "Remote (Colombia)",
-      "url": "https://jobs.ashbyhq.com/instructure/c9da6891-512d-4587-9c85-c652b7985fcc",
-      "department": "General & Administration",
-      "type": "Full-time",
-      "field": "Legal",
-      "level": "Mid level",
-      "regions": [
-        "Latin America"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-11T23:34:24.795Z",
-      "firstSeen": "2026-12-15T07:45:27.434Z"
     },
     {
       "id": "greenhouse:pacaso:6290646004",
@@ -34673,29 +34754,6 @@
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
-      "id": "ashby:talkiatry:740a063b-714f-4638-8284-d5946a3f2e4f",
-      "title": "Director of Clinical Development and Education, Psychiatrist",
-      "company": "Talkiatry",
-      "companyKey": "ashby:talkiatry",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/talkiatry/740a063b-714f-4638-8284-d5946a3f2e4f",
-      "department": "Clinical",
-      "type": "Full-time",
-      "field": "Healthcare",
-      "level": "Senior & lead",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 340000,
-        "max": 340000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-04T22:10:48.387Z",
-      "firstSeen": "2026-12-11T23:42:36.899Z"
-    },
-    {
       "id": "greenhouse:dropbox:8411745",
       "title": "Senior Field Event Marketing Manager",
       "company": "Dropbox",
@@ -42664,26 +42722,6 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-12-02T10:29:29.959Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:chainguard:4732971006",
-      "title": "Account Executive",
-      "company": "Chainguard",
-      "companyKey": "greenhouse:chainguard",
-      "location": "India - Remote",
-      "url": "https://job-boards.greenhouse.io/chainguard/jobs/4732971006",
-      "department": "International Sales",
-      "type": "",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-02T07:48:12.000Z",
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
@@ -54190,26 +54228,6 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-11-22T20:50:48.868Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "ashby:elevenlabs:f2bf078d-d104-4a7b-96fd-5187a550f4a0",
-      "title": "Technical Customer Support Specialist",
-      "company": "ElevenLabs",
-      "companyKey": "ashby:elevenlabs",
-      "location": "Remote (Japan)",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/f2bf078d-d104-4a7b-96fd-5187a550f4a0",
-      "department": "Operations",
-      "type": "Full-time",
-      "field": "Customer success",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-22T08:33:38.823Z",
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
