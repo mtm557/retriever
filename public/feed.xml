@@ -6,7 +6,47 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:16:54 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:26:47 GMT</lastBuildDate>
+    <item>
+      <title>Software Engineer (L3) at Twilio</title>
+      <link>https://job-boards.greenhouse.io/twilio/jobs/8476928</link>
+      <guid isPermaLink="false">greenhouse:twilio:8476928</guid>
+      <pubDate>Wed, 23 Dec 2026 00:56:08 GMT</pubDate>
+      <category>Software</category>
+      <description>Twilio · Remote - US · Software</description>
+    </item>
+    <item>
+      <title>Sr. Counsel, Securities &amp; Governance at Pinterest</title>
+      <link>https://www.pinterestcareers.com/jobs/?gh_jid=8473816</link>
+      <guid isPermaLink="false">greenhouse:pinterest:8473816</guid>
+      <pubDate>Wed, 23 Dec 2026 00:34:30 GMT</pubDate>
+      <category>Legal</category>
+      <description>Pinterest · Los Angeles, CA, US; Remote, US · USD 158,765–326,870 per year · Legal</description>
+    </item>
+    <item>
+      <title>Sr. Staff Technical Program Manager, Monetization at Pinterest</title>
+      <link>https://www.pinterestcareers.com/jobs/?gh_jid=8499452</link>
+      <guid isPermaLink="false">greenhouse:pinterest:8499452</guid>
+      <pubDate>Wed, 23 Dec 2026 00:15:42 GMT</pubDate>
+      <category>Operations</category>
+      <description>Pinterest · San Francisco, CA, US; Remote, US · USD 163,639–336,903 per year · Operations</description>
+    </item>
+    <item>
+      <title>Training &amp; Quality Assurance Manager at Twin Health</title>
+      <link>https://job-boards.greenhouse.io/twinhealth/jobs/6303929004</link>
+      <guid isPermaLink="false">greenhouse:twinhealth:6303929004</guid>
+      <pubDate>Tue, 22 Dec 2026 23:44:23 GMT</pubDate>
+      <category>Healthcare</category>
+      <description>Twin Health · Remote, USA · USD 95,000–110,000 per year · Healthcare</description>
+    </item>
+    <item>
+      <title>Associate GTM Operations Analyst, Deal Desk at CreatorIQ</title>
+      <link>https://jobs.ashbyhq.com/creatoriq/923eeae7-598b-44ea-a201-442196a6bbb2</link>
+      <guid isPermaLink="false">ashby:creatoriq:923eeae7-598b-44ea-a201-442196a6bbb2</guid>
+      <pubDate>Tue, 22 Dec 2026 23:26:52 GMT</pubDate>
+      <category>Operations</category>
+      <description>CreatorIQ · Remote (Manila) · PHP 1,608,147–2,056,978 per year · Operations</description>
+    </item>
     <item>
       <title>Licensing &amp; Credentialing Coordinator Temp at Twin Health</title>
       <link>https://job-boards.greenhouse.io/twinhealth/jobs/6303920004</link>
@@ -949,7 +989,7 @@
       <guid isPermaLink="false">ashby:render:ae9d8f47-ecaf-40a3-9487-94049a61cb91</guid>
       <pubDate>Tue, 22 Dec 2026 00:55:28 GMT</pubDate>
       <category>Customer success</category>
-      <description>Render · Remote: United States · USD 180,000–260,000 per year · Customer success</description>
+      <description>Render · Remote: United States · USD 250,000–300,000 per year · Customer success</description>
     </item>
     <item>
       <title>Account Manager at Render</title>
@@ -957,7 +997,7 @@
       <guid isPermaLink="false">ashby:render:54aaceee-1aa8-4f47-a77c-9f9597a99903</guid>
       <pubDate>Tue, 22 Dec 2026 00:54:58 GMT</pubDate>
       <category>Customer success</category>
-      <description>Render · Remote: United States · USD 252,000–309,000 per year · Customer success</description>
+      <description>Render · Remote: United States · USD 180,000–250,000 per year · Customer success</description>
     </item>
     <item>
       <title>Senior People Business Partner at Great Minds</title>
@@ -5190,166 +5230,6 @@
       <pubDate>Wed, 16 Dec 2026 04:57:52 GMT</pubDate>
       <category>Software</category>
       <description>Grafana Labs · Singapore (Remote) · Software</description>
-    </item>
-    <item>
-      <title>Solutions Architect Lead, Japan at Vercel</title>
-      <link>https://job-boards.greenhouse.io/vercel/jobs/6293501004</link>
-      <guid isPermaLink="false">greenhouse:vercel:6293501004</guid>
-      <pubDate>Wed, 16 Dec 2026 03:06:25 GMT</pubDate>
-      <category>Sales</category>
-      <description>Vercel · Remote - Japan · Sales</description>
-    </item>
-    <item>
-      <title>Forward Deployed Operations - Implementation at CertifyOS</title>
-      <link>https://jobs.ashbyhq.com/certifyos/9ca2d958-58cd-4c52-be7a-b542f7348699</link>
-      <guid isPermaLink="false">ashby:certifyos:9ca2d958-58cd-4c52-be7a-b542f7348699</guid>
-      <pubDate>Wed, 16 Dec 2026 02:08:19 GMT</pubDate>
-      <category>Customer success</category>
-      <description>CertifyOS · Remote US · Customer success</description>
-    </item>
-    <item>
-      <title>Backend Engineer III, User Safety at Reddit</title>
-      <link>https://job-boards.greenhouse.io/reddit/jobs/8263445</link>
-      <guid isPermaLink="false">greenhouse:reddit:8263445</guid>
-      <pubDate>Wed, 16 Dec 2026 01:43:18 GMT</pubDate>
-      <category>Software</category>
-      <description>Reddit · Remote - United States · USD 164,200–229,900 per year · Software</description>
-    </item>
-    <item>
-      <title>Forward Deployed Engineer at Databricks</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002</link>
-      <guid isPermaLink="false">greenhouse:databricks:8984921002</guid>
-      <pubDate>Wed, 16 Dec 2026 01:37:45 GMT</pubDate>
-      <category>Software</category>
-      <description>Databricks · Atlanta, Georgia; Austin, Texas; Bellevue, Washington; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Denver, Colorado; Los Angeles, California; Mountain View, California; New York City, New York; Remote - California; San Francisco, California; Seattle, Washington · USD 139,000–208,000 per year · Software</description>
-    </item>
-    <item>
-      <title>Product Designer, Aperture at Tailscale</title>
-      <link>https://job-boards.greenhouse.io/tailscale/jobs/4764951005</link>
-      <guid isPermaLink="false">greenhouse:tailscale:4764951005</guid>
-      <pubDate>Wed, 16 Dec 2026 01:22:36 GMT</pubDate>
-      <category>Design</category>
-      <description>Tailscale · Remote (Canada) · CAD 195,640–245,220 per year · Design</description>
-    </item>
-    <item>
-      <title>Product Designer, Aperture at Tailscale</title>
-      <link>https://job-boards.greenhouse.io/tailscale/jobs/4764947005</link>
-      <guid isPermaLink="false">greenhouse:tailscale:4764947005</guid>
-      <pubDate>Wed, 16 Dec 2026 01:22:34 GMT</pubDate>
-      <category>Design</category>
-      <description>Tailscale · Remote (United States) · USD 146,000–183,000 per year · Design</description>
-    </item>
-    <item>
-      <title>Software Engineer (Prime Spot) at Coinbase</title>
-      <link>https://www.coinbase.com/careers/positions/8401028?gh_jid=8401028</link>
-      <guid isPermaLink="false">greenhouse:coinbase:8401028</guid>
-      <pubDate>Wed, 16 Dec 2026 01:00:40 GMT</pubDate>
-      <category>Software</category>
-      <description>Coinbase · Remote - USA · USD 152,405–179,300 per year · Software</description>
-    </item>
-    <item>
-      <title>Recruiter, Sales (EMEA) - German Speaking at GitLab</title>
-      <link>https://job-boards.greenhouse.io/gitlab/jobs/8986265002</link>
-      <guid isPermaLink="false">greenhouse:gitlab:8986265002</guid>
-      <pubDate>Wed, 16 Dec 2026 00:53:00 GMT</pubDate>
-      <category>People &amp; HR</category>
-      <description>GitLab · Remote Ireland; Remote, Netherlands; Remote, United Kingdom · People &amp; HR</description>
-    </item>
-    <item>
-      <title>Customer Marketing Lead at Lyra Health</title>
-      <link>https://jobs.lever.co/lyrahealth/d0a52829-7fbb-49fc-b5d0-3e62756eeecb</link>
-      <guid isPermaLink="false">lever:lyrahealth:d0a52829-7fbb-49fc-b5d0-3e62756eeecb</guid>
-      <pubDate>Wed, 16 Dec 2026 00:34:14 GMT</pubDate>
-      <category>Marketing</category>
-      <description>Lyra Health · Remote (United States) · USD 95,000–131,000 per year · Marketing</description>
-    </item>
-    <item>
-      <title>Senior Software Engineer, Product Engineering (Full Stack) at ClassDojo</title>
-      <link>https://jobs.ashbyhq.com/ClassDojo/f0273004-8185-4d6e-92fd-e43d9a8d13fd</link>
-      <guid isPermaLink="false">ashby:classdojo:f0273004-8185-4d6e-92fd-e43d9a8d13fd</guid>
-      <pubDate>Wed, 16 Dec 2026 00:05:44 GMT</pubDate>
-      <category>Software</category>
-      <description>ClassDojo · Remote · Software</description>
-    </item>
-    <item>
-      <title>Strategic Account Executive, Growth | Central | Remote at Grafana Labs</title>
-      <link>https://job-boards.greenhouse.io/grafanalabs/jobs/6265846004</link>
-      <guid isPermaLink="false">greenhouse:grafanalabs:6265846004</guid>
-      <pubDate>Wed, 16 Dec 2026 00:03:38 GMT</pubDate>
-      <category>Sales</category>
-      <description>Grafana Labs · United States (Remote) · Sales</description>
-    </item>
-    <item>
-      <title>Senior Software Engineer, DOM LWS at Mozilla</title>
-      <link>https://job-boards.greenhouse.io/mozilla/jobs/8490136</link>
-      <guid isPermaLink="false">greenhouse:mozilla:8490136</guid>
-      <pubDate>Tue, 15 Dec 2026 23:49:22 GMT</pubDate>
-      <category>Software</category>
-      <description>Mozilla · Remote Sweden · SEK 515,000–690,000 per year · Software</description>
-    </item>
-    <item>
-      <title>Senior Software Engineer, DOM LWS at Mozilla</title>
-      <link>https://job-boards.greenhouse.io/mozilla/jobs/8490062</link>
-      <guid isPermaLink="false">greenhouse:mozilla:8490062</guid>
-      <pubDate>Tue, 15 Dec 2026 23:46:54 GMT</pubDate>
-      <category>Software</category>
-      <description>Mozilla · Remote Spain · EUR 58,000–78,000 per year · Software</description>
-    </item>
-    <item>
-      <title>Senior Software Engineer, DOM LWS at Mozilla</title>
-      <link>https://job-boards.greenhouse.io/mozilla/jobs/8490059</link>
-      <guid isPermaLink="false">greenhouse:mozilla:8490059</guid>
-      <pubDate>Tue, 15 Dec 2026 23:44:44 GMT</pubDate>
-      <category>Software</category>
-      <description>Mozilla · Remote Belgium · EUR 56,000–75,000 per year · Software</description>
-    </item>
-    <item>
-      <title>Senior Software Engineer, DOM LWS at Mozilla</title>
-      <link>https://job-boards.greenhouse.io/mozilla/jobs/8490057</link>
-      <guid isPermaLink="false">greenhouse:mozilla:8490057</guid>
-      <pubDate>Tue, 15 Dec 2026 23:41:58 GMT</pubDate>
-      <category>Software</category>
-      <description>Mozilla · Remote Netherlands · EUR 66,000–88,000 per year · Software</description>
-    </item>
-    <item>
-      <title>Senior Software Engineer, DOM LWS at Mozilla</title>
-      <link>https://job-boards.greenhouse.io/mozilla/jobs/8490056</link>
-      <guid isPermaLink="false">greenhouse:mozilla:8490056</guid>
-      <pubDate>Tue, 15 Dec 2026 23:40:28 GMT</pubDate>
-      <category>Software</category>
-      <description>Mozilla · Remote Germany · EUR 68,250–91,000 per year · Software</description>
-    </item>
-    <item>
-      <title>Senior Software Engineer, DOM LWS at Mozilla</title>
-      <link>https://job-boards.greenhouse.io/mozilla/jobs/8490054</link>
-      <guid isPermaLink="false">greenhouse:mozilla:8490054</guid>
-      <pubDate>Tue, 15 Dec 2026 23:38:42 GMT</pubDate>
-      <category>Software</category>
-      <description>Mozilla · Remote Finland · EUR 45,000–60,000 per year · Software</description>
-    </item>
-    <item>
-      <title>Senior Software Engineer, DOM LWS at Mozilla</title>
-      <link>https://job-boards.greenhouse.io/mozilla/jobs/8490052</link>
-      <guid isPermaLink="false">greenhouse:mozilla:8490052</guid>
-      <pubDate>Tue, 15 Dec 2026 23:36:30 GMT</pubDate>
-      <category>Software</category>
-      <description>Mozilla · Remote France · EUR 53,250–71,000 per year · Software</description>
-    </item>
-    <item>
-      <title>Senior Software Engineer, DOM LWS at Mozilla</title>
-      <link>https://job-boards.greenhouse.io/mozilla/jobs/8490049</link>
-      <guid isPermaLink="false">greenhouse:mozilla:8490049</guid>
-      <pubDate>Tue, 15 Dec 2026 23:36:28 GMT</pubDate>
-      <category>Software</category>
-      <description>Mozilla · Remote Canada · CAD 110,000–150,000 per year · Software</description>
-    </item>
-    <item>
-      <title>Marketing Manager (Maternity Cover) at Instructure</title>
-      <link>https://jobs.ashbyhq.com/instructure/ceb9bb0f-1197-4c54-bed0-b7423b317f60</link>
-      <guid isPermaLink="false">ashby:instructure:ceb9bb0f-1197-4c54-bed0-b7423b317f60</guid>
-      <pubDate>Tue, 15 Dec 2026 23:30:04 GMT</pubDate>
-      <category>Marketing</category>
-      <description>Instructure · Remote (United Kingdom) · Marketing</description>
     </item>
   </channel>
 </rss>

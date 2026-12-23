@@ -1,11 +1,129 @@
 {
-  "generatedAt": "2026-12-22T23:16:54.352Z",
+  "generatedAt": "2026-12-23T03:26:47.550Z",
   "sample": false,
   "companyCount": 508,
   "failedCompanies": [
     "DriveWealth"
   ],
   "jobs": [
+    {
+      "id": "greenhouse:twilio:8476928",
+      "title": "Software Engineer (L3)",
+      "company": "Twilio",
+      "companyKey": "greenhouse:twilio",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8476928",
+      "department": "Engineering",
+      "type": "",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-23T00:56:08.000Z",
+      "firstSeen": "2026-12-23T03:26:47.550Z"
+    },
+    {
+      "id": "greenhouse:pinterest:8473816",
+      "title": "Sr. Counsel, Securities & Governance",
+      "company": "Pinterest",
+      "companyKey": "greenhouse:pinterest",
+      "location": "Los Angeles, CA, US; Remote, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8473816",
+      "department": "Legal",
+      "type": "",
+      "field": "Legal",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 158765,
+        "max": 326870,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-23T00:34:30.000Z",
+      "firstSeen": "2026-12-23T03:26:47.550Z"
+    },
+    {
+      "id": "greenhouse:pinterest:8499452",
+      "title": "Sr. Staff Technical Program Manager, Monetization",
+      "company": "Pinterest",
+      "companyKey": "greenhouse:pinterest",
+      "location": "San Francisco, CA, US; Remote, US",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8499452",
+      "department": "Oversight Engineering",
+      "type": "",
+      "field": "Operations",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 163639,
+        "max": 336903,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-23T00:15:42.000Z",
+      "firstSeen": "2026-12-23T03:26:47.550Z"
+    },
+    {
+      "id": "greenhouse:twinhealth:6303929004",
+      "title": "Training & Quality Assurance Manager",
+      "company": "Twin Health",
+      "companyKey": "greenhouse:twinhealth",
+      "location": "Remote, USA",
+      "url": "https://job-boards.greenhouse.io/twinhealth/jobs/6303929004",
+      "department": "Clinical",
+      "type": "",
+      "field": "Healthcare",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 95000,
+        "max": 110000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-22T23:44:23.000Z",
+      "firstSeen": "2026-12-23T03:26:47.550Z"
+    },
+    {
+      "id": "ashby:creatoriq:923eeae7-598b-44ea-a201-442196a6bbb2",
+      "title": "Associate GTM Operations Analyst, Deal Desk",
+      "company": "CreatorIQ",
+      "companyKey": "ashby:creatoriq",
+      "location": "Remote (Manila)",
+      "url": "https://jobs.ashbyhq.com/creatoriq/923eeae7-598b-44ea-a201-442196a6bbb2",
+      "department": "Finance & Executive",
+      "type": "Full-time",
+      "field": "Operations",
+      "level": "Entry level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 1608147,
+        "max": 2056978,
+        "currency": "PHP",
+        "period": "year"
+      },
+      "postedAt": "2026-12-22T23:26:52.745Z",
+      "firstSeen": "2026-12-23T03:26:47.550Z"
+    },
     {
       "id": "greenhouse:twinhealth:6303920004",
       "title": "Licensing & Credentialing Coordinator Temp",
@@ -2555,8 +2673,8 @@
       "green": false,
       "envTopics": [],
       "salary": {
-        "min": 180000,
-        "max": 260000,
+        "min": 250000,
+        "max": 300000,
         "currency": "USD",
         "period": "year"
       },
@@ -2580,8 +2698,8 @@
       "green": false,
       "envTopics": [],
       "salary": {
-        "min": 252000,
-        "max": 309000,
+        "min": 180000,
+        "max": 250000,
         "currency": "USD",
         "period": "year"
       },
@@ -26337,26 +26455,6 @@
       "firstSeen": "2026-12-11T05:57:57.069Z"
     },
     {
-      "id": "ashby:zip:32a9122b-7e07-4a2c-ace7-0875fbd1f74b",
-      "title": "Strategic Account Executive - Central",
-      "company": "Zip",
-      "companyKey": "ashby:zip",
-      "location": "Remote - US; Remote - Minneapolis; Remote - Chicago; Remote - Houston; Remote - Dallas; Remote - Tennessee",
-      "url": "https://jobs.ashbyhq.com/zip/32a9122b-7e07-4a2c-ace7-0875fbd1f74b",
-      "department": "Sales",
-      "type": "Full-time",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-10T23:53:14.610Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
       "id": "greenhouse:gomotive:8981880002",
       "title": "Senior Director, GTM Strategy & Operations",
       "company": "Motive",
@@ -31551,24 +31649,6 @@
       "salary": null,
       "postedAt": "2026-12-09T09:36:52.205Z",
       "firstSeen": "2026-12-09T22:33:09.014Z"
-    },
-    {
-      "id": "ashby:elevenlabs:9aca205e-b2bc-405b-85d6-3d2aadbe49b1",
-      "title": "IT Engineer",
-      "company": "ElevenLabs",
-      "companyKey": "ashby:elevenlabs",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/9aca205e-b2bc-405b-85d6-3d2aadbe49b1",
-      "department": "Engineering & Product",
-      "type": "Full-time",
-      "field": "IT & security",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-09T09:06:31.645Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
       "id": "lever:contentsquare:61399f67-2fbf-4fd8-84b9-30c08112a69d",
@@ -54103,6 +54183,31 @@
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
+      "id": "greenhouse:databricks:8927380002",
+      "title": "Sr. Specialist Solutions Architect - AI Natives",
+      "company": "Databricks",
+      "companyKey": "greenhouse:databricks",
+      "location": "Remote - California; San Francisco, California; West Coast - United States",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927380002",
+      "department": "Field Engineering - FE Direct Enterprise",
+      "type": "",
+      "field": "Sales",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 219100,
+        "max": 301300,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-11-23T18:54:47.000Z",
+      "firstSeen": "2026-12-23T03:26:47.550Z"
+    },
+    {
       "id": "greenhouse:chainguard:4723602006",
       "title": "Enterprise Sales Engineer - UK",
       "company": "Chainguard",
@@ -55098,62 +55203,6 @@
       "salary": null,
       "postedAt": "2026-11-23T03:56:30.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "greenhouse:cadencehealth:4731471006",
-      "title": "Remote Cardiology Nurse Practitioner - MS License Required",
-      "company": "Cadence",
-      "companyKey": "greenhouse:cadencehealth",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/cadencehealth/jobs/4731471006",
-      "department": "Nurse Practitioners",
-      "type": "",
-      "field": "Healthcare",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-23T01:54:04.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:cadencehealth:4731469006",
-      "title": "Remote Cardiology Nurse Practitioner - CT or NY License Required",
-      "company": "Cadence",
-      "companyKey": "greenhouse:cadencehealth",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/cadencehealth/jobs/4731469006",
-      "department": "Nurse Practitioners",
-      "type": "",
-      "field": "Healthcare",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-23T01:38:56.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:usenourish:5491806008",
-      "title": "Provider Growth Associate",
-      "company": "Nourish",
-      "companyKey": "greenhouse:usenourish",
-      "location": "New York, NY or Remote",
-      "url": "https://job-boards.greenhouse.io/usenourish/jobs/5491806008",
-      "department": "Provider Recruiting",
-      "type": "",
-      "field": "Marketing",
-      "level": "Entry level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-23T00:35:34.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
       "id": "ashby:overstory:ccad2727-6c05-4c68-9675-bf9c4ef51852",
@@ -56434,26 +56483,6 @@
       "salary": null,
       "postedAt": "2026-10-26T00:00:00.000Z",
       "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
-      "id": "lever:bedrockenergy:137a87db-712a-4a72-9121-34bba8e3b349",
-      "title": "Founding GTM",
-      "company": "Bedrock Energy",
-      "companyKey": "lever:bedrockenergy",
-      "location": "Remote (New York, NY / Los Angeles, CA / Denver, CO)",
-      "url": "https://jobs.lever.co/bedrockenergy/137a87db-712a-4a72-9121-34bba8e3b349",
-      "department": "Business Operations",
-      "type": "Full-time",
-      "field": "Operations",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-10-23T23:17:13.110Z",
-      "firstSeen": "2026-12-08T00:33:10.395Z"
     }
   ]
 }
