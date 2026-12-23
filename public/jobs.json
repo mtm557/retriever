@@ -1,11 +1,140 @@
 {
-  "generatedAt": "2026-12-23T03:26:47.550Z",
+  "generatedAt": "2026-12-23T11:37:10.753Z",
   "sample": false,
   "companyCount": 508,
   "failedCompanies": [
     "DriveWealth"
   ],
   "jobs": [
+    {
+      "id": "ashby:amplitude:ce0bab5a-3b03-49b4-b290-55a1d38fa910",
+      "title": "Senior Solutions Engineer - Emerging Markets",
+      "company": "Amplitude",
+      "companyKey": "ashby:amplitude",
+      "location": "Remote-Dubai",
+      "url": "https://jobs.ashbyhq.com/amplitude/ce0bab5a-3b03-49b4-b290-55a1d38fa910",
+      "department": "Sales",
+      "type": "Full-time",
+      "field": "Sales",
+      "level": "Senior & lead",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-23T10:20:14.463Z",
+      "firstSeen": "2026-12-23T11:37:10.753Z"
+    },
+    {
+      "id": "ashby:amplitude:d091ec08-5882-4819-9232-358965ba7f7c",
+      "title": "Senior Solutions Engineer - DACH",
+      "company": "Amplitude",
+      "companyKey": "ashby:amplitude",
+      "location": "Remote-Germany",
+      "url": "https://jobs.ashbyhq.com/amplitude/d091ec08-5882-4819-9232-358965ba7f7c",
+      "department": "Sales",
+      "type": "Full-time",
+      "field": "Sales",
+      "level": "Senior & lead",
+      "regions": [
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-23T10:11:23.793Z",
+      "firstSeen": "2026-12-23T11:37:10.753Z"
+    },
+    {
+      "id": "ashby:n8n:b220e418-7989-456b-a900-01bb9655992d",
+      "title": "Talent Operations & Enablement Partner",
+      "company": "n8n",
+      "companyKey": "ashby:n8n",
+      "location": "Remote (Germany)",
+      "url": "https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d",
+      "department": "People",
+      "type": "Full-time",
+      "field": "People & HR",
+      "level": "Senior & lead",
+      "regions": [
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 69600,
+        "max": 120100,
+        "currency": "EUR",
+        "period": "year"
+      },
+      "postedAt": "2026-12-23T08:15:01.417Z",
+      "firstSeen": "2026-12-23T11:37:10.753Z"
+    },
+    {
+      "id": "ashby:circle:92b23aa4-6bc2-4340-9c56-90f9b39253f1",
+      "title": "Director of Lifecycle Marketing",
+      "company": "Circle",
+      "companyKey": "ashby:circle",
+      "location": "Remote (United States)",
+      "url": "https://jobs.ashbyhq.com/circle/92b23aa4-6bc2-4340-9c56-90f9b39253f1",
+      "department": "GTM",
+      "type": "Full-time",
+      "field": "Marketing",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 170,
+        "max": 170,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-23T08:09:19.168Z",
+      "firstSeen": "2026-12-23T11:37:10.753Z"
+    },
+    {
+      "id": "ashby:column:6cbdc0fc-9379-49dc-93dd-2ac3b7de6721",
+      "title": "Growth (Russian speaking)",
+      "company": "Column",
+      "companyKey": "ashby:column",
+      "location": "Remote (Dubai, UAE)",
+      "url": "https://jobs.ashbyhq.com/column/6cbdc0fc-9379-49dc-93dd-2ac3b7de6721",
+      "department": "Go-to-Market",
+      "type": "Full-time",
+      "field": "Marketing",
+      "level": "Mid level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-23T06:24:57.196Z",
+      "firstSeen": "2026-12-23T11:37:10.753Z"
+    },
+    {
+      "id": "ashby:harvey:904174ee-44e8-4ea1-acdb-d9628b2c5374",
+      "title": "Senior Cybersecurity Counsel",
+      "company": "Harvey",
+      "companyKey": "ashby:harvey",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/harvey/904174ee-44e8-4ea1-acdb-d9628b2c5374",
+      "department": "Security",
+      "type": "Full-time",
+      "field": "IT & security",
+      "level": "Senior & lead",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 210300,
+        "max": 281450,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-23T03:58:26.245Z",
+      "firstSeen": "2026-12-23T11:37:10.753Z"
+    },
     {
       "id": "greenhouse:twilio:8476928",
       "title": "Software Engineer (L3)",
@@ -4343,6 +4472,26 @@
       "firstSeen": "2026-12-21T20:19:01.936Z"
     },
     {
+      "id": "lever:edpuzzle:dad548ef-83a6-416e-b307-e2a135d8ea3e",
+      "title": "Higher Education Customer Success Specialist - APAC",
+      "company": "Edpuzzle",
+      "companyKey": "lever:edpuzzle",
+      "location": "Remote (Manila, National Capital Region, Philippines)",
+      "url": "https://jobs.lever.co/edpuzzle/dad548ef-83a6-416e-b307-e2a135d8ea3e",
+      "department": "Customer Success",
+      "type": "Full-time",
+      "field": "Customer success",
+      "level": "Mid level",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-21T17:34:49.239Z",
+      "firstSeen": "2026-12-23T11:37:10.753Z"
+    },
+    {
       "id": "ashby:supabase:5fba74d3-460a-49e5-86cf-d566599bc631",
       "title": "Senior Product Designer",
       "company": "Supabase",
@@ -5537,7 +5686,7 @@
       "envTopics": [],
       "salary": {
         "min": 88000,
-        "max": 132000,
+        "max": 121000,
         "currency": "USD",
         "period": "year"
       },
@@ -16402,29 +16551,6 @@
       "firstSeen": "2026-12-16T03:48:01.261Z"
     },
     {
-      "id": "ashby:kin:42943609-7d58-4619-a0de-30ff54a2ae02",
-      "title": "Product Marketing Manager",
-      "company": "Kin Insurance",
-      "companyKey": "ashby:kin",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/kin/42943609-7d58-4619-a0de-30ff54a2ae02",
-      "department": "Product",
-      "type": "Full-time",
-      "field": "Marketing",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 139000,
-        "max": 166500,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-15T17:00:17.550Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
       "id": "ashby:lemonade:b4d213ab-3ad2-45f6-abb6-466eeda6fdc5",
       "title": "CLX Car Advocate, File Owner",
       "company": "Lemonade",
@@ -19653,7 +19779,7 @@
       "title": "People Operations Specialist, Offboarding",
       "company": "Stripe",
       "companyKey": "greenhouse:stripe",
-      "location": "Remote California, USA",
+      "location": "Remote - California, US",
       "url": "https://stripe.com/jobs/search?gh_jid=8438352",
       "department": "6510 People Operations",
       "type": "",
@@ -37258,26 +37384,6 @@
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
-      "id": "ashby:n8n:40093b9a-979c-478a-b5b2-dda3860f4b9a",
-      "title": "Strategic Customer Success Manager (DACH) - Remote",
-      "company": "n8n",
-      "companyKey": "ashby:n8n",
-      "location": "Remote (Germany)",
-      "url": "https://jobs.ashbyhq.com/n8n/40093b9a-979c-478a-b5b2-dda3860f4b9a",
-      "department": "Sales",
-      "type": "Full-time",
-      "field": "Customer success",
-      "level": "Mid level",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-04T18:34:58.669Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
       "id": "ashby:hex:42ef0c8c-6ba4-4510-9e65-dc624f78044d",
       "title": "Customer Engineering Lead, Enterprise",
       "company": "Hex",
@@ -38576,7 +38682,7 @@
     },
     {
       "id": "ashby:thumbtack:63d0b486-84f8-480a-9763-07b8e4b4d992",
-      "title": "Lead Pro Success Specialist, Pro Tools",
+      "title": "Lead Pro Success Specialist, Pro Tools (pooling)",
       "company": "Thumbtack",
       "companyKey": "ashby:thumbtack",
       "location": "Remote, Philippines",
@@ -44092,32 +44198,6 @@
       "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
-      "id": "ashby:krakentech:9e04d989-2025-4fe2-bbed-d78e1ca4dbf1",
-      "title": "Partnerships Director, North America",
-      "company": "Kraken",
-      "companyKey": "ashby:krakentech",
-      "location": "Remote, USA",
-      "url": "https://jobs.ashbyhq.com/krakentech/9e04d989-2025-4fe2-bbed-d78e1ca4dbf1",
-      "department": "Commercial",
-      "type": "Full-time",
-      "field": "Sales",
-      "level": "Senior & lead",
-      "regions": [
-        "US",
-        "Canada"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": {
-        "min": 165000,
-        "max": 200000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-02T10:35:59.096Z",
-      "firstSeen": "2026-12-08T00:12:51.379Z"
-    },
-    {
       "id": "ashby:n8n:4ff9131b-5a83-4590-8231-022a17d211f6",
       "title": "Head of Product Marketing (East Coast US)",
       "company": "n8n",
@@ -48073,24 +48153,6 @@
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
-      "id": "ashby:elevenlabs:f82da674-f6c8-4035-86ef-ff61a7f9cf9c",
-      "title": "GTM Lead - Outbound & Prospecting",
-      "company": "ElevenLabs",
-      "companyKey": "ashby:elevenlabs",
-      "location": "Remote (San Francisco)",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/f82da674-f6c8-4035-86ef-ff61a7f9cf9c",
-      "department": "Revenue",
-      "type": "Full-time",
-      "field": "Software",
-      "level": "Senior & lead",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-30T04:24:08.352Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
       "id": "workable:climateworks-foundation-1:CCC21753AC",
       "title": "Associate Director - Clean Cooling Collaborative",
       "company": "ClimateWorks Foundation",
@@ -50686,7 +50748,7 @@
     },
     {
       "id": "ashby:thumbtack:15170756-4b11-4e6f-8245-42dedb086db7",
-      "title": "Workforce Management Planning Analyst",
+      "title": "Workforce Management Planning Analyst (pooling)",
       "company": "Thumbtack",
       "companyKey": "ashby:thumbtack",
       "location": "Remote, Philippines",
@@ -52031,27 +52093,6 @@
       },
       "postedAt": "2026-11-24T16:51:41.803Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "greenhouse:dataiku:6270038004",
-      "title": "Sr Data Platform Engineer",
-      "company": "Dataiku",
-      "companyKey": "greenhouse:dataiku",
-      "location": "France, Remote; Spain, Remote; United Kingdom, Remote",
-      "url": "https://job-boards.greenhouse.io/dataiku/jobs/6270038004",
-      "department": "Enterprise Data & Analytics",
-      "type": "",
-      "field": "Data",
-      "level": "Senior & lead",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-24T16:49:12.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
       "id": "greenhouse:gitlab:8955422002",
@@ -54880,120 +54921,6 @@
       "firstSeen": "2026-12-21T20:19:01.936Z"
     },
     {
-      "id": "greenhouse:affirm:8213907003",
-      "title": "Senior Software Engineer, Back-end, (Fraud)",
-      "company": "Affirm",
-      "companyKey": "greenhouse:affirm",
-      "location": "Remote Spain",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8213907003",
-      "department": "Checkout",
-      "type": "",
-      "field": "Software",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-23T11:12:26.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "greenhouse:affirm:8201459003",
-      "title": "Senior Software Engineer, Back-end (Fraud)",
-      "company": "Affirm",
-      "companyKey": "greenhouse:affirm",
-      "location": "Remote Poland",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8201459003",
-      "department": "Checkout",
-      "type": "",
-      "field": "Software",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-23T11:09:59.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "ashby:harvey:b0a2362b-7919-404b-8761-d76b2462ec55",
-      "title": "Account Executive, Enterprise",
-      "company": "Harvey",
-      "companyKey": "ashby:harvey",
-      "location": "Remote (São Paulo)",
-      "url": "https://jobs.ashbyhq.com/harvey/b0a2362b-7919-404b-8761-d76b2462ec55",
-      "department": "Go to Market",
-      "type": "Full-time",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-23T11:00:36.416Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "ashby:harvey:26505be6-e912-4f87-80a8-7f505ecf0593",
-      "title": "Legal Engineer",
-      "company": "Harvey",
-      "companyKey": "ashby:harvey",
-      "location": "Remote (São Paulo)",
-      "url": "https://jobs.ashbyhq.com/harvey/26505be6-e912-4f87-80a8-7f505ecf0593",
-      "department": "Go to Market",
-      "type": "Full-time",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-23T11:00:24.807Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "ashby:harvey:d417b205-a4f2-40f7-bbb4-9e032ea912fd",
-      "title": "Enterprise Customer Success Manager",
-      "company": "Harvey",
-      "companyKey": "ashby:harvey",
-      "location": "Remote (São Paulo)",
-      "url": "https://jobs.ashbyhq.com/harvey/d417b205-a4f2-40f7-bbb4-9e032ea912fd",
-      "department": "Customer Success",
-      "type": "Full-time",
-      "field": "Customer success",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-23T10:59:13.059Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "ashby:lemlist:b3e44266-459c-478f-b045-68faa80c7f1d",
-      "title": "Founding Product Manager - Claap",
-      "company": "Lemlist",
-      "companyKey": "ashby:lemlist",
-      "location": "Remote (European Union)",
-      "url": "https://jobs.ashbyhq.com/lemlist/b3e44266-459c-478f-b045-68faa80c7f1d",
-      "department": "Product",
-      "type": "Full-time",
-      "field": "Product",
-      "level": "Mid level",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-23T10:58:49.163Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
       "id": "greenhouse:planetlabs:8394389",
       "title": "Senior Solutions Architect I, Pre-Sales - UK Defence & Intelligence",
       "company": "Planet Labs",
@@ -55018,191 +54945,6 @@
       },
       "postedAt": "2026-11-23T10:46:23.000Z",
       "firstSeen": "2026-12-07T23:08:48.903Z"
-    },
-    {
-      "id": "ashby:kong:9fc64b8f-9a6c-4d88-8d46-7edf90c8b7d4",
-      "title": "Senior Customer Success Manager (Nordics & Benelux)",
-      "company": "Kong",
-      "companyKey": "ashby:kong",
-      "location": "Remote (Sweden)",
-      "url": "https://jobs.ashbyhq.com/kong/9fc64b8f-9a6c-4d88-8d46-7edf90c8b7d4",
-      "department": "All Cost Center",
-      "type": "Full-time",
-      "field": "Customer success",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-23T10:41:31.016Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "ashby:n8n:42792a93-7090-40b1-a2fe-632ad230c08c",
-      "title": "Senior Customer Success Manager - German Speaking (Remote)",
-      "company": "n8n",
-      "companyKey": "ashby:n8n",
-      "location": "Remote (Germany)",
-      "url": "https://jobs.ashbyhq.com/n8n/42792a93-7090-40b1-a2fe-632ad230c08c",
-      "department": "Sales",
-      "type": "Full-time",
-      "field": "Customer success",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-23T09:53:11.013Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:jamf:6266012004",
-      "title": "Senior Enterprise Account Executive | New Logo | Mumbai",
-      "company": "Jamf",
-      "companyKey": "greenhouse:jamf",
-      "location": "India - Remote",
-      "url": "https://www.jamf.com/about/careers/jobs/?gh_jid=6266012004&gh_jid=6266012004",
-      "department": "Sales",
-      "type": "",
-      "field": "Sales",
-      "level": "Senior & lead",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-23T09:52:13.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:gympass:8939365002",
-      "title": "Senior Backend Software Engineer | Identity Foundations",
-      "company": "Wellhub",
-      "companyKey": "greenhouse:gympass",
-      "location": "Brazil (Remote)",
-      "url": "https://job-boards.greenhouse.io/gympass/jobs/8939365002",
-      "department": "Technology and Product",
-      "type": "",
-      "field": "Software",
-      "level": "Senior & lead",
-      "regions": [
-        "Latin America"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-23T09:50:10.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:alpaca:6267351004",
-      "title": "Digital Assets Security Engineer",
-      "company": "Alpaca",
-      "companyKey": "greenhouse:alpaca",
-      "location": "Remote - Americas",
-      "url": "https://job-boards.greenhouse.io/alpaca/jobs/6267351004",
-      "department": "Information Security",
-      "type": "",
-      "field": "IT & security",
-      "level": "Mid level",
-      "regions": [
-        "US",
-        "Canada",
-        "Latin America"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-23T08:45:52.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:startree:6264827004",
-      "title": "Technical Support Engineer",
-      "company": "StarTree",
-      "companyKey": "greenhouse:startree",
-      "location": "US (Remote)",
-      "url": "https://job-boards.greenhouse.io/startree/jobs/6264827004",
-      "department": "Tech Support",
-      "type": "",
-      "field": "Customer success",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-23T07:08:19.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "ashby:airwallex:17b6135f-19e3-4182-ba3c-313e2555d1c2",
-      "title": "Senior Software Engineer, Risk",
-      "company": "Airwallex",
-      "companyKey": "ashby:airwallex",
-      "location": "Remote (US - Seattle)",
-      "url": "https://jobs.ashbyhq.com/airwallex/17b6135f-19e3-4182-ba3c-313e2555d1c2",
-      "department": "Engineering",
-      "type": "Full-time",
-      "field": "Software",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 158000,
-        "max": 270000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-23T07:05:10.354Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:figure:8955918002",
-      "title": "Servicing Operations Specialist",
-      "company": "Figure",
-      "companyKey": "greenhouse:figure",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/figure/jobs/8955918002",
-      "department": "Servicing",
-      "type": "",
-      "field": "Operations",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-23T04:39:56.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:cloverhealth:8399109",
-      "title": "Senior Software Developer, Agentic AI - Canada",
-      "company": "Clover Health",
-      "companyKey": "greenhouse:cloverhealth",
-      "location": "Remote - Canada",
-      "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8399109",
-      "department": "Engineering",
-      "type": "",
-      "field": "Software",
-      "level": "Senior & lead",
-      "regions": [
-        "Canada"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-23T03:56:30.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
       "id": "ashby:overstory:ccad2727-6c05-4c68-9675-bf9c4ef51852",
