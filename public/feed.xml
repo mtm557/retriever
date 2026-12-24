@@ -6,7 +6,71 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 06:21:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:54:43 GMT</lastBuildDate>
+    <item>
+      <title>Senior Revenue Analytics Analyst at GitLab</title>
+      <link>https://job-boards.greenhouse.io/gitlab/jobs/8999384002</link>
+      <guid isPermaLink="false">greenhouse:gitlab:8999384002</guid>
+      <pubDate>Thu, 24 Dec 2026 14:48:59 GMT</pubDate>
+      <category>Data</category>
+      <description>GitLab · Remote, United States · USD 132,000–198,000 per year · Data</description>
+    </item>
+    <item>
+      <title>Enterprise Account Executive US Central (Remote US Central) at n8n</title>
+      <link>https://jobs.ashbyhq.com/n8n/5c5e6ff6-bca2-42fc-ba05-b69519d67bb9</link>
+      <guid isPermaLink="false">ashby:n8n:5c5e6ff6-bca2-42fc-ba05-b69519d67bb9</guid>
+      <pubDate>Thu, 24 Dec 2026 13:36:55 GMT</pubDate>
+      <category>Sales</category>
+      <description>n8n · Remote (Texas, United States) · USD 220,500–258,000 per year · Sales</description>
+    </item>
+    <item>
+      <title>Enterprise Sales Executive, Healthcare and Life Sciences at Toptal</title>
+      <link>https://jobs.lever.co/toptal/f1bb0576-68a5-4954-8dd6-ece0c5256177</link>
+      <guid isPermaLink="false">lever:toptal:f1bb0576-68a5-4954-8dd6-ece0c5256177</guid>
+      <pubDate>Thu, 24 Dec 2026 13:20:29 GMT</pubDate>
+      <category>Sales</category>
+      <description>Toptal · Anywhere · Sales</description>
+    </item>
+    <item>
+      <title>Strategic Account Executive at Twilio</title>
+      <link>https://job-boards.greenhouse.io/twilio/jobs/8511690</link>
+      <guid isPermaLink="false">greenhouse:twilio:8511690</guid>
+      <pubDate>Thu, 24 Dec 2026 11:56:35 GMT</pubDate>
+      <category>Sales</category>
+      <description>Twilio · Remote - United Kingdom · Sales</description>
+    </item>
+    <item>
+      <title>New Business Account Executive - DACH at GitLab</title>
+      <link>https://job-boards.greenhouse.io/gitlab/jobs/8998729002</link>
+      <guid isPermaLink="false">greenhouse:gitlab:8998729002</guid>
+      <pubDate>Thu, 24 Dec 2026 11:03:43 GMT</pubDate>
+      <category>Sales</category>
+      <description>GitLab · Remote, Germany · Sales</description>
+    </item>
+    <item>
+      <title>Disputes Expert at Monzo</title>
+      <link>https://job-boards.greenhouse.io/monzo/jobs/8405454</link>
+      <guid isPermaLink="false">greenhouse:monzo:8405454</guid>
+      <pubDate>Thu, 24 Dec 2026 09:30:00 GMT</pubDate>
+      <category>Operations</category>
+      <description>Monzo · Remote (UK) · Operations</description>
+    </item>
+    <item>
+      <title>Strategic Pursuits Account Executive, DACH at GitLab</title>
+      <link>https://job-boards.greenhouse.io/gitlab/jobs/8993714002</link>
+      <guid isPermaLink="false">greenhouse:gitlab:8993714002</guid>
+      <pubDate>Thu, 24 Dec 2026 09:27:47 GMT</pubDate>
+      <category>Sales</category>
+      <description>GitLab · Remote, Germany · Sales</description>
+    </item>
+    <item>
+      <title>Product Manager, Global Stocks Product Manager, Global Stocks (APAC) at Alpaca</title>
+      <link>https://job-boards.greenhouse.io/alpaca/jobs/6295605004</link>
+      <guid isPermaLink="false">greenhouse:alpaca:6295605004</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:09 GMT</pubDate>
+      <category>Product</category>
+      <description>Alpaca · Remote - APAC · Product</description>
+    </item>
     <item>
       <title>Senior Software Engineer, Database Reliability at LangChain</title>
       <link>https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3</link>
@@ -2432,14 +2496,6 @@
       <description>Gorgias · Romania | Remote · EUR 83,723–92,536 per year · Software</description>
     </item>
     <item>
-      <title>Staff Product Manager at Okta</title>
-      <link>https://www.okta.com/company/careers/job-listing/?gh_jid=8498051</link>
-      <guid isPermaLink="false">greenhouse:okta:8498051</guid>
-      <pubDate>Mon, 21 Dec 2026 18:31:25 GMT</pubDate>
-      <category>Product</category>
-      <description>Okta · United Kingdom Remote · Product</description>
-    </item>
-    <item>
       <title>LCSW, LPC, LMFT - Remote, Spanish preferred, up to $85/hour at Daybreak Health</title>
       <link>https://job-boards.greenhouse.io/daybreakhealth/jobs/5333509007</link>
       <guid isPermaLink="false">greenhouse:daybreakhealth:5333509007</guid>
@@ -3021,7 +3077,7 @@
       <guid isPermaLink="false">ashby:cohere:72a20be2-ca94-4b48-9c5a-23d4046dd6fb</guid>
       <pubDate>Sat, 19 Dec 2026 04:13:29 GMT</pubDate>
       <category>Sales</category>
-      <description>Cohere · Remote (Washington, DC) · USD 230,000–430,000 per year · Sales</description>
+      <description>Cohere · Remote (Washington, DC) · USD 115,000–215,000 per year · Sales</description>
     </item>
     <item>
       <title>AMER: Senior Analyst Relations Manager at Algolia</title>
@@ -3917,7 +3973,7 @@
       <guid isPermaLink="false">ashby:n8n:12e7fd49-28e6-4156-b485-abcb14aca6ca</guid>
       <pubDate>Fri, 18 Dec 2026 14:40:41 GMT</pubDate>
       <category>Sales</category>
-      <description>n8n · Remote (New York, United States) · USD 220,500–257,300 per year · Sales</description>
+      <description>n8n · Remote (New York, United States) · USD 220,500–286,700 per year · Sales</description>
     </item>
     <item>
       <title>Senior Technical Success Manager at Snyk</title>
@@ -5222,182 +5278,6 @@
       <pubDate>Thu, 17 Dec 2026 14:54:52 GMT</pubDate>
       <category>Healthcare</category>
       <description>Imagine Pediatrics · Rio Grande Valley, Texas (Remote with Travel) · Healthcare</description>
-    </item>
-    <item>
-      <title>Graphic &amp; Motion Designer, Growth at Wealthsimple</title>
-      <link>https://jobs.ashbyhq.com/wealthsimple/d7faccd9-76a6-4b22-85c0-bb5d522fd7f2</link>
-      <guid isPermaLink="false">ashby:wealthsimple:d7faccd9-76a6-4b22-85c0-bb5d522fd7f2</guid>
-      <pubDate>Thu, 17 Dec 2026 14:49:18 GMT</pubDate>
-      <category>Design</category>
-      <description>Wealthsimple · Remote (Canada) · CAD 73,600–92,000 per year · Design</description>
-    </item>
-    <item>
-      <title>Senior Web Operations Manager at 1Password</title>
-      <link>https://jobs.ashbyhq.com/1password/49316b02-470a-4c35-be77-f530a7ffc403</link>
-      <guid isPermaLink="false">ashby:1password:49316b02-470a-4c35-be77-f530a7ffc403</guid>
-      <pubDate>Thu, 17 Dec 2026 14:44:43 GMT</pubDate>
-      <category>Operations</category>
-      <description>1Password · Remote (United States | Canada) · Operations</description>
-    </item>
-    <item>
-      <title>Account Executive, Growth at Dropbox</title>
-      <link>https://jobs.dropbox.com/listing/8487913?gh_jid=8487913</link>
-      <guid isPermaLink="false">greenhouse:dropbox:8487913</guid>
-      <pubDate>Thu, 17 Dec 2026 14:33:59 GMT</pubDate>
-      <category>Sales</category>
-      <description>Dropbox · Remote - US: Select locations · USD 146,500–198,300 per year · Sales</description>
-    </item>
-    <item>
-      <title>Medical Director, Child and Adolescent Psychiatrist at Brightline</title>
-      <link>https://jobs.ashbyhq.com/hellobrightline/2ef61c51-2548-427d-9108-fb058b20c7c5</link>
-      <guid isPermaLink="false">ashby:hellobrightline:2ef61c51-2548-427d-9108-fb058b20c7c5</guid>
-      <pubDate>Thu, 17 Dec 2026 14:27:52 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>Brightline · Remote (New York) · Healthcare</description>
-    </item>
-    <item>
-      <title>Analyst Relations Manager at Cohere</title>
-      <link>https://jobs.ashbyhq.com/cohere/9a0abb63-0d77-404c-b6f5-1a7dec9944f1</link>
-      <guid isPermaLink="false">ashby:cohere:9a0abb63-0d77-404c-b6f5-1a7dec9944f1</guid>
-      <pubDate>Thu, 17 Dec 2026 14:25:07 GMT</pubDate>
-      <category>Operations</category>
-      <description>Cohere · Remote (Toronto) · USD 150,000–210,000 per year · Operations</description>
-    </item>
-    <item>
-      <title>Commercial Operations Analyst at ClickHouse</title>
-      <link>https://jobs.ashbyhq.com/clickhouse/685848f9-336f-4331-bfab-31b6acaf2a9f</link>
-      <guid isPermaLink="false">ashby:clickhouse:685848f9-336f-4331-bfab-31b6acaf2a9f</guid>
-      <pubDate>Thu, 17 Dec 2026 14:22:27 GMT</pubDate>
-      <category>Operations</category>
-      <description>ClickHouse · Remote (United States) · USD 115,000–130,000 per year · Operations</description>
-    </item>
-    <item>
-      <title>Pediatric Integrated Behavioral Health Clinician (LICSW/Psychologist) at Lifestance</title>
-      <link>https://jobs.lever.co/lifestance/637d9ab5-c9ba-472f-8d89-00178153f149</link>
-      <guid isPermaLink="false">lever:lifestance:637d9ab5-c9ba-472f-8d89-00178153f149</guid>
-      <pubDate>Thu, 17 Dec 2026 14:19:11 GMT</pubDate>
-      <category>Healthcare</category>
-      <description>Lifestance · Remote (Medford, MA) · USD 75,000–100,000 per year · Healthcare</description>
-    </item>
-    <item>
-      <title>VP of Communications at Hello Heart</title>
-      <link>https://job-boards.greenhouse.io/helloheart/jobs/8988372002</link>
-      <guid isPermaLink="false">greenhouse:helloheart:8988372002</guid>
-      <pubDate>Thu, 17 Dec 2026 14:11:59 GMT</pubDate>
-      <category>Marketing</category>
-      <description>Hello Heart · Remote US · Marketing</description>
-    </item>
-    <item>
-      <title>Enterprise Account Executive, State and Local (PA/NJ) at Databricks</title>
-      <link>https://databricks.com/company/careers/open-positions/job?gh_jid=8989061002</link>
-      <guid isPermaLink="false">greenhouse:databricks:8989061002</guid>
-      <pubDate>Thu, 17 Dec 2026 14:10:42 GMT</pubDate>
-      <category>Sales</category>
-      <description>Databricks · New Jersey; Remote - Pennsylvania · USD 272,000–374,000 per year · Sales</description>
-    </item>
-    <item>
-      <title>Credit Data Commercial Specialist at Monzo</title>
-      <link>https://job-boards.greenhouse.io/monzo/jobs/8487400</link>
-      <guid isPermaLink="false">greenhouse:monzo:8487400</guid>
-      <pubDate>Thu, 17 Dec 2026 13:48:17 GMT</pubDate>
-      <category>Data</category>
-      <description>Monzo · Cardiff, London or Remote (UK) · Data</description>
-    </item>
-    <item>
-      <title>Customer Engineer, Majors at Cloudflare</title>
-      <link>https://boards.greenhouse.io/cloudflare/jobs/8497989?gh_jid=8497989</link>
-      <guid isPermaLink="false">greenhouse:cloudflare:8497989</guid>
-      <pubDate>Thu, 17 Dec 2026 13:14:24 GMT</pubDate>
-      <category>Software</category>
-      <description>Cloudflare · Distributed · Software</description>
-    </item>
-    <item>
-      <title>Engineering Operations TPM at Alpaca</title>
-      <link>https://job-boards.greenhouse.io/alpaca/jobs/6294594004</link>
-      <guid isPermaLink="false">greenhouse:alpaca:6294594004</guid>
-      <pubDate>Thu, 17 Dec 2026 12:28:00 GMT</pubDate>
-      <category>Software</category>
-      <description>Alpaca · Remote - Americas · Software</description>
-    </item>
-    <item>
-      <title>Security TPM at Alpaca</title>
-      <link>https://job-boards.greenhouse.io/alpaca/jobs/6294581004</link>
-      <guid isPermaLink="false">greenhouse:alpaca:6294581004</guid>
-      <pubDate>Thu, 17 Dec 2026 12:24:39 GMT</pubDate>
-      <category>IT &amp; security</category>
-      <description>Alpaca · Remote - Americas · IT &amp; security</description>
-    </item>
-    <item>
-      <title>Chief of Staff to CTO at Dropbox</title>
-      <link>https://jobs.dropbox.com/listing/8465428?gh_jid=8465428</link>
-      <guid isPermaLink="false">greenhouse:dropbox:8465428</guid>
-      <pubDate>Thu, 17 Dec 2026 12:18:46 GMT</pubDate>
-      <category>Operations</category>
-      <description>Dropbox · Remote - Canada: Select locations · CAD 166,200–224,800 per year · Operations</description>
-    </item>
-    <item>
-      <title>Chief of Staff to CTO at Dropbox</title>
-      <link>https://jobs.dropbox.com/listing/8465427?gh_jid=8465427</link>
-      <guid isPermaLink="false">greenhouse:dropbox:8465427</guid>
-      <pubDate>Thu, 17 Dec 2026 12:18:44 GMT</pubDate>
-      <category>Operations</category>
-      <description>Dropbox · Remote - US: Select locations · USD 173,300–234,500 per year · Operations</description>
-    </item>
-    <item>
-      <title>Senior Backend Engineer (Python), AI Platform: AI Model Services at GitLab</title>
-      <link>https://job-boards.greenhouse.io/gitlab/jobs/8988355002</link>
-      <guid isPermaLink="false">greenhouse:gitlab:8988355002</guid>
-      <pubDate>Thu, 17 Dec 2026 11:48:45 GMT</pubDate>
-      <category>Software</category>
-      <description>GitLab · Remote, Poland; Remote, United Kingdom · Software</description>
-    </item>
-    <item>
-      <title>National Partner Manager at Lemonade</title>
-      <link>https://jobs.ashbyhq.com/Lemonade/a69c7951-634f-4626-b3ef-a0840675ad89</link>
-      <guid isPermaLink="false">ashby:lemonade:a69c7951-634f-4626-b3ef-a0840675ad89</guid>
-      <pubDate>Thu, 17 Dec 2026 11:45:47 GMT</pubDate>
-      <category>Sales</category>
-      <description>Lemonade · Remote · Sales</description>
-    </item>
-    <item>
-      <title>Payroll Specialist (France) at Oyster</title>
-      <link>https://jobs.ashbyhq.com/oyster/6aac1272-c8a4-49d2-b390-b31e5e6985b2</link>
-      <guid isPermaLink="false">ashby:oyster:6aac1272-c8a4-49d2-b390-b31e5e6985b2</guid>
-      <pubDate>Thu, 17 Dec 2026 11:44:13 GMT</pubDate>
-      <category>Finance</category>
-      <description>Oyster · Remote (EMEA) · Finance</description>
-    </item>
-    <item>
-      <title>Strategic Account Executive at Amplitude</title>
-      <link>https://jobs.ashbyhq.com/amplitude/56f56f46-28bf-4215-af14-1273842122df</link>
-      <guid isPermaLink="false">ashby:amplitude:56f56f46-28bf-4215-af14-1273842122df</guid>
-      <pubDate>Thu, 17 Dec 2026 11:24:39 GMT</pubDate>
-      <category>Sales</category>
-      <description>Amplitude · Remote-California; Remote - Arizona; Remote - Nevada; Remote - Oregon; Remote - Washington · Sales</description>
-    </item>
-    <item>
-      <title>Agency Partner Manager-Midwest Region at Lemonade</title>
-      <link>https://jobs.ashbyhq.com/Lemonade/2099ca5c-d033-4b20-ada9-706d9a760bc8</link>
-      <guid isPermaLink="false">ashby:lemonade:2099ca5c-d033-4b20-ada9-706d9a760bc8</guid>
-      <pubDate>Thu, 17 Dec 2026 11:19:16 GMT</pubDate>
-      <category>Sales</category>
-      <description>Lemonade · Remote · Sales</description>
-    </item>
-    <item>
-      <title>Strategic Account Executive at Twilio</title>
-      <link>https://job-boards.greenhouse.io/twilio/jobs/8494639</link>
-      <guid isPermaLink="false">greenhouse:twilio:8494639</guid>
-      <pubDate>Thu, 17 Dec 2026 10:58:14 GMT</pubDate>
-      <category>Sales</category>
-      <description>Twilio · Remote - United Kingdom · Sales</description>
-    </item>
-    <item>
-      <title>Strategic Account Executive (Thailand Market) at Datadog</title>
-      <link>https://careers.datadoghq.com/detail/8415483/?gh_jid=8415483</link>
-      <guid isPermaLink="false">greenhouse:datadog:8415483</guid>
-      <pubDate>Thu, 17 Dec 2026 09:48:27 GMT</pubDate>
-      <category>Sales</category>
-      <description>Datadog · Thailand, Remote · Sales</description>
     </item>
   </channel>
 </rss>

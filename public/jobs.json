@@ -1,11 +1,183 @@
 {
-  "generatedAt": "2026-12-24T06:21:05.897Z",
+  "generatedAt": "2026-12-24T14:54:43.973Z",
   "sample": false,
   "companyCount": 508,
   "failedCompanies": [
     "DriveWealth"
   ],
   "jobs": [
+    {
+      "id": "greenhouse:gitlab:8999384002",
+      "title": "Senior Revenue Analytics Analyst",
+      "company": "GitLab",
+      "companyKey": "greenhouse:gitlab",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8999384002",
+      "department": "Field Operations",
+      "type": "",
+      "field": "Data",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 132000,
+        "max": 198000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-24T14:48:59.000Z",
+      "firstSeen": "2026-12-24T14:54:43.973Z"
+    },
+    {
+      "id": "ashby:n8n:5c5e6ff6-bca2-42fc-ba05-b69519d67bb9",
+      "title": "Enterprise Account Executive US Central (Remote US Central)",
+      "company": "n8n",
+      "companyKey": "ashby:n8n",
+      "location": "Remote (Texas, United States)",
+      "url": "https://jobs.ashbyhq.com/n8n/5c5e6ff6-bca2-42fc-ba05-b69519d67bb9",
+      "department": "Sales",
+      "type": "Full-time",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 220500,
+        "max": 258000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-24T13:36:55.791Z",
+      "firstSeen": "2026-12-24T14:54:43.973Z"
+    },
+    {
+      "id": "lever:toptal:f1bb0576-68a5-4954-8dd6-ece0c5256177",
+      "title": "Enterprise Sales Executive, Healthcare and Life Sciences",
+      "company": "Toptal",
+      "companyKey": "lever:toptal",
+      "location": "Anywhere",
+      "url": "https://jobs.lever.co/toptal/f1bb0576-68a5-4954-8dd6-ece0c5256177",
+      "department": "Customer",
+      "type": "Full-time",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "Worldwide"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-24T13:20:29.076Z",
+      "firstSeen": "2026-12-24T14:54:43.973Z"
+    },
+    {
+      "id": "greenhouse:twilio:8511690",
+      "title": "Strategic Account Executive",
+      "company": "Twilio",
+      "companyKey": "greenhouse:twilio",
+      "location": "Remote - United Kingdom",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8511690",
+      "department": "Sales",
+      "type": "",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "UK",
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-24T11:56:35.000Z",
+      "firstSeen": "2026-12-24T14:54:43.973Z"
+    },
+    {
+      "id": "greenhouse:gitlab:8998729002",
+      "title": "New Business Account Executive - DACH",
+      "company": "GitLab",
+      "companyKey": "greenhouse:gitlab",
+      "location": "Remote, Germany",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8998729002",
+      "department": "New Business - EMEA",
+      "type": "",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-24T11:03:43.000Z",
+      "firstSeen": "2026-12-24T14:54:43.973Z"
+    },
+    {
+      "id": "greenhouse:monzo:8405454",
+      "title": "Disputes Expert",
+      "company": "Monzo",
+      "companyKey": "greenhouse:monzo",
+      "location": "Remote (UK)",
+      "url": "https://job-boards.greenhouse.io/monzo/jobs/8405454",
+      "department": "Customer Operations",
+      "type": "",
+      "field": "Operations",
+      "level": "Mid level",
+      "regions": [
+        "UK",
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-24T09:30:00.000Z",
+      "firstSeen": "2026-12-24T14:54:43.973Z"
+    },
+    {
+      "id": "greenhouse:gitlab:8993714002",
+      "title": "Strategic Pursuits Account Executive, DACH",
+      "company": "GitLab",
+      "companyKey": "greenhouse:gitlab",
+      "location": "Remote, Germany",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993714002",
+      "department": "EMEA - Enterprise",
+      "type": "",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-24T09:27:47.000Z",
+      "firstSeen": "2026-12-24T14:54:43.973Z"
+    },
+    {
+      "id": "greenhouse:alpaca:6295605004",
+      "title": "Product Manager, Global Stocks Product Manager, Global Stocks (APAC)",
+      "company": "Alpaca",
+      "companyKey": "greenhouse:alpaca",
+      "location": "Remote - APAC",
+      "url": "https://job-boards.greenhouse.io/alpaca/jobs/6295605004",
+      "department": "Product",
+      "type": "",
+      "field": "Product",
+      "level": "Mid level",
+      "regions": [
+        "Worldwide"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-24T09:00:09.000Z",
+      "firstSeen": "2026-12-24T14:54:43.973Z"
+    },
     {
       "id": "ashby:langchain:d8a8c75c-0456-440c-982e-3061133ad7f3",
       "title": "Senior Software Engineer, Database Reliability",
@@ -6744,27 +6916,6 @@
       "firstSeen": "2026-12-21T20:19:01.936Z"
     },
     {
-      "id": "greenhouse:okta:8498051",
-      "title": "Staff Product Manager",
-      "company": "Okta",
-      "companyKey": "greenhouse:okta",
-      "location": "United Kingdom Remote",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8498051",
-      "department": "Product Management",
-      "type": "",
-      "field": "Product",
-      "level": "Senior & lead",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-21T18:31:25.000Z",
-      "firstSeen": "2026-12-21T20:19:01.936Z"
-    },
-    {
       "id": "greenhouse:daybreakhealth:5333509007",
       "title": "LCSW, LPC, LMFT - Remote, Spanish preferred, up to $85/hour",
       "company": "Daybreak Health",
@@ -8402,8 +8553,8 @@
       "green": false,
       "envTopics": [],
       "salary": {
-        "min": 230000,
-        "max": 430000,
+        "min": 115000,
+        "max": 215000,
         "currency": "USD",
         "period": "year"
       },
@@ -10854,7 +11005,7 @@
       "envTopics": [],
       "salary": {
         "min": 220500,
-        "max": 257300,
+        "max": 286700,
         "currency": "USD",
         "period": "year"
       },
@@ -16311,26 +16462,6 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-12-16T15:44:41.000Z",
-      "firstSeen": "2026-12-16T23:07:01.281Z"
-    },
-    {
-      "id": "greenhouse:gitlab:8972130002",
-      "title": "Strategic Account Executive, France",
-      "company": "GitLab",
-      "companyKey": "greenhouse:gitlab",
-      "location": "Remote, France",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8972130002",
-      "department": "EMEA - Enterprise",
-      "type": "",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-16T15:31:49.000Z",
       "firstSeen": "2026-12-16T23:07:01.281Z"
     },
     {
@@ -34870,31 +35001,6 @@
       "firstSeen": "2026-12-08T21:27:02.635Z"
     },
     {
-      "id": "ashby:openly:dad24a00-3e14-4564-839c-7254df61ee6e",
-      "title": "Engineering Manager",
-      "company": "Openly",
-      "companyKey": "ashby:openly",
-      "location": "Remote - United States",
-      "url": "https://jobs.ashbyhq.com/openly/dad24a00-3e14-4564-839c-7254df61ee6e",
-      "department": "Engineering",
-      "type": "Full-time",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 179500,
-        "max": 201600,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-08T21:23:00.944Z",
-      "firstSeen": "2026-12-08T21:27:02.635Z"
-    },
-    {
       "id": "greenhouse:tebra:4759321005",
       "title": "AI Senior Forward Deployed Engineer",
       "company": "Tebra",
@@ -45389,27 +45495,6 @@
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
-      "id": "greenhouse:alpaca:6278092004",
-      "title": "Business Recruiter - Contract",
-      "company": "Alpaca",
-      "companyKey": "greenhouse:alpaca",
-      "location": "Remote - EU - UK",
-      "url": "https://job-boards.greenhouse.io/alpaca/jobs/6278092004",
-      "department": "People",
-      "type": "",
-      "field": "People & HR",
-      "level": "Mid level",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-02T17:54:39.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
       "id": "lever:foodsmart:1b5d9d85-b5c3-4f2a-8f90-1c643ef069bc",
       "title": "Food Operations Analyst",
       "company": "Foodsmart",
@@ -46426,26 +46511,6 @@
       },
       "postedAt": "2026-12-02T12:44:23.918Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:chainguard:4732963006",
-      "title": "Account Executive - India",
-      "company": "Chainguard",
-      "companyKey": "greenhouse:chainguard",
-      "location": "India - Remote",
-      "url": "https://job-boards.greenhouse.io/chainguard/jobs/4732963006",
-      "department": "International Sales",
-      "type": "",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-02T12:16:17.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
       "id": "greenhouse:gitlab:8961873002",
@@ -54593,267 +54658,6 @@
       "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
-      "id": "greenhouse:databricks:8958602002",
-      "title": "Strategic Enterprise Account Executive, TSA",
-      "company": "Databricks",
-      "companyKey": "greenhouse:databricks",
-      "location": "Remote - Washington D.C.",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8958602002",
-      "department": "Public Sector Sales",
-      "type": "",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 272000,
-        "max": 374000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T14:50:57.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "ashby:openly:c1acda15-096a-4ecc-9ced-ae8cffb6fef6",
-      "title": "Insurance GTM Execution Manager",
-      "company": "Openly",
-      "companyKey": "ashby:openly",
-      "location": "Remote - United States",
-      "url": "https://jobs.ashbyhq.com/openly/c1acda15-096a-4ecc-9ced-ae8cffb6fef6",
-      "department": "Business Development",
-      "type": "Full-time",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 133600,
-        "max": 158000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T14:42:56.267Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:daybreakhealth:5308060007",
-      "title": "Customer Success Manager, Go-To-Market",
-      "company": "Daybreak Health",
-      "companyKey": "greenhouse:daybreakhealth",
-      "location": "Remote - PST",
-      "url": "https://job-boards.greenhouse.io/daybreakhealth/jobs/5308060007",
-      "department": "Sales",
-      "type": "",
-      "field": "Customer success",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 75000,
-        "max": 90000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T14:26:37.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "ashby:virtahealth:40f09821-fb32-4edd-b07a-f268bfaa083e",
-      "title": "Senior Content Designer",
-      "company": "Virta Health",
-      "companyKey": "ashby:virtahealth",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/virtahealth/40f09821-fb32-4edd-b07a-f268bfaa083e",
-      "department": "Clinical Operations",
-      "type": "Full-time",
-      "field": "Design",
-      "level": "Senior & lead",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 111750,
-        "max": 144250,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T14:17:15.318Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:harvey:6eac1a4e-6143-4b38-ad7e-b3f2d8c0a629",
-      "title": "Customer Success Manager, Enterprise, Dusseldorf",
-      "company": "Harvey",
-      "companyKey": "ashby:harvey",
-      "location": "Remote (Germany)",
-      "url": "https://jobs.ashbyhq.com/harvey/6eac1a4e-6143-4b38-ad7e-b3f2d8c0a629",
-      "department": "Customer Success",
-      "type": "Full-time",
-      "field": "Customer success",
-      "level": "Mid level",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-24T13:57:23.908Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "ashby:harvey:9f52cc35-17a3-4ec2-9ff6-f8e28e0e1cf5",
-      "title": "Customer Success Manager, Enterprise, Frankfurt",
-      "company": "Harvey",
-      "companyKey": "ashby:harvey",
-      "location": "Remote (Germany)",
-      "url": "https://jobs.ashbyhq.com/harvey/9f52cc35-17a3-4ec2-9ff6-f8e28e0e1cf5",
-      "department": "Customer Success",
-      "type": "Full-time",
-      "field": "Customer success",
-      "level": "Mid level",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-24T13:57:05.920Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "ashby:sardine:2524d206-42cb-4202-8d85-59e47c72d704",
-      "title": "Software Engineer - Backend",
-      "company": "Sardine",
-      "companyKey": "ashby:sardine",
-      "location": "Remote (India)",
-      "url": "https://jobs.ashbyhq.com/sardine/2524d206-42cb-4202-8d85-59e47c72d704",
-      "department": "Engineering",
-      "type": "Full-time",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 3000000,
-        "max": 5000000,
-        "currency": "INR",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T12:41:55.573Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "ashby:clickhouse:80791932-d554-4b66-8999-c6ad2ec1dd01",
-      "title": "Regional Vice President, Spanish-Speaking Latin America",
-      "company": "ClickHouse",
-      "companyKey": "ashby:clickhouse",
-      "location": "Remote (Mexico City)",
-      "url": "https://jobs.ashbyhq.com/clickhouse/80791932-d554-4b66-8999-c6ad2ec1dd01",
-      "department": "Go-To-Market",
-      "type": "Full-time",
-      "field": "Data",
-      "level": "Senior & lead",
-      "regions": [
-        "Latin America"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-24T12:31:08.287Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "ashby:clickhouse:a2568e6c-5105-46f9-8a05-097083042696",
-      "title": "Country Manager, Brazil",
-      "company": "ClickHouse",
-      "companyKey": "ashby:clickhouse",
-      "location": "Remote (Brazil)",
-      "url": "https://jobs.ashbyhq.com/clickhouse/a2568e6c-5105-46f9-8a05-097083042696",
-      "department": "Go-To-Market",
-      "type": "Full-time",
-      "field": "Data",
-      "level": "Mid level",
-      "regions": [
-        "Latin America"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-24T12:05:37.518Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "greenhouse:gitlab:8937275002",
-      "title": "Senior Threat Research Engineer, Security Factory: Threat Research",
-      "company": "GitLab",
-      "companyKey": "greenhouse:gitlab",
-      "location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8937275002",
-      "department": "Sec Engineering",
-      "type": "",
-      "field": "IT & security",
-      "level": "Senior & lead",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-24T11:10:33.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:cloudflare:8410750",
-      "title": "Marketing Manager, ANZ",
-      "company": "Cloudflare",
-      "companyKey": "greenhouse:cloudflare",
-      "location": "Distributed",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8410750?gh_jid=8410750",
-      "department": "Marketing",
-      "type": "",
-      "field": "Marketing",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-24T11:00:36.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:five9:6269989004",
-      "title": "Field Marketing Manager - UK & Ireland",
-      "company": "Five9",
-      "companyKey": "greenhouse:five9",
-      "location": "Remote, United Kingdom",
-      "url": "https://www.five9.com/about/careers/job-detail?gh_jid=6269989004",
-      "department": "Growth Marketing",
-      "type": "",
-      "field": "Marketing",
-      "level": "Mid level",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-24T10:43:40.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
       "id": "ashby:overstory:f88e4666-2265-442f-8fb7-e627f2bcad07",
       "title": "Staff Technical Recruiter",
       "company": "Overstory",
@@ -54872,66 +54676,6 @@
       "salary": null,
       "postedAt": "2026-11-24T10:37:29.720Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "greenhouse:jamf:6269966004",
-      "title": "Senior Enterprise Account Executive | New Logo | Chennai/Hyderabad",
-      "company": "Jamf",
-      "companyKey": "greenhouse:jamf",
-      "location": "India - Remote",
-      "url": "https://www.jamf.com/about/careers/jobs/?gh_jid=6269966004&gh_jid=6269966004",
-      "department": "Sales",
-      "type": "",
-      "field": "Sales",
-      "level": "Senior & lead",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-24T09:29:00.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:twilio:8405801",
-      "title": "Presales Architect",
-      "company": "Twilio",
-      "companyKey": "greenhouse:twilio",
-      "location": "Remote - Singapore",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
-      "department": "Enterprise Sales",
-      "type": "",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-24T07:55:26.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "greenhouse:jamf:6266002004",
-      "title": "Enterprise Support Engineer, APAC",
-      "company": "Jamf",
-      "companyKey": "greenhouse:jamf",
-      "location": "Australia - Remote",
-      "url": "https://www.jamf.com/about/careers/jobs/?gh_jid=6266002004&gh_jid=6266002004",
-      "department": "Technical Support",
-      "type": "",
-      "field": "Customer success",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-24T07:07:31.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
       "id": "greenhouse:blueland:4519055009",
