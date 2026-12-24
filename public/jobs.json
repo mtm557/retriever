@@ -1,11 +1,279 @@
 {
-  "generatedAt": "2026-12-23T23:45:21.506Z",
+  "generatedAt": "2026-12-24T06:21:05.897Z",
   "sample": false,
   "companyCount": 508,
   "failedCompanies": [
     "DriveWealth"
   ],
   "jobs": [
+    {
+      "id": "ashby:langchain:d8a8c75c-0456-440c-982e-3061133ad7f3",
+      "title": "Senior Software Engineer, Database Reliability",
+      "company": "LangChain",
+      "companyKey": "ashby:langchain",
+      "location": "Remote - Europe",
+      "url": "https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3",
+      "department": "Engineering",
+      "type": "Full-time",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 185000,
+        "max": 250000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-24T06:16:59.425Z",
+      "firstSeen": "2026-12-24T06:21:05.897Z"
+    },
+    {
+      "id": "greenhouse:gitlab:8987043002",
+      "title": "Public Sector Strategic Account Executive, Federal Civilian",
+      "company": "GitLab",
+      "companyKey": "greenhouse:gitlab",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987043002",
+      "department": "PubSec - FED",
+      "type": "",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 122000,
+        "max": 205200,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-24T03:53:10.000Z",
+      "firstSeen": "2026-12-24T06:21:05.897Z"
+    },
+    {
+      "id": "greenhouse:gitlab:8986983002",
+      "title": "Public Sector Strategic Account Executive, FSI",
+      "company": "GitLab",
+      "companyKey": "greenhouse:gitlab",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8986983002",
+      "department": "PubSec - FED",
+      "type": "",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 122000,
+        "max": 205200,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-24T03:19:47.000Z",
+      "firstSeen": "2026-12-24T06:21:05.897Z"
+    },
+    {
+      "id": "lever:alltrails:d7389e57-253f-4e10-9fd7-cc4eac13e6d1",
+      "title": "Outdoor Data Operations Contractor",
+      "company": "AllTrails",
+      "companyKey": "lever:alltrails",
+      "location": "Remote",
+      "url": "https://jobs.lever.co/alltrails/d7389e57-253f-4e10-9fd7-cc4eac13e6d1",
+      "department": "Data Integrity",
+      "type": "Contract",
+      "field": "Data",
+      "level": "Mid level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 20,
+        "max": 25,
+        "currency": "USD",
+        "period": "hour"
+      },
+      "postedAt": "2026-12-24T03:15:35.160Z",
+      "firstSeen": "2026-12-24T06:21:05.897Z"
+    },
+    {
+      "id": "lever:alltrails:2b412445-f3ed-4fb6-aa1d-b6b8a9e2c0fe",
+      "title": "International Trail Data Contractor, France",
+      "company": "AllTrails",
+      "companyKey": "lever:alltrails",
+      "location": "REMOTE",
+      "url": "https://jobs.lever.co/alltrails/2b412445-f3ed-4fb6-aa1d-b6b8a9e2c0fe",
+      "department": "Data Integrity",
+      "type": "Contract",
+      "field": "Data",
+      "level": "Mid level",
+      "regions": [
+        "Worldwide"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 20,
+        "max": 25,
+        "currency": "USD",
+        "period": "hour"
+      },
+      "postedAt": "2026-12-24T02:48:38.224Z",
+      "firstSeen": "2026-12-24T06:21:05.897Z"
+    },
+    {
+      "id": "lever:alltrails:4ccf605f-2947-4ec5-98bf-19351953ea4b",
+      "title": "International Trail Data Contractor, Italy",
+      "company": "AllTrails",
+      "companyKey": "lever:alltrails",
+      "location": "Italy, Remote",
+      "url": "https://jobs.lever.co/alltrails/4ccf605f-2947-4ec5-98bf-19351953ea4b",
+      "department": "Data Integrity",
+      "type": "Contract",
+      "field": "Data",
+      "level": "Mid level",
+      "regions": [
+        "Worldwide"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 20,
+        "max": 25,
+        "currency": "USD",
+        "period": "hour"
+      },
+      "postedAt": "2026-12-24T02:41:46.518Z",
+      "firstSeen": "2026-12-24T06:21:05.897Z"
+    },
+    {
+      "id": "ashby:airwallex:b48b5501-3ea9-40d5-90a6-0f4ff7ef3a20",
+      "title": "Account Executive, Commercial (Pacific Time Zone)",
+      "company": "Airwallex",
+      "companyKey": "ashby:airwallex",
+      "location": "US - Remote",
+      "url": "https://jobs.ashbyhq.com/airwallex/b48b5501-3ea9-40d5-90a6-0f4ff7ef3a20",
+      "department": "SME & Growth Business",
+      "type": "Full-time",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 146000,
+        "max": 200000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-24T02:01:06.673Z",
+      "firstSeen": "2026-12-24T06:21:05.897Z"
+    },
+    {
+      "id": "ashby:airwallex:20c5d721-0975-40a7-b34e-33418d0f7212",
+      "title": "Account Executive, Commercial (Pacific Time Zone)",
+      "company": "Airwallex",
+      "companyKey": "ashby:airwallex",
+      "location": "US - Remote",
+      "url": "https://jobs.ashbyhq.com/airwallex/20c5d721-0975-40a7-b34e-33418d0f7212",
+      "department": "SME & Growth Business",
+      "type": "Full-time",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 186000,
+        "max": 268000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-24T02:00:36.448Z",
+      "firstSeen": "2026-12-24T06:21:05.897Z"
+    },
+    {
+      "id": "greenhouse:tailscale:4766957005",
+      "title": "Software Engineer, Infrastructure & Tooling",
+      "company": "Tailscale",
+      "companyKey": "greenhouse:tailscale",
+      "location": "Remote (United States)",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4766957005",
+      "department": "Engineering",
+      "type": "",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 163000,
+        "max": 204000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-24T00:34:31.000Z",
+      "firstSeen": "2026-12-24T06:21:05.897Z"
+    },
+    {
+      "id": "greenhouse:tailscale:4766948005",
+      "title": "Software Engineer, Infrastructure & Tooling",
+      "company": "Tailscale",
+      "companyKey": "greenhouse:tailscale",
+      "location": "Remote (Canada)",
+      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4766948005",
+      "department": "Engineering",
+      "type": "",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "Canada"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 218420,
+        "max": 273360,
+        "currency": "CAD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-24T00:34:28.000Z",
+      "firstSeen": "2026-12-24T06:21:05.897Z"
+    },
+    {
+      "id": "ashby:overstory:a001fbdb-0ca9-4735-8e31-c1410f200c17",
+      "title": "Senior Software Engineer",
+      "company": "Overstory",
+      "companyKey": "ashby:overstory",
+      "location": "Remote (United States)",
+      "url": "https://jobs.ashbyhq.com/overstory/a001fbdb-0ca9-4735-8e31-c1410f200c17",
+      "department": "Engineering",
+      "type": "Full-time",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": true,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-24T00:29:51.538Z",
+      "firstSeen": "2026-12-24T06:21:05.897Z"
+    },
     {
       "id": "ashby:airwallex:2f7dd735-114e-48a8-9cad-4df35708d71b",
       "title": "Senior Manager, Financial Crime Investigations & Intelligence",
@@ -5975,29 +6243,6 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-12-21T20:16:30.000Z",
-      "firstSeen": "2026-12-21T20:19:01.936Z"
-    },
-    {
-      "id": "ashby:talkiatry:31a50354-00d2-4785-b8aa-3192d91a5e32",
-      "title": "Recruiting Coordinator",
-      "company": "Talkiatry",
-      "companyKey": "ashby:talkiatry",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/talkiatry/31a50354-00d2-4785-b8aa-3192d91a5e32",
-      "department": "Corporate & Technology",
-      "type": "Full-time",
-      "field": "People & HR",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 50000,
-        "max": 60000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-21T20:15:10.310Z",
       "firstSeen": "2026-12-21T20:19:01.936Z"
     },
     {
@@ -17412,46 +17657,6 @@
       "firstSeen": "2026-12-16T23:07:01.281Z"
     },
     {
-      "id": "ashby:elevenlabs:8087977b-f97b-489e-b144-c9444e3d04ad",
-      "title": "Global Banking & Financial Services Industry Lead",
-      "company": "ElevenLabs",
-      "companyKey": "ashby:elevenlabs",
-      "location": "Remote (United States)",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/8087977b-f97b-489e-b144-c9444e3d04ad",
-      "department": "Revenue",
-      "type": "Full-time",
-      "field": "Finance",
-      "level": "Senior & lead",
-      "regions": [
-        "Worldwide"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-15T22:27:39.601Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "ashby:elevenlabs:0a4415c0-d16e-4ae2-9e65-1c77f9dbdedf",
-      "title": "Global Healthcare Industry Lead",
-      "company": "ElevenLabs",
-      "companyKey": "ashby:elevenlabs",
-      "location": "Remote (United States)",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/0a4415c0-d16e-4ae2-9e65-1c77f9dbdedf",
-      "department": "Revenue",
-      "type": "Full-time",
-      "field": "Healthcare",
-      "level": "Senior & lead",
-      "regions": [
-        "Worldwide"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-15T22:27:27.424Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
       "id": "greenhouse:elationhealth:8486608",
       "title": "Commercial Operations Principal",
       "company": "Elation Health",
@@ -18466,27 +18671,6 @@
         "period": "year"
       },
       "postedAt": "2026-12-15T18:22:48.085Z",
-      "firstSeen": "2026-12-16T03:48:01.261Z"
-    },
-    {
-      "id": "greenhouse:monzo:8488070",
-      "title": "Supplier Ops Performance Manager, Vulnerable Customers",
-      "company": "Monzo",
-      "companyKey": "greenhouse:monzo",
-      "location": "Cardiff, London or Remote (UK)",
-      "url": "https://job-boards.greenhouse.io/monzo/jobs/8488070",
-      "department": "Customer Operations",
-      "type": "",
-      "field": "Operations",
-      "level": "Mid level",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-15T18:21:19.000Z",
       "firstSeen": "2026-12-16T03:48:01.261Z"
     },
     {
@@ -32362,31 +32546,6 @@
       "firstSeen": "2026-12-09T22:33:09.014Z"
     },
     {
-      "id": "ashby:rula:846782b9-3eb9-4350-9dcf-d0363dc2cd67",
-      "title": "Sr. Software Engineer - Patient Experience",
-      "company": "Rula Health",
-      "companyKey": "ashby:rula",
-      "location": "Remote - United States",
-      "url": "https://jobs.ashbyhq.com/rula/846782b9-3eb9-4350-9dcf-d0363dc2cd67",
-      "department": "Engineering",
-      "type": "Full-time",
-      "field": "Software",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 166000,
-        "max": 203000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-09T21:04:42.728Z",
-      "firstSeen": "2026-12-09T22:33:09.014Z"
-    },
-    {
       "id": "greenhouse:coinbase:8460670",
       "title": "Senior Compliance Officer – Equities Broker-Dealer",
       "company": "Coinbase",
@@ -32879,56 +33038,6 @@
       },
       "postedAt": "2026-12-09T19:06:11.504Z",
       "firstSeen": "2026-12-09T22:33:09.014Z"
-    },
-    {
-      "id": "ashby:airwallex:93fbdfcd-098c-4beb-b031-ffdf896645a4",
-      "title": "Account Executive, Commercial (Pacific Time Zone)",
-      "company": "Airwallex",
-      "companyKey": "ashby:airwallex",
-      "location": "US - Remote",
-      "url": "https://jobs.ashbyhq.com/airwallex/93fbdfcd-098c-4beb-b031-ffdf896645a4",
-      "department": "SME & Growth Business",
-      "type": "Full-time",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 186000,
-        "max": 268000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-09T19:05:47.002Z",
-      "firstSeen": "2026-12-09T22:33:09.014Z"
-    },
-    {
-      "id": "ashby:airwallex:696011fb-e887-4e3e-beb8-bd17aea0986e",
-      "title": "Account Executive, Commercial (Pacific Time Zone)",
-      "company": "Airwallex",
-      "companyKey": "ashby:airwallex",
-      "location": "US - Remote",
-      "url": "https://jobs.ashbyhq.com/airwallex/696011fb-e887-4e3e-beb8-bd17aea0986e",
-      "department": "SME & Growth Business",
-      "type": "Full-time",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 146000,
-        "max": 200000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-09T19:04:14.359Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
       "id": "greenhouse:wikimedia:8465178",
@@ -33730,7 +33839,12 @@
       ],
       "green": false,
       "envTopics": [],
-      "salary": null,
+      "salary": {
+        "min": 162000,
+        "max": 218000,
+        "currency": "USD",
+        "period": "year"
+      },
       "postedAt": "2026-12-09T14:47:03.488Z",
       "firstSeen": "2026-12-09T22:33:09.014Z"
     },
@@ -35870,31 +35984,6 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-12-08T17:10:50.774Z",
-      "firstSeen": "2026-12-08T21:27:02.635Z"
-    },
-    {
-      "id": "greenhouse:salesloft:8440091",
-      "title": "Principal Revenue Enablement Manager",
-      "company": "Salesloft",
-      "companyKey": "greenhouse:salesloft",
-      "location": "United States, Remote",
-      "url": "https://www.salesloft.com/company/careers?gh_jid=8440091",
-      "department": "Sales Enablement",
-      "type": "",
-      "field": "Sales",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 130000,
-        "max": 170000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-08T16:59:43.000Z",
       "firstSeen": "2026-12-08T21:27:02.635Z"
     },
     {
@@ -42080,31 +42169,6 @@
       "salary": null,
       "postedAt": "2026-12-03T20:08:50.000Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:chainguard:4730756006",
-      "title": "Sr. Technical Program Manager",
-      "company": "Chainguard",
-      "companyKey": "greenhouse:chainguard",
-      "location": "United States - Remote",
-      "url": "https://job-boards.greenhouse.io/chainguard/jobs/4730756006",
-      "department": "Product Management",
-      "type": "",
-      "field": "Operations",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 169000,
-        "max": 198500,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-03T19:53:06.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
       "id": "ashby:hopper:10806f01-8d4b-4d36-8824-362a87caf1ab",
@@ -54867,597 +54931,6 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-11-24T07:07:31.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "ashby:openai:f5a29cef-1699-4619-ab8f-06b7038038ff",
-      "title": "VC Partnerships Lead",
-      "company": "OpenAI",
-      "companyKey": "ashby:openai",
-      "location": "Bangalore - Remote",
-      "url": "https://jobs.ashbyhq.com/openai/f5a29cef-1699-4619-ab8f-06b7038038ff",
-      "department": "Go To Market",
-      "type": "Full-time",
-      "field": "Sales",
-      "level": "Senior & lead",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-24T06:17:12.400Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "ashby:omni:b7b60407-17e5-4b25-855d-6667c9fc15b3",
-      "title": "Solutions Engineer II, Pre-Sales",
-      "company": "Omni",
-      "companyKey": "ashby:omni",
-      "location": "Remote - US",
-      "url": "https://jobs.ashbyhq.com/omni/b7b60407-17e5-4b25-855d-6667c9fc15b3",
-      "department": "Solutions Engineering",
-      "type": "Full-time",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 170000,
-        "max": 210000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T04:16:08.980Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "lever:lyrahealth:9a94e598-8456-418e-84fc-4c61a804e199",
-      "title": "Mental Health Therapist - W2 - Telehealth (Unrestricted LCSW,  LMFT w/Diagnostic Privilege - New York)",
-      "company": "Lyra Health",
-      "companyKey": "lever:lyrahealth",
-      "location": "Remote (New York)",
-      "url": "https://jobs.lever.co/lyrahealth/9a94e598-8456-418e-84fc-4c61a804e199",
-      "department": "LCA",
-      "type": "Full-time",
-      "field": "Healthcare",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 78000,
-        "max": 92000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T04:00:14.895Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "lever:lyrahealth:ca806a9f-e467-475e-b9da-727cc5fcec6a",
-      "title": "Mental Health Therapist - W2 - Telehealth (Unrestricted License LISW-CP, LMFT, LPC- South Carolina)",
-      "company": "Lyra Health",
-      "companyKey": "lever:lyrahealth",
-      "location": "Remote (South Carolina)",
-      "url": "https://jobs.lever.co/lyrahealth/ca806a9f-e467-475e-b9da-727cc5fcec6a",
-      "department": "LCA",
-      "type": "Full-time",
-      "field": "Healthcare",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 70000,
-        "max": 78000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T03:59:07.890Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "lever:lyrahealth:dee3214c-a503-421c-b13e-fe51f3b51682",
-      "title": "Mental Health Therapist - W2 -Telehealth (Unrestricted LCSW, LMFT, LCMHC - North Carolina)",
-      "company": "Lyra Health",
-      "companyKey": "lever:lyrahealth",
-      "location": "Remote (North Carolina)",
-      "url": "https://jobs.lever.co/lyrahealth/dee3214c-a503-421c-b13e-fe51f3b51682",
-      "department": "LCA",
-      "type": "Full-time",
-      "field": "Healthcare",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 70000,
-        "max": 70000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T03:57:48.401Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "lever:lyrahealth:2179ecca-066e-4e1d-bee2-b8ece1d7aa14",
-      "title": "Mental Health Therapist - Telehealth (Unrestricted LCSW, LMFT, LPC - New Jersey)",
-      "company": "Lyra Health",
-      "companyKey": "lever:lyrahealth",
-      "location": "Remote (New Jersey)",
-      "url": "https://jobs.lever.co/lyrahealth/2179ecca-066e-4e1d-bee2-b8ece1d7aa14",
-      "department": "LCA",
-      "type": "Full-time",
-      "field": "Healthcare",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 92000,
-        "max": 92000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T03:56:12.501Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "lever:lyrahealth:f58202da-cfe7-4922-8c89-2a85597698cd",
-      "title": "Mental Health Therapist - W2 - Telehealth (Unrestricted License LMSW-C, LMFT, LPC - Michigan)",
-      "company": "Lyra Health",
-      "companyKey": "lever:lyrahealth",
-      "location": "Remote (Michigan)",
-      "url": "https://jobs.lever.co/lyrahealth/f58202da-cfe7-4922-8c89-2a85597698cd",
-      "department": "LCA",
-      "type": "Full-time",
-      "field": "Healthcare",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 78000,
-        "max": 78000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T03:55:10.124Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "lever:lyrahealth:f0f16eee-0b8c-4a77-bca2-1055386e3f25",
-      "title": "Mental Health Therapist - W2 - Telehealth (Unrestricted LCSW, LMFT, LPC- Pennsylvania)",
-      "company": "Lyra Health",
-      "companyKey": "lever:lyrahealth",
-      "location": "Remote (Pennsylvania)",
-      "url": "https://jobs.lever.co/lyrahealth/f0f16eee-0b8c-4a77-bca2-1055386e3f25",
-      "department": "LCA",
-      "type": "Full-time",
-      "field": "Healthcare",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 78000,
-        "max": 92000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T03:53:56.527Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "lever:lyrahealth:80f04dff-3365-4e99-a7a5-c35168871595",
-      "title": "Mental Health Therapist - Telehealth (Unrestricted License LCSW, LMFT, LPC - Texas)",
-      "company": "Lyra Health",
-      "companyKey": "lever:lyrahealth",
-      "location": "Remote (Texas)",
-      "url": "https://jobs.lever.co/lyrahealth/80f04dff-3365-4e99-a7a5-c35168871595",
-      "department": "LCA",
-      "type": "Full-time",
-      "field": "Healthcare",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 78000,
-        "max": 78000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T03:52:26.401Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "lever:lyrahealth:49887369-2415-42cb-9fde-bbca4e7a5225",
-      "title": "Mental Health Therapist - Telehealth (Unrestricted License LCSW, LMFT, LPC w/ MHSP - Tennessee)",
-      "company": "Lyra Health",
-      "companyKey": "lever:lyrahealth",
-      "location": "Remote (Tennessee)",
-      "url": "https://jobs.lever.co/lyrahealth/49887369-2415-42cb-9fde-bbca4e7a5225",
-      "department": "LCA",
-      "type": "Full-time",
-      "field": "Healthcare",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 70000,
-        "max": 70000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T03:50:59.983Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "lever:lyrahealth:e2dda625-bc03-4544-bc89-a0f925df8ff4",
-      "title": "Mental Health Therapist - W2 - Telehealth (Unrestricted License LICSW, LMFT, LMHC - Massachusetts)",
-      "company": "Lyra Health",
-      "companyKey": "lever:lyrahealth",
-      "location": "Remote (Massachusetts)",
-      "url": "https://jobs.lever.co/lyrahealth/e2dda625-bc03-4544-bc89-a0f925df8ff4",
-      "department": "LCA",
-      "type": "Full-time",
-      "field": "Healthcare",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 78000,
-        "max": 92000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T03:48:37.615Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "lever:lyrahealth:5a346332-9ddd-4253-bcd4-70c2bfc33b65",
-      "title": "Mental Health Therapist - Telehealth (Unrestricted License LISW, LISW-S, IMFT, LPCC - Ohio)",
-      "company": "Lyra Health",
-      "companyKey": "lever:lyrahealth",
-      "location": "Remote (Ohio)",
-      "url": "https://jobs.lever.co/lyrahealth/5a346332-9ddd-4253-bcd4-70c2bfc33b65",
-      "department": "LCA",
-      "type": "Full-time",
-      "field": "Healthcare",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 70000,
-        "max": 78000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T03:46:18.347Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "lever:lyrahealth:d1c3de94-ed64-4153-ae29-49df7b79c776",
-      "title": "Mental Health Therapist - W2 - Full-Time - Telehealth (Unrestricted License LCSW, LMFT, LMHC - Indiana)",
-      "company": "Lyra Health",
-      "companyKey": "lever:lyrahealth",
-      "location": "Remote (Indiana)",
-      "url": "https://jobs.lever.co/lyrahealth/d1c3de94-ed64-4153-ae29-49df7b79c776",
-      "department": "LCA",
-      "type": "Full-time",
-      "field": "Healthcare",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 70000,
-        "max": 78000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T03:44:10.885Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "lever:lyrahealth:881569ed-29dc-4721-bf00-5366d23bf3e3",
-      "title": "Mental Health Therapist - Telehealth (Unrestricted License LCSW, LMFT, LPC - Virginia)",
-      "company": "Lyra Health",
-      "companyKey": "lever:lyrahealth",
-      "location": "Remote (Virginia)",
-      "url": "https://jobs.lever.co/lyrahealth/881569ed-29dc-4721-bf00-5366d23bf3e3",
-      "department": "LCA",
-      "type": "Full-time",
-      "field": "Healthcare",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 78000,
-        "max": 78000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T03:41:53.323Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "lever:lyrahealth:5ed7e02b-ce09-4f7a-8b6d-95217bf18265",
-      "title": "Mental Health Therapist - Telehealth (Unrestricted License LICSW, LMFT, LMHC - Washington State)",
-      "company": "Lyra Health",
-      "companyKey": "lever:lyrahealth",
-      "location": "Remote (Washington State)",
-      "url": "https://jobs.lever.co/lyrahealth/5ed7e02b-ce09-4f7a-8b6d-95217bf18265",
-      "department": "LCA",
-      "type": "Full-time",
-      "field": "Healthcare",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 70000,
-        "max": 92196,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T03:40:24.287Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "lever:lyrahealth:411a0502-67e6-4216-a252-2e4ddb30a443",
-      "title": "Mental Health Therapist - W2 - Telehealth (Unrestricted License LCSW, LMFT, LPC - Connecticut)",
-      "company": "Lyra Health",
-      "companyKey": "lever:lyrahealth",
-      "location": "Remote (Connecticut)",
-      "url": "https://jobs.lever.co/lyrahealth/411a0502-67e6-4216-a252-2e4ddb30a443",
-      "department": "LCA",
-      "type": "Full-time",
-      "field": "Healthcare",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 78000,
-        "max": 92000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T03:37:14.208Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "lever:lyrahealth:3d57fda8-3d9e-4274-9293-ccac9d53273a",
-      "title": "Mental Health Therapist - W2 - Full-Time - Telehealth (Unrestricted License LCSW, LMFT, LPCC - California)",
-      "company": "Lyra Health",
-      "companyKey": "lever:lyrahealth",
-      "location": "Remote (California)",
-      "url": "https://jobs.lever.co/lyrahealth/3d57fda8-3d9e-4274-9293-ccac9d53273a",
-      "department": "LCA",
-      "type": "Full-time",
-      "field": "Healthcare",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 92000,
-        "max": 92000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T03:34:22.325Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:helpscout:124fc642-1462-413e-9999-526ccf717752",
-      "title": "SEO / AEO Lead",
-      "company": "Help Scout",
-      "companyKey": "ashby:helpscout",
-      "location": "Remote (United States)",
-      "url": "https://jobs.ashbyhq.com/helpscout/124fc642-1462-413e-9999-526ccf717752",
-      "department": "GTM",
-      "type": "Full-time",
-      "field": "Marketing",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-24T02:09:05.627Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:gitlab:8950909002",
-      "title": "Business Development Representative, Japan",
-      "company": "GitLab",
-      "companyKey": "greenhouse:gitlab",
-      "location": "Remote, Japan",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950909002",
-      "department": "Sales Development",
-      "type": "",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-24T02:05:22.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:virtahealth:80c11f02-5f7a-49e6-b866-d72efbe6e5f3",
-      "title": "Contract Enrollment Nurse",
-      "company": "Virta Health",
-      "companyKey": "ashby:virtahealth",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/virtahealth/80c11f02-5f7a-49e6-b866-d72efbe6e5f3",
-      "department": "Science & Medicine",
-      "type": "Contract",
-      "field": "Healthcare",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 34.06,
-        "max": 34.06,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T01:49:27.692Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:affirm:8207048003",
-      "title": "Senior Counsel Marketing",
-      "company": "Affirm",
-      "companyKey": "greenhouse:affirm",
-      "location": "Remote US",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8207048003",
-      "department": "Legal Platform Services",
-      "type": "",
-      "field": "Marketing",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-24T01:40:46.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "greenhouse:gitlab:8955887002",
-      "title": "Principal Executive Recruiter, R&D",
-      "company": "GitLab",
-      "companyKey": "greenhouse:gitlab",
-      "location": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955887002",
-      "department": "Talent Acquisition",
-      "type": "",
-      "field": "People & HR",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 184800,
-        "max": 314400,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T01:05:27.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:render:566c3a20-bfc3-4ba0-a6f4-d378e05a5525",
-      "title": "Software Engineer, Platform Security (All Levels)",
-      "company": "Render",
-      "companyKey": "ashby:render",
-      "location": "Remote: United States",
-      "url": "https://jobs.ashbyhq.com/render/566c3a20-bfc3-4ba0-a6f4-d378e05a5525",
-      "department": "Engineering",
-      "type": "Full-time",
-      "field": "IT & security",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 170000,
-        "max": 290000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-24T00:04:35.849Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:cloudflare:8402703",
-      "title": "Senior Majors Account Executive - Nashville",
-      "company": "Cloudflare",
-      "companyKey": "greenhouse:cloudflare",
-      "location": "Distributed",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8402703?gh_jid=8402703",
-      "department": "Sales",
-      "type": "",
-      "field": "Sales",
-      "level": "Senior & lead",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-24T00:02:28.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:ethoslife:8906217002",
-      "title": "Staff Software Engineer",
-      "company": "Ethos",
-      "companyKey": "greenhouse:ethoslife",
-      "location": "Remote US",
-      "url": "https://job-boards.greenhouse.io/ethoslife/jobs/8906217002",
-      "department": "Software Engineering",
-      "type": "",
-      "field": "Software",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-23T23:55:37.000Z",
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
