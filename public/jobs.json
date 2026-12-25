@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:26:29.923Z",
+  "generatedAt": "2026-12-25T09:10:13.149Z",
   "sample": false,
   "companyCount": 508,
   "failedCompanies": [
@@ -16765,26 +16765,6 @@
       "firstSeen": "2026-12-16T15:28:22.317Z"
     },
     {
-      "id": "greenhouse:stripe:8387814",
-      "title": "Deal Strategist",
-      "company": "Stripe",
-      "companyKey": "greenhouse:stripe",
-      "location": "US Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8387814",
-      "department": "1510 Global Business Services",
-      "type": "",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-16T14:55:19.000Z",
-      "firstSeen": "2026-12-16T15:28:22.317Z"
-    },
-    {
       "id": "greenhouse:gympass:8988375002",
       "title": "Client Sales Enterprise Account Executive",
       "company": "Wellhub",
@@ -21360,46 +21340,6 @@
       "firstSeen": "2026-12-15T07:45:27.434Z"
     },
     {
-      "id": "ashby:elevenlabs:71b1f886-593a-43a3-86db-1ab8e2a83496",
-      "title": "Public Sector Partnerships - US",
-      "company": "ElevenLabs",
-      "companyKey": "ashby:elevenlabs",
-      "location": "Remote (United States)",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/71b1f886-593a-43a3-86db-1ab8e2a83496",
-      "department": "Legal",
-      "type": "Full-time",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-14T23:13:04.689Z",
-      "firstSeen": "2026-12-15T07:45:27.434Z"
-    },
-    {
-      "id": "ashby:elevenlabs:445bbe06-55ea-4bce-ac3c-2f4b85841872",
-      "title": "Public Sector Partnerships - Australia",
-      "company": "ElevenLabs",
-      "companyKey": "ashby:elevenlabs",
-      "location": "Remote (Australia)",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/445bbe06-55ea-4bce-ac3c-2f4b85841872",
-      "department": "Legal",
-      "type": "Full-time",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-14T23:12:55.849Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
       "id": "greenhouse:ethoslife:8971617002",
       "title": "Senior Payroll Specialist",
       "company": "Ethos",
@@ -22640,26 +22580,6 @@
       "salary": null,
       "postedAt": "2026-12-14T20:56:11.000Z",
       "firstSeen": "2026-12-15T07:45:27.434Z"
-    },
-    {
-      "id": "greenhouse:stripe:8438352",
-      "title": "People Operations Specialist, Offboarding",
-      "company": "Stripe",
-      "companyKey": "greenhouse:stripe",
-      "location": "Remote - California, US",
-      "url": "https://stripe.com/jobs/search?gh_jid=8438352",
-      "department": "6510 People Operations",
-      "type": "",
-      "field": "People & HR",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-14T20:55:25.000Z",
-      "firstSeen": "2026-12-16T15:28:22.317Z"
     },
     {
       "id": "greenhouse:alpaca:6292147004",
@@ -53185,111 +53105,6 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-11-25T09:40:43.904Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:gitlab:8959549002",
-      "title": "Business Development Representative, Australia",
-      "company": "GitLab",
-      "companyKey": "greenhouse:gitlab",
-      "location": "Remote, Australia",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8959549002",
-      "department": "Sales Development",
-      "type": "",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-25T05:15:42.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:thumbtack:15170756-4b11-4e6f-8245-42dedb086db7",
-      "title": "Workforce Management Planning Analyst (pooling)",
-      "company": "Thumbtack",
-      "companyKey": "ashby:thumbtack",
-      "location": "Remote, Philippines",
-      "url": "https://jobs.ashbyhq.com/thumbtack/15170756-4b11-4e6f-8245-42dedb086db7",
-      "department": "Commercial Operations",
-      "type": "Full-time",
-      "field": "Operations",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-25T04:12:54.112Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:atbay:8216751003",
-      "title": "SOC Manager",
-      "company": "At-Bay",
-      "companyKey": "greenhouse:atbay",
-      "location": "Remote (US)",
-      "url": "https://job-boards.greenhouse.io/atbay/jobs/8216751003",
-      "department": "Security Services",
-      "type": "",
-      "field": "IT & security",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-25T03:33:30.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:braze:8415902",
-      "title": "Account Executive, Enterprise - Financial Services",
-      "company": "Braze",
-      "companyKey": "greenhouse:braze",
-      "location": "Remote - Australia",
-      "url": "https://job-boards.greenhouse.io/braze/jobs/8415902",
-      "department": "Sales",
-      "type": "",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-25T01:42:47.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "ashby:openai:c58aecd7-b306-4c06-9648-8090d0a93217",
-      "title": "Head of Applied AI Architects – Commercial Sales (Midmarket, SMB)",
-      "company": "OpenAI",
-      "companyKey": "ashby:openai",
-      "location": "US - Remote",
-      "url": "https://jobs.ashbyhq.com/openai/c58aecd7-b306-4c06-9648-8090d0a93217",
-      "department": "Go To Market",
-      "type": "Full-time",
-      "field": "Sales",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 276500,
-        "max": 367500,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-25T01:26:31.136Z",
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
