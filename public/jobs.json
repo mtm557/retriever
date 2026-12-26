@@ -1,11 +1,31 @@
 {
-  "generatedAt": "2026-12-26T02:25:04.503Z",
+  "generatedAt": "2026-12-26T10:15:32.211Z",
   "sample": false,
   "companyCount": 508,
   "failedCompanies": [
     "DriveWealth"
   ],
   "jobs": [
+    {
+      "id": "greenhouse:jamf:6299950004",
+      "title": "Technical Support Engineer, APAC",
+      "company": "Jamf",
+      "companyKey": "greenhouse:jamf",
+      "location": "Australia - Remote",
+      "url": "https://www.jamf.com/about/careers/jobs/?gh_jid=6299950004&gh_jid=6299950004",
+      "department": "Technical Support",
+      "type": "",
+      "field": "Customer success",
+      "level": "Mid level",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-26T03:28:40.000Z",
+      "firstSeen": "2026-12-26T10:15:32.211Z"
+    },
     {
       "id": "lever:aledade:041cb5c4-80b9-4d2a-ad9c-fde11aed6779",
       "title": "Technical Product Manager, EHR Rules Engine",
@@ -11883,26 +11903,6 @@
         "period": "year"
       },
       "postedAt": "2026-12-18T05:26:23.000Z",
-      "firstSeen": "2026-12-18T08:27:05.500Z"
-    },
-    {
-      "id": "greenhouse:gomotive:8973848002",
-      "title": "Salesforce Developer",
-      "company": "Motive",
-      "companyKey": "greenhouse:gomotive",
-      "location": "India - Remote",
-      "url": "https://job-boards.greenhouse.io/gomotive/jobs/8973848002",
-      "department": "Enterprise Systems",
-      "type": "",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-18T05:23:30.000Z",
       "firstSeen": "2026-12-18T08:27:05.500Z"
     },
     {
@@ -51455,111 +51455,6 @@
       "salary": null,
       "postedAt": "2026-11-26T10:43:59.000Z",
       "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "ashby:iceye:1f5b0989-6718-412b-80d7-4201e83be233",
-      "title": "Data Sales Director, South Korea",
-      "company": "ICEYE",
-      "companyKey": "ashby:iceye",
-      "location": "Remote (South Korea)",
-      "url": "https://jobs.ashbyhq.com/iceye/1f5b0989-6718-412b-80d7-4201e83be233",
-      "department": "Data",
-      "type": "Full-time",
-      "field": "Sales",
-      "level": "Senior & lead",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-26T08:08:23.889Z",
-      "firstSeen": "2026-12-08T00:33:10.395Z"
-    },
-    {
-      "id": "ashby:atlan:dbb8cec5-f9b8-46af-bbbe-9638c5646638",
-      "title": "AI Native Builder - Frontend",
-      "company": "Atlan",
-      "companyKey": "ashby:atlan",
-      "location": "Remote (India)",
-      "url": "https://jobs.ashbyhq.com/atlan/dbb8cec5-f9b8-46af-bbbe-9638c5646638",
-      "department": "Engineering",
-      "type": "Full-time",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-26T08:06:11.586Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "ashby:posthog:1464036f-94d5-4dbd-aef8-fe99246a26d4",
-      "title": "Site Reliability Engineer (US - Pacific/mountain time)",
-      "company": "PostHog",
-      "companyKey": "ashby:posthog",
-      "location": "Remote (US)",
-      "url": "https://jobs.ashbyhq.com/PostHog/1464036f-94d5-4dbd-aef8-fe99246a26d4",
-      "department": "Engineering",
-      "type": "Full-time",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-26T07:57:44.631Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:twilio:8393933",
-      "title": "Staff Data Engineer",
-      "company": "Twilio",
-      "companyKey": "greenhouse:twilio",
-      "location": "Remote - Ireland",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
-      "department": "Engineering",
-      "type": "",
-      "field": "Data",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-26T07:20:26.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "greenhouse:tailscale:4758795005",
-      "title": "Senior Compensation Analyst",
-      "company": "Tailscale",
-      "companyKey": "greenhouse:tailscale",
-      "location": "Remote (United States)",
-      "url": "https://job-boards.greenhouse.io/tailscale/jobs/4758795005",
-      "department": "People & Talent",
-      "type": "",
-      "field": "People & HR",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 142000,
-        "max": 200000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-26T02:29:37.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
       "id": "ashby:formenergy:a9f716a7-6a45-4f49-b41e-4da7b32445a0",

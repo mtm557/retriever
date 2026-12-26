@@ -6,7 +6,15 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 02:25:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:15:32 GMT</lastBuildDate>
+    <item>
+      <title>Technical Support Engineer, APAC at Jamf</title>
+      <link>https://www.jamf.com/about/careers/jobs/?gh_jid=6299950004&amp;gh_jid=6299950004</link>
+      <guid isPermaLink="false">greenhouse:jamf:6299950004</guid>
+      <pubDate>Sat, 26 Dec 2026 03:28:40 GMT</pubDate>
+      <category>Customer success</category>
+      <description>Jamf · Australia - Remote · Customer success</description>
+    </item>
     <item>
       <title>Technical Product Manager, EHR Rules Engine at Aledade</title>
       <link>https://jobs.lever.co/aledade/041cb5c4-80b9-4d2a-ad9c-fde11aed6779</link>
@@ -3150,14 +3158,6 @@
       <pubDate>Sun, 20 Dec 2026 20:23:36 GMT</pubDate>
       <category>Sales</category>
       <description>Human Interest · United States, Remote · Sales</description>
-    </item>
-    <item>
-      <title>Senior Account Executive, US Federal Defense and Intelligence at Cohere</title>
-      <link>https://jobs.ashbyhq.com/cohere/72a20be2-ca94-4b48-9c5a-23d4046dd6fb</link>
-      <guid isPermaLink="false">ashby:cohere:72a20be2-ca94-4b48-9c5a-23d4046dd6fb</guid>
-      <pubDate>Sat, 19 Dec 2026 04:13:29 GMT</pubDate>
-      <category>Sales</category>
-      <description>Cohere · Remote (Washington, DC) · USD 115,000–215,000 per year · Sales</description>
     </item>
   </channel>
 </rss>
