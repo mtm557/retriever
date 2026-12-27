@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T20:57:56.576Z",
+  "generatedAt": "2026-12-27T00:55:29.595Z",
   "sample": false,
   "companyCount": 508,
   "failedCompanies": [
@@ -52483,26 +52483,6 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-10-29T16:41:03.000Z",
-      "firstSeen": "2026-12-08T00:33:10.395Z"
-    },
-    {
-      "id": "greenhouse:oklo:6235883004",
-      "title": "Director, Deployment Strategy and Integration",
-      "company": "Oklo",
-      "companyKey": "greenhouse:oklo",
-      "location": "Santa Clara, CA or Remote",
-      "url": "https://job-boards.greenhouse.io/oklo/jobs/6235883004",
-      "department": "Product",
-      "type": "",
-      "field": "Operations",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-10-27T21:21:28.000Z",
       "firstSeen": "2026-12-08T00:33:10.395Z"
     }
   ]
