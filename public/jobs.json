@@ -1,11 +1,36 @@
 {
-  "generatedAt": "2026-12-27T15:26:22.700Z",
+  "generatedAt": "2026-12-27T20:45:02.911Z",
   "sample": false,
   "companyCount": 508,
   "failedCompanies": [
     "DriveWealth"
   ],
   "jobs": [
+    {
+      "id": "ashby:clickhouse:bce68475-1f05-4e12-93b9-913bc16fc74d",
+      "title": "Senior Cloud Platform Engineer - Control Plane",
+      "company": "ClickHouse",
+      "companyKey": "ashby:clickhouse",
+      "location": "Remote (United States)",
+      "url": "https://jobs.ashbyhq.com/clickhouse/bce68475-1f05-4e12-93b9-913bc16fc74d",
+      "department": "Engineering",
+      "type": "Full-time",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 150000,
+        "max": 240000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-27T16:36:01.862Z",
+      "firstSeen": "2026-12-27T20:45:02.911Z"
+    },
     {
       "id": "greenhouse:jamf:6299950004",
       "title": "Technical Support Engineer, APAC",
@@ -50645,137 +50670,6 @@
       "salary": null,
       "postedAt": "2026-11-27T23:05:12.000Z",
       "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "ashby:cohere:d24de9b2-35b6-456a-843e-a9e01d2facf2",
-      "title": "Technical Program Manager, Model Delivery",
-      "company": "Cohere",
-      "companyKey": "ashby:cohere",
-      "location": "Remote (Toronto)",
-      "url": "https://jobs.ashbyhq.com/cohere/d24de9b2-35b6-456a-843e-a9e01d2facf2",
-      "department": "Product & Design",
-      "type": "Full-time",
-      "field": "Operations",
-      "level": "Mid level",
-      "regions": [
-        "Canada"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 155000,
-        "max": 250000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-27T20:28:59.296Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:galileo:8964387002",
-      "title": "Per Diem Digital Clinician | MD/DO (TX License)",
-      "company": "Galileo Health",
-      "companyKey": "greenhouse:galileo",
-      "location": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/galileo/jobs/8964387002",
-      "department": "Clinical ",
-      "type": "",
-      "field": "Healthcare",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-27T20:24:35.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:galileo:8964386002",
-      "title": "Per Diem Digital Clinician | MD/DO (TN License)",
-      "company": "Galileo Health",
-      "companyKey": "greenhouse:galileo",
-      "location": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/galileo/jobs/8964386002",
-      "department": "Clinical ",
-      "type": "",
-      "field": "Healthcare",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-27T20:21:51.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:galileo:8964371002",
-      "title": "Per Diem Digital Clinician | MD/DO (GA License)",
-      "company": "Galileo Health",
-      "companyKey": "greenhouse:galileo",
-      "location": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/galileo/jobs/8964371002",
-      "department": "Clinical ",
-      "type": "",
-      "field": "Healthcare",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-27T19:47:23.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
-    },
-    {
-      "id": "greenhouse:alpaca:6272486004",
-      "title": "Senior Communications Manager",
-      "company": "Alpaca",
-      "companyKey": "greenhouse:alpaca",
-      "location": "Remote - North America",
-      "url": "https://job-boards.greenhouse.io/alpaca/jobs/6272486004",
-      "department": "Marketing",
-      "type": "",
-      "field": "Marketing",
-      "level": "Senior & lead",
-      "regions": [
-        "US",
-        "Canada"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-27T17:48:05.000Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "ashby:n8n:e59937c7-8c6b-4023-83df-7f755accf6f7",
-      "title": "Group Product Manager - AI Experience",
-      "company": "n8n",
-      "companyKey": "ashby:n8n",
-      "location": "Remote (Germany)",
-      "url": "https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7",
-      "department": "Product",
-      "type": "Full-time",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 124500,
-        "max": 196900,
-        "currency": "EUR",
-        "period": "year"
-      },
-      "postedAt": "2026-11-27T16:42:03.065Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
       "id": "ashby:formenergy:a9f716a7-6a45-4f49-b41e-4da7b32445a0",
