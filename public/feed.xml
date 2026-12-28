@@ -6,7 +6,15 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 20:45:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:19:25 GMT</lastBuildDate>
+    <item>
+      <title>Senior Software Engineer,  Database Query Performance (SmithDB) at LangChain</title>
+      <link>https://jobs.ashbyhq.com/langchain/f7ac2b20-e069-420c-89a3-3e17efe1483b</link>
+      <guid isPermaLink="false">ashby:langchain:f7ac2b20-e069-420c-89a3-3e17efe1483b</guid>
+      <pubDate>Sun, 27 Dec 2026 21:00:16 GMT</pubDate>
+      <category>Software</category>
+      <description>LangChain · Remote - Europe · Software</description>
+    </item>
     <item>
       <title>Senior Cloud Platform Engineer - Control Plane at ClickHouse</title>
       <link>https://jobs.ashbyhq.com/clickhouse/bce68475-1f05-4e12-93b9-913bc16fc74d</link>
@@ -3134,22 +3142,6 @@
       <pubDate>Mon, 21 Dec 2026 05:36:35 GMT</pubDate>
       <category>Customer success</category>
       <description>Harvey · Remote · USD 88,000–121,000 per year · Customer success</description>
-    </item>
-    <item>
-      <title>Analyst, Climate Change Think Tank, Indonesia-Based at InfluenceMap</title>
-      <link>https://apply.workable.com/j/52E135F2BC</link>
-      <guid isPermaLink="false">workable:influencemap:52E135F2BC</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Environmental science</category>
-      <description>InfluenceMap · Remote (Jakarta, Jakarta, Indonesia) · Environmental science</description>
-    </item>
-    <item>
-      <title>Thai-Speaking Analyst, Climate Change Think Tank, Thailand-Based at InfluenceMap</title>
-      <link>https://apply.workable.com/j/3B2FF192C1</link>
-      <guid isPermaLink="false">workable:influencemap:3B2FF192C1</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Environmental science</category>
-      <description>InfluenceMap · Remote (Bangkok, Bangkok, Thailand) · Environmental science</description>
     </item>
   </channel>
 </rss>

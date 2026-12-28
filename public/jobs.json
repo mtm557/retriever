@@ -1,11 +1,31 @@
 {
-  "generatedAt": "2026-12-27T20:45:02.911Z",
+  "generatedAt": "2026-12-28T01:19:25.897Z",
   "sample": false,
   "companyCount": 508,
   "failedCompanies": [
     "DriveWealth"
   ],
   "jobs": [
+    {
+      "id": "ashby:langchain:f7ac2b20-e069-420c-89a3-3e17efe1483b",
+      "title": "Senior Software Engineer,  Database Query Performance (SmithDB)",
+      "company": "LangChain",
+      "companyKey": "ashby:langchain",
+      "location": "Remote - Europe",
+      "url": "https://jobs.ashbyhq.com/langchain/f7ac2b20-e069-420c-89a3-3e17efe1483b",
+      "department": "Engineering",
+      "type": "Full-time",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-27T21:00:16.485Z",
+      "firstSeen": "2026-12-28T01:19:25.897Z"
+    },
     {
       "id": "ashby:clickhouse:bce68475-1f05-4e12-93b9-913bc16fc74d",
       "title": "Senior Cloud Platform Engineer - Control Plane",
@@ -19137,46 +19157,6 @@
         "period": "year"
       },
       "postedAt": "2026-12-15T17:33:24.321Z",
-      "firstSeen": "2026-12-16T03:48:01.261Z"
-    },
-    {
-      "id": "ashby:elevenlabs:777342d9-9256-4227-8aaa-8bd8e4b6a08b",
-      "title": "Full-Stack Engineer (Backend Leaning) - Poland",
-      "company": "ElevenLabs",
-      "companyKey": "ashby:elevenlabs",
-      "location": "Remote (Poland)",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b",
-      "department": "Engineering & Product",
-      "type": "Full-time",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-15T17:17:39.971Z",
-      "firstSeen": "2026-12-16T03:48:01.261Z"
-    },
-    {
-      "id": "ashby:elevenlabs:ee02db36-19e1-4a0c-9b74-4cc8cda524df",
-      "title": "Full-Stack Engineer (Front-End Leaning) - Poland",
-      "company": "ElevenLabs",
-      "companyKey": "ashby:elevenlabs",
-      "location": "Remote (Poland)",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df",
-      "department": "Engineering & Product",
-      "type": "Full-time",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-15T17:17:28.335Z",
       "firstSeen": "2026-12-16T03:48:01.261Z"
     },
     {
@@ -50599,77 +50579,6 @@
       },
       "postedAt": "2026-11-28T23:52:19.000Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "ashby:hopper:cce128ff-1f74-43cc-98e2-2410eea1f5b4",
-      "title": "Senior Product Manager, Offers & Loyalty Partnerships",
-      "company": "Hopper",
-      "companyKey": "ashby:hopper",
-      "location": "Toronto - Remote",
-      "url": "https://jobs.ashbyhq.com/hopper/cce128ff-1f74-43cc-98e2-2410eea1f5b4",
-      "department": "Media",
-      "type": "Full-time",
-      "field": "Sales",
-      "level": "Senior & lead",
-      "regions": [
-        "Canada"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 299000,
-        "max": 380000,
-        "currency": "CAD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-28T00:04:16.505Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "ashby:hopper:9098d914-9b2c-45a0-a56c-975819194041",
-      "title": "Senior Product Manager, Offers & Loyalty Partnerships",
-      "company": "Hopper",
-      "companyKey": "ashby:hopper",
-      "location": "New York - Remote; Austin - Remote; California - Remote; Seattle - Remote",
-      "url": "https://jobs.ashbyhq.com/hopper/9098d914-9b2c-45a0-a56c-975819194041",
-      "department": "Media",
-      "type": "Full-time",
-      "field": "Sales",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 220000,
-        "max": 280000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-28T00:04:14.673Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:gitlab:8963786002",
-      "title": "Data Scientist, Enterprise Analytics",
-      "company": "GitLab",
-      "companyKey": "greenhouse:gitlab",
-      "location": "Remote, United Kingdom",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8963786002",
-      "department": "Data",
-      "type": "",
-      "field": "Data",
-      "level": "Mid level",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-27T23:05:12.000Z",
-      "firstSeen": "2026-12-04T06:41:38.925Z"
     },
     {
       "id": "ashby:formenergy:a9f716a7-6a45-4f49-b41e-4da7b32445a0",
