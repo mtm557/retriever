@@ -1,11 +1,31 @@
 {
-  "generatedAt": "2026-12-28T01:19:25.897Z",
+  "generatedAt": "2026-12-28T09:56:20.446Z",
   "sample": false,
   "companyCount": 508,
   "failedCompanies": [
     "DriveWealth"
   ],
   "jobs": [
+    {
+      "id": "ashby:n8n:a443f3d2-a2e6-4cb6-a443-3e8bcf447776",
+      "title": "Senior Customer Success Manager - French speaking (Remote)",
+      "company": "n8n",
+      "companyKey": "ashby:n8n",
+      "location": "Remote (Germany)",
+      "url": "https://jobs.ashbyhq.com/n8n/a443f3d2-a2e6-4cb6-a443-3e8bcf447776",
+      "department": "Sales",
+      "type": "Full-time",
+      "field": "Customer success",
+      "level": "Senior & lead",
+      "regions": [
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-28T09:10:10.468Z",
+      "firstSeen": "2026-12-28T09:56:20.446Z"
+    },
     {
       "id": "ashby:langchain:f7ac2b20-e069-420c-89a3-3e17efe1483b",
       "title": "Senior Software Engineer,  Database Query Performance (SmithDB)",
@@ -7576,26 +7596,6 @@
       },
       "postedAt": "2026-12-21T17:44:35.000Z",
       "firstSeen": "2026-12-21T20:19:01.936Z"
-    },
-    {
-      "id": "lever:edpuzzle:dad548ef-83a6-416e-b307-e2a135d8ea3e",
-      "title": "Higher Education Customer Success Specialist - APAC",
-      "company": "Edpuzzle",
-      "companyKey": "lever:edpuzzle",
-      "location": "Remote (Manila, National Capital Region, Philippines)",
-      "url": "https://jobs.lever.co/edpuzzle/dad548ef-83a6-416e-b307-e2a135d8ea3e",
-      "department": "Customer Success",
-      "type": "Full-time",
-      "field": "Customer success",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-21T17:34:49.239Z",
-      "firstSeen": "2026-12-23T11:37:10.753Z"
     },
     {
       "id": "ashby:supabase:5fba74d3-460a-49e5-86cf-d566599bc631",
@@ -30159,24 +30159,6 @@
         "period": "year"
       },
       "postedAt": "2026-12-10T21:00:13.588Z",
-      "firstSeen": "2026-12-11T05:57:57.069Z"
-    },
-    {
-      "id": "ashby:elevenlabs:4ea0ae60-6d14-46e7-b4b9-73afc03011fb",
-      "title": "Customer Incident Response Manager",
-      "company": "ElevenLabs",
-      "companyKey": "ashby:elevenlabs",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/4ea0ae60-6d14-46e7-b4b9-73afc03011fb",
-      "department": "Revenue",
-      "type": "Full-time",
-      "field": "Software",
-      "level": "Mid level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-10T20:59:38.226Z",
       "firstSeen": "2026-12-11T05:57:57.069Z"
     },
     {

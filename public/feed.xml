@@ -6,7 +6,15 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 01:19:25 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:56:20 GMT</lastBuildDate>
+    <item>
+      <title>Senior Customer Success Manager - French speaking (Remote) at n8n</title>
+      <link>https://jobs.ashbyhq.com/n8n/a443f3d2-a2e6-4cb6-a443-3e8bcf447776</link>
+      <guid isPermaLink="false">ashby:n8n:a443f3d2-a2e6-4cb6-a443-3e8bcf447776</guid>
+      <pubDate>Mon, 28 Dec 2026 09:10:10 GMT</pubDate>
+      <category>Customer success</category>
+      <description>n8n · Remote (Germany) · Customer success</description>
+    </item>
     <item>
       <title>Senior Software Engineer,  Database Query Performance (SmithDB) at LangChain</title>
       <link>https://jobs.ashbyhq.com/langchain/f7ac2b20-e069-420c-89a3-3e17efe1483b</link>
@@ -2712,14 +2720,6 @@
       <description>Tailscale · Remote (United Kingdom) · GBP 158,000 per year · Sales</description>
     </item>
     <item>
-      <title>Higher Education Customer Success Specialist - APAC at Edpuzzle</title>
-      <link>https://jobs.lever.co/edpuzzle/dad548ef-83a6-416e-b307-e2a135d8ea3e</link>
-      <guid isPermaLink="false">lever:edpuzzle:dad548ef-83a6-416e-b307-e2a135d8ea3e</guid>
-      <pubDate>Mon, 21 Dec 2026 17:34:49 GMT</pubDate>
-      <category>Customer success</category>
-      <description>Edpuzzle · Remote (Manila, National Capital Region, Philippines) · Customer success</description>
-    </item>
-    <item>
       <title>Senior Product Designer at Supabase</title>
       <link>https://jobs.ashbyhq.com/supabase/5fba74d3-460a-49e5-86cf-d566599bc631</link>
       <guid isPermaLink="false">ashby:supabase:5fba74d3-460a-49e5-86cf-d566599bc631</guid>
@@ -3094,54 +3094,6 @@
       <pubDate>Mon, 21 Dec 2026 10:08:20 GMT</pubDate>
       <category>Product</category>
       <description>Percona · Remote (EMEA) · Product</description>
-    </item>
-    <item>
-      <title>Principal, Business Borrowing &amp; Underwriting at Monzo</title>
-      <link>https://job-boards.greenhouse.io/monzo/jobs/8498913</link>
-      <guid isPermaLink="false">greenhouse:monzo:8498913</guid>
-      <pubDate>Mon, 21 Dec 2026 09:17:51 GMT</pubDate>
-      <category>Finance</category>
-      <description>Monzo · London; Remote (UK) · Finance</description>
-    </item>
-    <item>
-      <title>Staff Backend Engineer (Go), Application Lifecycle at GitLab</title>
-      <link>https://job-boards.greenhouse.io/gitlab/jobs/8982684002</link>
-      <guid isPermaLink="false">greenhouse:gitlab:8982684002</guid>
-      <pubDate>Mon, 21 Dec 2026 09:17:40 GMT</pubDate>
-      <category>Software</category>
-      <description>GitLab · Remote, United Kingdom · Software</description>
-    </item>
-    <item>
-      <title>Customer Service Operations Supervisor - Bulgaria (Remote) at Relay (UK delivery)</title>
-      <link>https://jobs.ashbyhq.com/relay/814fd049-9202-4e28-8864-60db2e5422f4</link>
-      <guid isPermaLink="false">ashby:relay:814fd049-9202-4e28-8864-60db2e5422f4</guid>
-      <pubDate>Mon, 21 Dec 2026 09:15:41 GMT</pubDate>
-      <category>Customer success</category>
-      <description>Relay (UK delivery) · Remote (Bulgaria) · Customer success</description>
-    </item>
-    <item>
-      <title>Inside Sales Rep LATAM at Lemlist</title>
-      <link>https://jobs.ashbyhq.com/lemlist/6087c309-d5fd-46a4-9d2d-cd195c86060e</link>
-      <guid isPermaLink="false">ashby:lemlist:6087c309-d5fd-46a4-9d2d-cd195c86060e</guid>
-      <pubDate>Mon, 21 Dec 2026 08:49:38 GMT</pubDate>
-      <category>Sales</category>
-      <description>Lemlist · Remote (Americas) · Sales</description>
-    </item>
-    <item>
-      <title>Marketing Compliance Specialist at Mercury</title>
-      <link>https://job-boards.greenhouse.io/mercury/jobs/6292903004</link>
-      <guid isPermaLink="false">greenhouse:mercury:6292903004</guid>
-      <pubDate>Mon, 21 Dec 2026 07:00:01 GMT</pubDate>
-      <category>Marketing</category>
-      <description>Mercury · San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States · USD 132,400–165,500 per year · Marketing</description>
-    </item>
-    <item>
-      <title>CX Specialist at Harvey</title>
-      <link>https://jobs.ashbyhq.com/harvey/baca08b9-a1e0-4123-b4c8-0009120b7bb4</link>
-      <guid isPermaLink="false">ashby:harvey:baca08b9-a1e0-4123-b4c8-0009120b7bb4</guid>
-      <pubDate>Mon, 21 Dec 2026 05:36:35 GMT</pubDate>
-      <category>Customer success</category>
-      <description>Harvey · Remote · USD 88,000–121,000 per year · Customer success</description>
     </item>
   </channel>
 </rss>
