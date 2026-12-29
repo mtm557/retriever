@@ -1,11 +1,259 @@
 {
-  "generatedAt": "2026-12-29T03:45:47.129Z",
+  "generatedAt": "2026-12-29T12:45:23.055Z",
   "sample": false,
   "companyCount": 508,
   "failedCompanies": [
+    "PandaDoc",
     "DriveWealth"
   ],
   "jobs": [
+    {
+      "id": "greenhouse:okta:8506507",
+      "title": "Strategic Account Executive Auth0",
+      "company": "Okta",
+      "companyKey": "greenhouse:okta",
+      "location": "Netherlands Remote",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8506507",
+      "department": "Strategic Accounts",
+      "type": "",
+      "field": "Sales",
+      "level": "Mid level",
+      "regions": [
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-29T12:11:50.000Z",
+      "firstSeen": "2026-12-29T12:45:23.055Z"
+    },
+    {
+      "id": "greenhouse:sproutsocial:8456379",
+      "title": "Staff Software Engineer, Platform (Scala)",
+      "company": "Sprout Social",
+      "companyKey": "greenhouse:sproutsocial",
+      "location": "Remote Poland",
+      "url": "https://sproutsocial.com/careers/open-positions/8456379/?gh_jid=8456379",
+      "department": "Engineering",
+      "type": "",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-29T11:31:01.000Z",
+      "firstSeen": "2026-12-29T12:45:23.055Z"
+    },
+    {
+      "id": "greenhouse:sproutsocial:8511670",
+      "title": "Senior Software Engineer, Web",
+      "company": "Sprout Social",
+      "companyKey": "greenhouse:sproutsocial",
+      "location": "Remote Poland",
+      "url": "https://sproutsocial.com/careers/open-positions/8511670/?gh_jid=8511670",
+      "department": "Engineering",
+      "type": "",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-29T10:55:09.000Z",
+      "firstSeen": "2026-12-29T12:45:23.055Z"
+    },
+    {
+      "id": "ashby:n8n:cc7a3cf6-44ea-4a49-9a0b-f929dea2a0d7",
+      "title": "Senior Legal Counsel, Product",
+      "company": "n8n",
+      "companyKey": "ashby:n8n",
+      "location": "Remote (Germany)",
+      "url": "https://jobs.ashbyhq.com/n8n/cc7a3cf6-44ea-4a49-9a0b-f929dea2a0d7",
+      "department": "Finance & Legal",
+      "type": "Full-time",
+      "field": "Legal",
+      "level": "Senior & lead",
+      "regions": [
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-29T09:34:50.681Z",
+      "firstSeen": "2026-12-08T01:09:04.679Z"
+    },
+    {
+      "id": "ashby:n8n:d25034a8-b0be-4c2d-bffe-194b7caff736",
+      "title": "Head of Demand Generation",
+      "company": "n8n",
+      "companyKey": "ashby:n8n",
+      "location": "Remote (Germany)",
+      "url": "https://jobs.ashbyhq.com/n8n/d25034a8-b0be-4c2d-bffe-194b7caff736",
+      "department": "Marketing",
+      "type": "Full-time",
+      "field": "Marketing",
+      "level": "Senior & lead",
+      "regions": [
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-29T09:33:41.258Z",
+      "firstSeen": "2026-12-08T01:09:04.679Z"
+    },
+    {
+      "id": "greenhouse:customerio:8518376",
+      "title": "Senior Demand Generation Manager, Post Sales - Q42026 - 730",
+      "company": "Customer.io",
+      "companyKey": "greenhouse:customerio",
+      "location": "Americas Remote",
+      "url": "https://job-boards.greenhouse.io/customerio/jobs/8518376",
+      "department": "Marketing",
+      "type": "",
+      "field": "Sales",
+      "level": "Senior & lead",
+      "regions": [
+        "US",
+        "Canada",
+        "Latin America"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-29T06:59:29.000Z",
+      "firstSeen": "2026-12-29T12:45:23.055Z"
+    },
+    {
+      "id": "ashby:commure:61965fb1-439b-4d66-9d75-ab7b0197b705",
+      "title": "Senior Forward Deployed Engineer",
+      "company": "Commure",
+      "companyKey": "ashby:commure",
+      "location": "Remote (Mountain View, CA)",
+      "url": "https://jobs.ashbyhq.com/Commure/61965fb1-439b-4d66-9d75-ab7b0197b705",
+      "department": "Engineering",
+      "type": "Full-time",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 180000,
+        "max": 230000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-29T06:21:19.469Z",
+      "firstSeen": "2026-12-11T23:42:36.899Z"
+    },
+    {
+      "id": "ashby:commure:faeeff7f-b1f9-4db2-93ff-99da570f85b0",
+      "title": "Forward Deployed Engineer",
+      "company": "Commure",
+      "companyKey": "ashby:commure",
+      "location": "Remote (Mountain View, CA)",
+      "url": "https://jobs.ashbyhq.com/Commure/faeeff7f-b1f9-4db2-93ff-99da570f85b0",
+      "department": "Engineering",
+      "type": "Full-time",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 150000,
+        "max": 190000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-29T06:21:10.052Z",
+      "firstSeen": "2026-12-15T07:45:27.434Z"
+    },
+    {
+      "id": "ashby:commure:1471c8b0-390b-4467-8183-820c97f5081a",
+      "title": "Recruiting Coordinator",
+      "company": "Commure",
+      "companyKey": "ashby:commure",
+      "location": "Remote (Boston, MA)",
+      "url": "https://jobs.ashbyhq.com/Commure/1471c8b0-390b-4467-8183-820c97f5081a",
+      "department": "G&A",
+      "type": "Full-time",
+      "field": "People & HR",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 66300,
+        "max": 75000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-29T06:12:21.118Z",
+      "firstSeen": "2026-12-09T06:49:07.249Z"
+    },
+    {
+      "id": "lever:aledade:16ed8858-fb66-4cfb-a534-ffd03109bbe6",
+      "title": "Technical Product Manager, Patient Outreach",
+      "company": "Aledade",
+      "companyKey": "lever:aledade",
+      "location": "Remote, United States",
+      "url": "https://jobs.lever.co/aledade/16ed8858-fb66-4cfb-a534-ffd03109bbe6",
+      "department": "Product",
+      "type": "Full Time",
+      "field": "Product",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 139000,
+        "max": 180000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-29T05:56:19.736Z",
+      "firstSeen": "2026-12-29T12:45:23.055Z"
+    },
+    {
+      "id": "greenhouse:gomotive:8995515002",
+      "title": "Category Manager, Travel & Events",
+      "company": "Motive",
+      "companyKey": "greenhouse:gomotive",
+      "location": "United States - Remote",
+      "url": "https://job-boards.greenhouse.io/gomotive/jobs/8995515002",
+      "department": "Accounting",
+      "type": "",
+      "field": "Marketing",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 132000,
+        "max": 182000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-29T04:35:19.000Z",
+      "firstSeen": "2026-12-29T12:45:23.055Z"
+    },
     {
       "id": "greenhouse:chainguard:4738967006",
       "title": "Senior India GSI Partner Manager - West",
@@ -769,26 +1017,6 @@
         "period": "year"
       },
       "postedAt": "2026-12-28T16:49:33.000Z",
-      "firstSeen": "2026-12-28T20:53:22.436Z"
-    },
-    {
-      "id": "greenhouse:jamf:6306880004",
-      "title": "Director, Global Service Provider Partnerships",
-      "company": "Jamf",
-      "companyKey": "greenhouse:jamf",
-      "location": "Sweden - Remote",
-      "url": "https://www.jamf.com/about/careers/jobs/?gh_jid=6306880004&gh_jid=6306880004",
-      "department": "Sales",
-      "type": "",
-      "field": "Sales",
-      "level": "Senior & lead",
-      "regions": [
-        "Worldwide"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-28T16:45:16.000Z",
       "firstSeen": "2026-12-28T20:53:22.436Z"
     },
     {
