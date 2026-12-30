@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:55:04.692Z",
+  "generatedAt": "2026-12-30T09:29:48.902Z",
   "sample": false,
   "companyCount": 508,
   "failedCompanies": [
@@ -7,6 +7,65 @@
     "DriveWealth"
   ],
   "jobs": [
+    {
+      "id": "ashby:clickhouse:34f9f534-67af-46ff-89a9-b3e0dece6a85",
+      "title": "Senior Forward-Deployed Engineer - EMEA (France)",
+      "company": "ClickHouse",
+      "companyKey": "ashby:clickhouse",
+      "location": "Remote (France)",
+      "url": "https://jobs.ashbyhq.com/clickhouse/34f9f534-67af-46ff-89a9-b3e0dece6a85",
+      "department": "Support Services",
+      "type": "Full-time",
+      "field": "Software",
+      "level": "Senior & lead",
+      "regions": [
+        "UK",
+        "Europe"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-30T09:23:06.571Z",
+      "firstSeen": "2026-12-30T09:29:48.902Z"
+    },
+    {
+      "id": "lever:lyrahealth:7d275b6b-e034-41ba-9956-fc282ac282ae",
+      "title": "Intake Associate - Philippines",
+      "company": "Lyra Health",
+      "companyKey": "lever:lyrahealth",
+      "location": "Remote (Philippines)",
+      "url": "https://jobs.lever.co/lyrahealth/7d275b6b-e034-41ba-9956-fc282ac282ae",
+      "department": "International Provider Jobs",
+      "type": "Contract",
+      "field": "Healthcare",
+      "level": "Entry level",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-30T04:30:15.649Z",
+      "firstSeen": "2026-12-30T09:29:48.902Z"
+    },
+    {
+      "id": "lever:lyrahealth:738ba0b4-c3f5-4618-b114-9d90711745d5",
+      "title": "Intake Associate - Malaysia",
+      "company": "Lyra Health",
+      "companyKey": "lever:lyrahealth",
+      "location": "Remote (Malaysia)",
+      "url": "https://jobs.lever.co/lyrahealth/738ba0b4-c3f5-4618-b114-9d90711745d5",
+      "department": "International Provider Jobs",
+      "type": "Contract",
+      "field": "Healthcare",
+      "level": "Entry level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-30T04:27:59.223Z",
+      "firstSeen": "2026-12-30T09:29:48.902Z"
+    },
     {
       "id": "greenhouse:figure:8992828002",
       "title": "Servicing Administrator",
@@ -10692,14 +10751,14 @@
     },
     {
       "id": "ashby:percona:8ce13995-833b-4cec-a56b-f859ad8c19d5",
-      "title": "Product Manager, PMM (Product & Go-to-Market) (Remote)",
+      "title": "Product Marketing Manager, Percona Monitoring/Observability (Remote)",
       "company": "Percona",
       "companyKey": "ashby:percona",
       "location": "Remote (EMEA)",
       "url": "https://jobs.ashbyhq.com/percona/8ce13995-833b-4cec-a56b-f859ad8c19d5",
       "department": "ENGINEERING",
       "type": "Full-time",
-      "field": "Product",
+      "field": "Marketing",
       "level": "Mid level",
       "regions": [
         "UK",
@@ -29026,29 +29085,6 @@
       "firstSeen": "2026-12-11T23:42:36.899Z"
     },
     {
-      "id": "ashby:kin:06840aac-4926-49c0-a388-22d886d8d236",
-      "title": "Strategy & Operations Associate (Rotational)",
-      "company": "Kin Insurance",
-      "companyKey": "ashby:kin",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/kin/06840aac-4926-49c0-a388-22d886d8d236",
-      "department": "General",
-      "type": "Full-time",
-      "field": "Operations",
-      "level": "Entry level",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 80000,
-        "max": 140000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-11T20:10:01.411Z",
-      "firstSeen": "2026-12-11T23:42:36.899Z"
-    },
-    {
       "id": "greenhouse:circleci:8954063002",
       "title": "Technical Success Manager, Growth",
       "company": "CircleCI",
@@ -38967,31 +39003,6 @@
       },
       "postedAt": "2026-12-07T22:40:56.090Z",
       "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "ashby:kin:a1e3cb15-5342-4105-ae25-b55f4ea9c47f",
-      "title": "Growth Marketing Manager, Video & Offline",
-      "company": "Kin Insurance",
-      "companyKey": "ashby:kin",
-      "location": "Remote (United States)",
-      "url": "https://jobs.ashbyhq.com/kin/a1e3cb15-5342-4105-ae25-b55f4ea9c47f",
-      "department": "Growth",
-      "type": "Full-time",
-      "field": "Marketing",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 120000,
-        "max": 155000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-07T22:34:01.142Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
       "id": "greenhouse:gitlab:8974092002",
@@ -51794,114 +51805,6 @@
       "firstSeen": "2026-12-08T01:09:04.679Z"
     },
     {
-      "id": "ashby:n8n:588577b5-f7c6-4b46-9f07-4250000a40ed",
-      "title": "Low-touch Customer Success Manager (Remote - EMEA)",
-      "company": "n8n",
-      "companyKey": "ashby:n8n",
-      "location": "Remote (Germany)",
-      "url": "https://jobs.ashbyhq.com/n8n/588577b5-f7c6-4b46-9f07-4250000a40ed",
-      "department": "Sales",
-      "type": "Full-time",
-      "field": "Customer success",
-      "level": "Mid level",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-30T08:45:35.652Z",
-      "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:databricks:8937336002",
-      "title": "Solutions Architect (Pre-sales) - Kansai Region",
-      "company": "Databricks",
-      "companyKey": "greenhouse:databricks",
-      "location": "Remote - Japan",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937336002",
-      "department": "Field Engineering - Other",
-      "type": "",
-      "field": "Sales",
-      "level": "Mid level",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-30T08:13:54.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "lever:jumpcloud:01b5ce4e-c0ff-4875-8a70-3380b1570c06",
-      "title": "Partner Account Executive, SMB, North America Region - India",
-      "company": "JumpCloud",
-      "companyKey": "lever:jumpcloud",
-      "location": "Bangalore, India - Remote",
-      "url": "https://jobs.lever.co/jumpcloud/01b5ce4e-c0ff-4875-8a70-3380b1570c06",
-      "department": "Sales",
-      "type": "Full Time",
-      "field": "Sales",
-      "level": "Senior & lead",
-      "regions": [
-        "US",
-        "Canada",
-        "Asia-Pacific"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-30T07:55:56.086Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "greenhouse:databricks:8811715002",
-      "title": "Senior Staff Security Assurance Engineer - Public Sector",
-      "company": "Databricks",
-      "companyKey": "greenhouse:databricks",
-      "location": "Remote - Virginia; Remote - Washington D.C.; United States",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8811715002",
-      "department": "Security",
-      "type": "",
-      "field": "IT & security",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 194800,
-        "max": 267850,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-11-30T05:40:52.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
-      "id": "greenhouse:vercel:6273062004",
-      "title": "Security Software Engineer, Detection & Response",
-      "company": "Vercel",
-      "companyKey": "greenhouse:vercel",
-      "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6273062004",
-      "department": "Security R&D",
-      "type": "",
-      "field": "IT & security",
-      "level": "Mid level",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-30T05:05:39.000Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
-    },
-    {
       "id": "workable:climateworks-foundation-1:CCC21753AC",
       "title": "Associate Director - Clean Cooling Collaborative",
       "company": "ClimateWorks Foundation",
@@ -52128,26 +52031,6 @@
       "salary": null,
       "postedAt": "2026-11-24T17:47:57.000Z",
       "firstSeen": "2026-12-08T00:33:10.395Z"
-    },
-    {
-      "id": "ashby:overstory:f88e4666-2265-442f-8fb7-e627f2bcad07",
-      "title": "Staff Technical Recruiter",
-      "company": "Overstory",
-      "companyKey": "ashby:overstory",
-      "location": "Remote (United States)",
-      "url": "https://jobs.ashbyhq.com/overstory/f88e4666-2265-442f-8fb7-e627f2bcad07",
-      "department": "Business Operations & Admin",
-      "type": "Full-time",
-      "field": "People & HR",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-11-24T10:37:29.720Z",
-      "firstSeen": "2026-12-07T23:44:53.400Z"
     },
     {
       "id": "greenhouse:blueland:4519055009",

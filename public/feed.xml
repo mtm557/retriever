@@ -6,7 +6,31 @@
     <atom:link href="https://mtm557.github.io/retriever/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Fresh remote jobs, straight from company career pages. Each job links to the company's own application.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:55:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:29:48 GMT</lastBuildDate>
+    <item>
+      <title>Senior Forward-Deployed Engineer - EMEA (France) at ClickHouse</title>
+      <link>https://jobs.ashbyhq.com/clickhouse/34f9f534-67af-46ff-89a9-b3e0dece6a85</link>
+      <guid isPermaLink="false">ashby:clickhouse:34f9f534-67af-46ff-89a9-b3e0dece6a85</guid>
+      <pubDate>Wed, 30 Dec 2026 09:23:06 GMT</pubDate>
+      <category>Software</category>
+      <description>ClickHouse · Remote (France) · Software</description>
+    </item>
+    <item>
+      <title>Intake Associate - Philippines at Lyra Health</title>
+      <link>https://jobs.lever.co/lyrahealth/7d275b6b-e034-41ba-9956-fc282ac282ae</link>
+      <guid isPermaLink="false">lever:lyrahealth:7d275b6b-e034-41ba-9956-fc282ac282ae</guid>
+      <pubDate>Wed, 30 Dec 2026 04:30:15 GMT</pubDate>
+      <category>Healthcare</category>
+      <description>Lyra Health · Remote (Philippines) · Healthcare</description>
+    </item>
+    <item>
+      <title>Intake Associate - Malaysia at Lyra Health</title>
+      <link>https://jobs.lever.co/lyrahealth/738ba0b4-c3f5-4618-b114-9d90711745d5</link>
+      <guid isPermaLink="false">lever:lyrahealth:738ba0b4-c3f5-4618-b114-9d90711745d5</guid>
+      <pubDate>Wed, 30 Dec 2026 04:27:59 GMT</pubDate>
+      <category>Healthcare</category>
+      <description>Lyra Health · Remote (Malaysia) · Healthcare</description>
+    </item>
     <item>
       <title>Servicing Administrator at Figure</title>
       <link>https://job-boards.greenhouse.io/figure/jobs/8992828002</link>
@@ -1950,30 +1974,6 @@
       <pubDate>Wed, 23 Dec 2026 12:53:41 GMT</pubDate>
       <category>Sales</category>
       <description>Twilio · Remote - UK, Spain, Ireland · Sales</description>
-    </item>
-    <item>
-      <title>Talent Operations &amp; Enablement Partner at n8n</title>
-      <link>https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d</link>
-      <guid isPermaLink="false">ashby:n8n:b220e418-7989-456b-a900-01bb9655992d</guid>
-      <pubDate>Wed, 23 Dec 2026 08:15:01 GMT</pubDate>
-      <category>People &amp; HR</category>
-      <description>n8n · Remote (Germany) · EUR 69,600–120,100 per year · People &amp; HR</description>
-    </item>
-    <item>
-      <title>Director of Lifecycle Marketing at Circle</title>
-      <link>https://jobs.ashbyhq.com/circle/92b23aa4-6bc2-4340-9c56-90f9b39253f1</link>
-      <guid isPermaLink="false">ashby:circle:92b23aa4-6bc2-4340-9c56-90f9b39253f1</guid>
-      <pubDate>Wed, 23 Dec 2026 08:09:19 GMT</pubDate>
-      <category>Marketing</category>
-      <description>Circle · Remote (United States) · USD 170,000 per year · Marketing</description>
-    </item>
-    <item>
-      <title>Growth (Russian speaking) at Column</title>
-      <link>https://jobs.ashbyhq.com/column/6cbdc0fc-9379-49dc-93dd-2ac3b7de6721</link>
-      <guid isPermaLink="false">ashby:column:6cbdc0fc-9379-49dc-93dd-2ac3b7de6721</guid>
-      <pubDate>Wed, 23 Dec 2026 06:24:57 GMT</pubDate>
-      <category>Marketing</category>
-      <description>Column · Remote (Dubai, UAE) · Marketing</description>
     </item>
   </channel>
 </rss>
