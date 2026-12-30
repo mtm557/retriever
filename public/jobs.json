@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:50:40.337Z",
+  "generatedAt": "2026-12-30T01:55:04.692Z",
   "sample": false,
   "companyCount": 508,
   "failedCompanies": [
@@ -7,6 +7,197 @@
     "DriveWealth"
   ],
   "jobs": [
+    {
+      "id": "greenhouse:figure:8992828002",
+      "title": "Servicing Administrator",
+      "company": "Figure",
+      "companyKey": "greenhouse:figure",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/figure/jobs/8992828002",
+      "department": "Servicing",
+      "type": "",
+      "field": "Operations",
+      "level": "Mid level",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-30T00:37:41.000Z",
+      "firstSeen": "2026-12-30T01:55:04.692Z"
+    },
+    {
+      "id": "greenhouse:galileo:9003059002",
+      "title": "Digital Primary Care Physician (Part-Time, Pacific Time Zone)",
+      "company": "Galileo Health",
+      "companyKey": "greenhouse:galileo",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/galileo/jobs/9003059002",
+      "department": "Clinical ",
+      "type": "",
+      "field": "Healthcare",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-29T23:01:51.000Z",
+      "firstSeen": "2026-12-30T01:55:04.692Z"
+    },
+    {
+      "id": "ashby:payscale:e72fe859-ff8d-4b2d-9069-fc50f8232993",
+      "title": "Implementation Manager II",
+      "company": "Payscale",
+      "companyKey": "ashby:payscale",
+      "location": "Remote-United States",
+      "url": "https://jobs.ashbyhq.com/Payscale/e72fe859-ff8d-4b2d-9069-fc50f8232993",
+      "department": "Customer & Services",
+      "type": "Full-time",
+      "field": "Customer success",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 70560,
+        "max": 105840,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-29T22:23:33.072Z",
+      "firstSeen": "2026-12-30T01:55:04.692Z"
+    },
+    {
+      "id": "ashby:payscale:472c4687-2084-4374-962b-59e3d6255728",
+      "title": "Implementation Manager I",
+      "company": "Payscale",
+      "companyKey": "ashby:payscale",
+      "location": "Remote-United States",
+      "url": "https://jobs.ashbyhq.com/Payscale/472c4687-2084-4374-962b-59e3d6255728",
+      "department": "Customer & Services",
+      "type": "Full-time",
+      "field": "Customer success",
+      "level": "Entry level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 62720,
+        "max": 94080,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-29T22:23:04.638Z",
+      "firstSeen": "2026-12-30T01:55:04.692Z"
+    },
+    {
+      "id": "ashby:payscale:be974743-d293-4f64-a6fb-e5804c0201e0",
+      "title": "Software Engineer II",
+      "company": "Payscale",
+      "companyKey": "ashby:payscale",
+      "location": "Remote-United States",
+      "url": "https://jobs.ashbyhq.com/Payscale/be974743-d293-4f64-a6fb-e5804c0201e0",
+      "department": "Engineering",
+      "type": "Full-time",
+      "field": "Software",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 100000,
+        "max": 150000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-29T22:22:03.918Z",
+      "firstSeen": "2026-12-30T01:55:04.692Z"
+    },
+    {
+      "id": "greenhouse:onxmaps:4738310006",
+      "title": "Lifecycle Marketing Manager - Retention & Growth",
+      "company": "onX",
+      "companyKey": "greenhouse:onxmaps",
+      "location": "Bozeman, Montana, United States; Missoula, Montana, United States; Open to Remote",
+      "url": "https://job-boards.greenhouse.io/onxmaps/jobs/4738310006",
+      "department": "Marketing",
+      "type": "",
+      "field": "Marketing",
+      "level": "Mid level",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-29T22:13:31.000Z",
+      "firstSeen": "2026-12-30T01:55:04.692Z"
+    },
+    {
+      "id": "greenhouse:ethoslife:8987334002",
+      "title": "Senior Director, Sales Strategy & Operations",
+      "company": "Ethos",
+      "companyKey": "greenhouse:ethoslife",
+      "location": "Remote US",
+      "url": "https://job-boards.greenhouse.io/ethoslife/jobs/8987334002",
+      "department": "Revenue Operations",
+      "type": "",
+      "field": "Sales",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-29T21:22:34.000Z",
+      "firstSeen": "2026-12-30T01:55:04.692Z"
+    },
+    {
+      "id": "ashby:1password:c2d92852-dc91-4a60-bd42-9e53807f9750",
+      "title": "Senior Research Operations Manager - 15 Month Contract",
+      "company": "1Password",
+      "companyKey": "ashby:1password",
+      "location": "Remote (Canada)",
+      "url": "https://jobs.ashbyhq.com/1password/c2d92852-dc91-4a60-bd42-9e53807f9750",
+      "department": "Product",
+      "type": "Full-time",
+      "field": "Operations",
+      "level": "Senior & lead",
+      "regions": [
+        "Canada"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-29T21:19:48.994Z",
+      "firstSeen": "2026-12-30T01:55:04.692Z"
+    },
+    {
+      "id": "greenhouse:midihealth:4767476005",
+      "title": "People Business Partner - Operations",
+      "company": "Midi Health",
+      "companyKey": "greenhouse:midihealth",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/midihealth/jobs/4767476005",
+      "department": "People",
+      "type": "",
+      "field": "People & HR",
+      "level": "Senior & lead",
+      "regions": [],
+      "green": false,
+      "envTopics": [],
+      "salary": null,
+      "postedAt": "2026-12-29T21:12:17.000Z",
+      "firstSeen": "2026-12-30T01:55:04.692Z"
+    },
     {
       "id": "greenhouse:dropbox:7172905",
       "title": "Senior Full Stack Product Software Engineer",
@@ -2551,31 +2742,6 @@
       "salary": null,
       "postedAt": "2026-12-24T09:00:09.000Z",
       "firstSeen": "2026-12-24T14:54:43.973Z"
-    },
-    {
-      "id": "ashby:langchain:d8a8c75c-0456-440c-982e-3061133ad7f3",
-      "title": "Senior Software Engineer, Database Reliability",
-      "company": "LangChain",
-      "companyKey": "ashby:langchain",
-      "location": "Remote - Europe",
-      "url": "https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3",
-      "department": "Engineering",
-      "type": "Full-time",
-      "field": "Software",
-      "level": "Senior & lead",
-      "regions": [
-        "Europe"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 185000,
-        "max": 250000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-24T06:16:59.425Z",
-      "firstSeen": "2026-12-24T06:21:05.897Z"
     },
     {
       "id": "greenhouse:gitlab:8987043002",
@@ -6327,6 +6493,31 @@
       "firstSeen": "2026-12-22T23:16:54.352Z"
     },
     {
+      "id": "lever:aledade:930fa534-9b92-4bfa-936b-96b692a588fe",
+      "title": "Senior Manager, Point of Care, Remote",
+      "company": "Aledade",
+      "companyKey": "lever:aledade",
+      "location": "Remote, United States",
+      "url": "https://jobs.lever.co/aledade/930fa534-9b92-4bfa-936b-96b692a588fe",
+      "department": "Chief Medical Office",
+      "type": "",
+      "field": "Healthcare",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 140000,
+        "max": 190000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-22T19:30:02.261Z",
+      "firstSeen": "2026-12-30T01:55:04.692Z"
+    },
+    {
       "id": "greenhouse:koboldmetals:4766602005",
       "title": "Project Strategy Associate, Mingomba Mine",
       "company": "KoBold Metals",
@@ -6443,6 +6634,31 @@
       "salary": null,
       "postedAt": "2026-12-22T18:16:07.000Z",
       "firstSeen": "2026-12-22T23:16:54.352Z"
+    },
+    {
+      "id": "lever:aledade:29c03de1-7263-4a54-9939-13c23cb6482b",
+      "title": "Senior Manager, Risk Adjustment Education, Remote",
+      "company": "Aledade",
+      "companyKey": "lever:aledade",
+      "location": "Remote, United States",
+      "url": "https://jobs.lever.co/aledade/29c03de1-7263-4a54-9939-13c23cb6482b",
+      "department": "Chief Medical Office",
+      "type": "",
+      "field": "Education",
+      "level": "Senior & lead",
+      "regions": [
+        "US"
+      ],
+      "green": false,
+      "envTopics": [],
+      "salary": {
+        "min": 128000,
+        "max": 174000,
+        "currency": "USD",
+        "period": "year"
+      },
+      "postedAt": "2026-12-22T18:14:20.860Z",
+      "firstSeen": "2026-12-30T01:55:04.692Z"
     },
     {
       "id": "greenhouse:gitlab:8974523002",
@@ -18170,31 +18386,6 @@
       "firstSeen": "2026-12-16T23:07:01.281Z"
     },
     {
-      "id": "lever:aledade:31f5402f-70ec-4fd8-b8ab-8d35c5487a33",
-      "title": "Senior People Business Partner, Remote",
-      "company": "Aledade",
-      "companyKey": "lever:aledade",
-      "location": "Remote, United States",
-      "url": "https://jobs.lever.co/aledade/31f5402f-70ec-4fd8-b8ab-8d35c5487a33",
-      "department": "Business Operations",
-      "type": "Full Time",
-      "field": "People & HR",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 123000,
-        "max": 167000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-16T17:30:14.849Z",
-      "firstSeen": "2026-12-16T23:07:01.281Z"
-    },
-    {
       "id": "ashby:checkly:f44267d7-ffd4-43c6-9603-dc052a19ab66",
       "title": "Senior Sales Engineer (DevTools & AI Reliability, remote, US East Coast)",
       "company": "Checkly",
@@ -23079,26 +23270,6 @@
       "firstSeen": "2026-12-15T07:45:27.434Z"
     },
     {
-      "id": "greenhouse:ethoslife:8971617002",
-      "title": "Senior Payroll Specialist",
-      "company": "Ethos",
-      "companyKey": "greenhouse:ethoslife",
-      "location": "Remote US",
-      "url": "https://job-boards.greenhouse.io/ethoslife/jobs/8971617002",
-      "department": "Accounting",
-      "type": "",
-      "field": "Finance",
-      "level": "Senior & lead",
-      "regions": [
-        "US"
-      ],
-      "green": false,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-14T23:10:27.000Z",
-      "firstSeen": "2026-12-15T07:45:27.434Z"
-    },
-    {
       "id": "greenhouse:ethoslife:8981170002",
       "title": "Staff Accountant",
       "company": "Ethos",
@@ -27972,24 +28143,6 @@
       "envTopics": [],
       "salary": null,
       "postedAt": "2026-12-12T00:47:09.000Z",
-      "firstSeen": "2026-12-12T14:54:29.505Z"
-    },
-    {
-      "id": "greenhouse:muonspace:5325132007",
-      "title": "Senior Technical Program Manager - Commercial Payloads",
-      "company": "Muon Space",
-      "companyKey": "greenhouse:muonspace",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/muonspace/jobs/5325132007",
-      "department": "Mission Management",
-      "type": "",
-      "field": "Operations",
-      "level": "Senior & lead",
-      "regions": [],
-      "green": true,
-      "envTopics": [],
-      "salary": null,
-      "postedAt": "2026-12-12T00:22:30.000Z",
       "firstSeen": "2026-12-12T14:54:29.505Z"
     },
     {
@@ -47528,29 +47681,6 @@
       "salary": null,
       "postedAt": "2026-12-02T16:10:44.985Z",
       "firstSeen": "2026-12-08T01:09:04.679Z"
-    },
-    {
-      "id": "greenhouse:zoominfo:8948645002",
-      "title": "Web Designer: AI-Native (Mid or Senior)",
-      "company": "ZoomInfo",
-      "companyKey": "greenhouse:zoominfo",
-      "location": "Remote",
-      "url": "https://www.zoominfo.com/careers?gh_jid=8948645002",
-      "department": "939 Marketing - Creative Design",
-      "type": "",
-      "field": "Software",
-      "level": "Senior & lead",
-      "regions": [],
-      "green": false,
-      "envTopics": [],
-      "salary": {
-        "min": 105000,
-        "max": 165000,
-        "currency": "USD",
-        "period": "year"
-      },
-      "postedAt": "2026-12-02T16:03:48.000Z",
-      "firstSeen": "2026-12-09T22:33:09.014Z"
     },
     {
       "id": "greenhouse:gitlab:8966976002",
